@@ -6,8 +6,7 @@
 <meta name="description" content="Manthan V Trivedi: philosophy, chemistry, pharmaceutical science, civil services and politics.">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
-<body>
-<title>Manthan V Trivedi</title>
+<body><title>Manthan V Trivedi</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -266,6 +265,27 @@ a.news-item:hover { transform: translateY(-3px); border-color: var(--c); }
 .news-empty { padding: 16px; border-radius: 12px; border: 1px dashed var(--rule); color: var(--ink-soft); font-size: .95rem; }
 @media (max-width: 900px) { .news-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .news-list { grid-template-columns: 1fr; } }
+
+/* daily UPSC note */
+.upsc { margin-top: 36px; border: 1.5px solid color-mix(in srgb, var(--c) 45%, var(--rule)); border-radius: 16px; background: var(--sheet); overflow: hidden; }
+.upsc-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 20px; background: color-mix(in srgb, var(--c) 10%, var(--sheet)); border-bottom: 1px solid var(--rule); }
+.upsc-top h3 { margin: 0; font-size: 1.1rem; display: flex; align-items: center; gap: 10px; }
+.upsc-top h3 .badge { font-family: var(--mono); font-size: .66rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 8px; border-radius: 6px; background: var(--c); color: var(--sheet); }
+.upsc-dates { display: flex; flex-wrap: wrap; gap: 4px; }
+.upsc-dates .mini { padding: 4px 9px; font-size: .66rem; }
+.upsc-body { padding: 20px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; }
+.upsc-body h4 { font-family: var(--display); font-size: 1.35rem; line-height: 1.2; margin: 6px 0 8px; text-wrap: balance; }
+.upsc-body .paper-chip { font-family: var(--mono); font-size: .7rem; letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
+.upsc-body .sum { margin: 0 0 12px; color: var(--ink-soft); }
+.upsc-body ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; font-size: .97rem; }
+.upsc-body li::marker { color: var(--c); }
+.upsc-side { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.upsc-box { border-radius: 10px; padding: 12px 14px; background: var(--paper); border: 1px solid var(--rule); font-size: .95rem; }
+.upsc-box .label { display: block; margin-bottom: 4px; color: var(--c); }
+.upsc-box.q { border-left: 4px solid var(--c); font-style: italic; }
+.kw { display: flex; flex-wrap: wrap; gap: 6px; }
+.kw span { font-family: var(--mono); font-size: .72rem; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--rule); background: var(--paper); }
+@media (max-width: 760px) { .upsc-body { grid-template-columns: 1fr; } }
 
 /* contact */
 .mail-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 10px 0 26px; }
@@ -859,6 +879,62 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           if (!snap.metadata.fromCache) clearTimeout(timer);
           if (snap.exists) render(k, snap.data()); else if (!snap.metadata.fromCache) setEmpty(boxes[k], 'No news yet. New stories are added here every day.');
         }, function () { setEmpty(boxes[k], 'Today’s news can’t be loaded right now. Try again later.'); });
+      });
+    });
+  })();
+
+  /* ---------- daily UPSC civil services note per section ---------- */
+  (function () {
+    var SECS = [['philosophy', 'philosophy'], ['chemistry', 'chemistry'], ['pharma', 'pharma'], ['civil', 'civil'], ['politics', 'politics'], ['inner-court', 'mind']];
+    var boxes = {}, store = {};
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+    function fmt(iso) { try { return new Date(iso + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short' }); } catch (e) { return iso; } }
+    SECS.forEach(function (s) {
+      var wrap = document.querySelector('#' + s[0] + ' > .wrap'); if (!wrap) return;
+      var box = el('div', 'upsc');
+      box.innerHTML = '<div class="upsc-top"><h3><span class="badge">UPSC</span>Civil services note of the day</h3><div class="upsc-dates" data-dates></div></div><div class="upsc-body" data-body><p class="sum" style="margin:0">Loading today’s note…</p></div>';
+      var news = wrap.querySelector('.news'); if (news) wrap.insertBefore(box, news); else wrap.appendChild(box);
+      boxes[s[1]] = box;
+    });
+    function msg(box, text) { var b = box.querySelector('[data-body]'); b.textContent = ''; b.appendChild(el('p', 'sum', text)); }
+    function show(key, idx) {
+      var box = boxes[key], items = store[key] || [], n = items[idx]; if (!n) return;
+      var dates = box.querySelector('[data-dates]'); [].forEach.call(dates.children, function (b, i) { b.setAttribute('aria-pressed', i === idx); });
+      var body = box.querySelector('[data-body]'); body.textContent = ''; body.classList.remove('fade-swap'); void body.offsetWidth; body.classList.add('fade-swap');
+      var main = el('div'); main.style.minWidth = '0';
+      main.appendChild(el('span', 'paper-chip', (n.paper || 'General Studies') + (n.date ? ' · ' + fmt(String(n.date)) : '')));
+      main.appendChild(el('h4', '', n.topic || ''));
+      if (n.summary) main.appendChild(el('p', 'sum', n.summary));
+      if (Array.isArray(n.points) && n.points.length) { var ul = el('ul'); n.points.forEach(function (p) { ul.appendChild(el('li', '', p)); }); main.appendChild(ul); }
+      var side = el('div', 'upsc-side');
+      if (n.fact) { var f = el('div', 'upsc-box'); f.appendChild(el('span', 'label', 'Prelims fact')); f.appendChild(document.createTextNode(n.fact)); side.appendChild(f); }
+      if (n.question) { var q = el('div', 'upsc-box q'); q.appendChild(el('span', 'label', 'Mains practice question')); q.appendChild(document.createTextNode(n.question)); side.appendChild(q); }
+      if (Array.isArray(n.keywords) && n.keywords.length) { var k = el('div', 'kw'); n.keywords.forEach(function (w) { k.appendChild(el('span', '', w)); }); side.appendChild(k); }
+      body.appendChild(main); body.appendChild(side);
+    }
+    function render(key, data) {
+      var box = boxes[key]; if (!box) return;
+      var items = (data && Array.isArray(data.items)) ? data.items.slice(0, 7) : [];
+      store[key] = items;
+      var dates = box.querySelector('[data-dates]'); dates.textContent = '';
+      if (!items.length) return msg(box, 'No note yet. A new UPSC note is added here every day.');
+      items.forEach(function (n, i) { var b = el('button', 'mini', i === 0 ? 'Today' : fmt(String(n.date || ''))); b.type = 'button'; b.addEventListener('click', function () { show(key, i); }); dates.appendChild(b); });
+      show(key, 0);
+    }
+    var keys = Object.keys(boxes);
+    var timer = setTimeout(function () { keys.forEach(function (k) { if (!store[k]) msg(boxes[k], 'Today’s note can’t be loaded right now. Try again later.'); }); }, 10000);
+    if (!(window.claude && window.claude.use)) {
+      fetch('notes.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (all) { clearTimeout(timer); keys.forEach(function (k) { render(k, all && all[k]); }); })
+        .catch(function () { clearTimeout(timer); keys.forEach(function (k) { msg(boxes[k], 'Today’s note can’t be loaded right now. Try again later.'); }); });
+      return;
+    }
+    window.claude.use('db').then(function (db) {
+      if (!db) { clearTimeout(timer); keys.forEach(function (k) { msg(boxes[k], 'Sign in to see today’s note.'); }); return; }
+      keys.forEach(function (k) {
+        db.doc('notes/' + k).onSnapshot(function (snap) {
+          if (!snap.metadata.fromCache) clearTimeout(timer);
+          if (snap.exists) render(k, snap.data()); else if (!snap.metadata.fromCache) render(k, null);
+        }, function () { msg(boxes[k], 'Today’s note can’t be loaded right now. Try again later.'); });
       });
     });
   })();

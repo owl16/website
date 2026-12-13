@@ -1,0 +1,131 @@
+{
+  "philosophy": {
+    "updated": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-13",
+        "paper": "GS IV · Ethics",
+        "topic": "Kant's categorical imperative and impartiality in public service",
+        "summary": "Kant argued that a moral act follows a rule you could want everyone to follow, and treats people as ends in themselves. Both ideas map directly onto the values expected of a civil servant.",
+        "points": [
+          "Formula of universal law: act only on a maxim you could will to become a universal law.",
+          "Formula of humanity: never treat a person merely as a means to an end.",
+          "Deontology judges the act and the duty behind it, not only its consequences (contrast with utilitarianism).",
+          "Link to civil service values: impartiality, non-partisanship, objectivity and equal treatment of citizens.",
+          "Use in answers: a Kantian officer refuses a 'small' bribe because the rule 'officers may take bribes' cannot be universalised."
+        ],
+        "fact": "The Nolan Committee (UK, 1995) set out seven principles of public life: selflessness, integrity, objectivity, accountability, openness, honesty and leadership.",
+        "question": "\"Treat every citizen as an end, never merely as a means.\" Discuss the relevance of this Kantian idea for a district administrator. (150 words)",
+        "keywords": ["Deontology", "Categorical imperative", "Impartiality", "Nolan principles", "GS IV"]
+      }
+    ]
+  },
+  "chemistry": {
+    "updated": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-13",
+        "paper": "GS III · Science & Technology",
+        "topic": "Chirality: why mirror-image molecules matter in medicine",
+        "summary": "Many drug molecules exist as two mirror-image forms (enantiomers) that cannot be superimposed, like left and right hands. The body can respond to each form very differently. Recent research on chiral molecules was recognised with the 2026 Nobel Prize in Chemistry.",
+        "points": [
+          "Enantiomers have the same formula and bonds but a mirror-image 3D arrangement.",
+          "Enzymes and receptors in the body are themselves chiral, so they often 'fit' only one form.",
+          "Thalidomide is the classic warning: one form had the intended sedative effect, the other was linked to severe birth defects.",
+          "Asymmetric synthesis lets chemists make mainly one form, giving safer drugs with lower doses.",
+          "Policy link: drug regulators now ask manufacturers to study each enantiomer separately."
+        ],
+        "fact": "Enantiomers have identical physical properties (melting point, boiling point, solubility) except the direction in which they rotate plane-polarised light.",
+        "question": "What is chirality? Explain its significance for drug safety with suitable examples. (150 words)",
+        "keywords": ["Enantiomer", "Chirality", "Asymmetric synthesis", "Thalidomide", "Optical activity"]
+      }
+    ]
+  },
+  "pharma": {
+    "updated": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-13",
+        "paper": "GS II · Health / GS III · Economy",
+        "topic": "Generics, biosimilars and affordable medicines in India",
+        "summary": "This week's news on new biosimilars and a generic weight-loss drug raises a recurring UPSC theme: how a country balances innovation with access to cheap medicines.",
+        "points": [
+          "Generic: an exact copy of a small-molecule drug, shown to be bioequivalent to the original.",
+          "Biosimilar: a highly similar (not identical) copy of a biological medicine such as an antibody; it needs more testing.",
+          "Regulation: CDSCO under the Drugs and Cosmetics Act, 1940 and the New Drugs and Clinical Trials Rules, 2019.",
+          "Price control: NPPA fixes ceiling prices of essential medicines under the Drug Price Control Order (DPCO), 2013.",
+          "Access: Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) sells quality generics through Jan Aushadhi Kendras.",
+          "India is often called the 'pharmacy of the world' for its large share of global generic supply."
+        ],
+        "fact": "The National Pharmaceutical Pricing Authority (NPPA) was set up in 1997 under the Department of Pharmaceuticals.",
+        "question": "\"India's generic drug industry is both a public-health asset and a trade issue.\" Examine. (250 words)",
+        "keywords": ["Biosimilar", "Bioequivalence", "CDSCO", "NPPA", "DPCO 2013", "Jan Aushadhi"]
+      }
+    ]
+  },
+  "civil": {
+    "updated": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-13",
+        "paper": "GS II · Polity",
+        "topic": "Sessions of Parliament and supplementary demands for grants",
+        "summary": "Parliament's short Winter Session (21–30 December 2026) has been called mainly to pass supplementary demands for grants. Know the constitutional rules behind both.",
+        "points": [
+          "Article 85: the President summons each House; the gap between two sessions cannot exceed six months.",
+          "Budget, Monsoon and Winter sessions are a convention, not a constitutional requirement.",
+          "Article 115: supplementary, additional or excess grants when the money already voted is not enough.",
+          "Article 114: no money can be withdrawn from the Consolidated Fund of India without an Appropriation Act.",
+          "Article 116: vote on account, votes of credit and exceptional grants.",
+          "Debate point: fewer sitting days weaken scrutiny of the executive."
+        ],
+        "fact": "Under Article 85, Parliament must meet at least twice a year, since no more than six months may pass between two sessions.",
+        "question": "Declining sitting days of Parliament weaken legislative oversight of the executive. Critically analyse. (250 words)",
+        "keywords": ["Article 85", "Article 115", "Appropriation Act", "Vote on account", "Prorogation"]
+      }
+    ]
+  },
+  "politics": {
+    "updated": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-13",
+        "paper": "GS II · International Relations / GS III · Energy",
+        "topic": "The Strait of Hormuz and India's energy security",
+        "summary": "Recent tension around the Strait of Hormuz is a reminder of how exposed India's oil supply is to West Asian chokepoints.",
+        "points": [
+          "The strait links the Persian Gulf to the Gulf of Oman and the Arabian Sea, between Iran and Oman.",
+          "Roughly a fifth of the world's oil consumption passes through it, making it the most important oil chokepoint.",
+          "India imports more than 85% of the crude oil it uses, much of it from Gulf countries.",
+          "Buffers: Strategic Petroleum Reserves at Visakhapatnam, Mangaluru and Padur, run by ISPRL.",
+          "Strategy: diversify suppliers, build more reserves, push renewables and ethanol blending.",
+          "Chabahar port in Iran lies on the Gulf of Oman, outside the strait."
+        ],
+        "fact": "India's three strategic petroleum reserve sites (Visakhapatnam, Mangaluru, Padur) hold about 5.33 million tonnes of crude oil.",
+        "question": "Discuss the vulnerability of India's energy security to maritime chokepoints in West Asia. Suggest measures to reduce it. (250 words)",
+        "keywords": ["Strait of Hormuz", "Chokepoint", "ISPRL", "Strategic Petroleum Reserve", "Chabahar"]
+      }
+    ]
+  },
+  "mind": {
+    "updated": "2026-12-13",
+    "items": [
+      {
+        "date": "2026-12-13",
+        "paper": "GS IV · Emotional intelligence",
+        "topic": "Emotional intelligence in administration and governance",
+        "summary": "The GS IV syllabus names emotional intelligence, its concepts and its use in administration. Brain research on how past experience colours present perception shows why self-awareness matters for fair decisions.",
+        "points": [
+          "Goleman's five components: self-awareness, self-regulation, motivation, empathy and social skills.",
+          "Self-regulation helps an officer stay calm and fair during protests, disasters or political pressure.",
+          "Empathy improves public service delivery and grievance redressal.",
+          "Social skills help in building consensus among departments and communities.",
+          "Recent research suggests the brain blends recent experience into what we feel now. Pausing before deciding reduces bias."
+        ],
+        "fact": "The idea of emotional intelligence was set out by Peter Salovey and John Mayer in 1990 and popularised by Daniel Goleman's 1995 book.",
+        "question": "What is emotional intelligence? How can it help a civil servant handle a crisis situation? Illustrate with an example. (150 words)",
+        "keywords": ["Emotional intelligence", "Goleman", "Empathy", "Self-regulation", "GS IV"]
+      }
+    ]
+  }
+}
