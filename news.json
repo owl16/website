@@ -1,0 +1,163 @@
+{
+"philosophy": {
+  "items": [
+    {
+      "date": "2026-12-01",
+      "source": "Daily Nous",
+      "summary": "The New England Society for Continental Philosophy is running a series of posts with advice for students applying to graduate study.",
+      "title": "Blog series on applying to Continental philosophy grad programs",
+      "url": "https://dailynous.com/2026/12/"
+    },
+    {
+      "date": "2026-11-23",
+      "source": "U of T Philosophy",
+      "summary": "The department announced this year's best undergraduate philosophy essays, along with its annual Philosophy News magazine.",
+      "title": "University of Toronto names 2026 undergraduate essay award winners",
+      "url": "https://philosophy.utoronto.ca/news/"
+    },
+    {
+      "source": "Philosophy Now",
+      "summary": "Philosophy Now reports Hertfordshire scrapping its philosophy programme and a police raid on a philosophy institute in Moscow.",
+      "title": "A UK university drops philosophy; a Moscow institute is raided",
+      "url": "https://philosophynow.org/categories/News/News"
+    }
+  ],
+  "updated": "2026-12-13"
+}
+,
+"chemistry": {
+  "items": [
+    {
+      "date": "2026-12-03",
+      "source": "Phys.org",
+      "summary": "New work suggests clay surfaces could have brought early molecules together on the road to the first living systems.",
+      "title": "Clay particles may have linked the chemistry that came before life",
+      "url": "https://phys.org/chemistry-news/"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "Phys.org",
+      "summary": "Researchers found that catalysts which shed some atoms can stay active for longer, a surprise for industrial chemistry.",
+      "title": "Losing a few atoms can help catalysts last longer",
+      "url": "https://phys.org/chemistry-news/"
+    },
+    {
+      "date": "2026-11-30",
+      "source": "ScienceDaily",
+      "summary": "Synthetic solvents designed to dissolve stubborn compounds could revive drug candidates that were dropped because they wouldn't dissolve.",
+      "title": "New solvents could make thousands of insoluble drugs usable",
+      "url": "https://sciencedaily.com/news/matter_energy/chemistry/"
+    },
+    {
+      "source": "Chemistry World",
+      "summary": "Chemists report a diamond-like carbon allotrope that mixes sp and sp3 bonds, first predicted decades ago.",
+      "title": "Diamondiyne: a carbon form predicted 35 years ago",
+      "url": "https://www.chemistryworld.com/november-2026/3320.issue?page=3"
+    }
+  ],
+  "updated": "2026-12-13"
+}
+,
+"pharma": {
+  "items": [
+    {
+      "source": "Prime Therapeutics",
+      "summary": "Upcoming rulings include CagriSema (cagrilintide with semaglutide) and what could be the first US biosimilars to Orencia and a second to Simponi.",
+      "title": "FDA decisions expected in December 2026",
+      "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "source": "Fierce Pharma",
+      "summary": "A generic version of the diabetes and weight-loss drug has entered FDA review, according to Fierce Pharma's regulatory tracker.",
+      "title": "FDA starts review of Sandoz's generic tirzepatide",
+      "url": "https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026"
+    },
+    {
+      "source": "Epocrates",
+      "summary": "A quick guide to the new medicines the FDA approved last month, including new cancer and rare-disease treatments.",
+      "title": "November 2026 FDA drug approvals at a glance",
+      "url": "https://www.epocrates.com/online/article/november-2026-fda-drug-approvals-at-a-glance"
+    }
+  ],
+  "updated": "2026-12-13"
+}
+,
+"civil": {
+  "items": [
+    {
+      "source": "Deccan Herald",
+      "summary": "A short session has been called, mainly to pass supplementary demands for grants. Opposition leaders say it leaves only six or seven working days.",
+      "title": "Parliament's Winter Session set for 21–30 December",
+      "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330"
+    },
+    {
+      "source": "The Quint",
+      "summary": "Reports say there was speculation the session would be skipped entirely, after a special sitting earlier this month took up the delimitation bills.",
+      "title": "Why the session is so short",
+      "url": "https://www.thequint.com/news/breaking-news/parliament-winter-session-dates-duration-christmas-holiday-considered"
+    },
+    {
+      "source": "Anantam IAS",
+      "summary": "A running compilation covering polity, economy, environment and science and technology, organised by GS topic.",
+      "title": "December 2026 current affairs for UPSC",
+      "url": "https://anantamias.com/current-affairs/december-2026/"
+    }
+  ],
+  "updated": "2026-12-13"
+}
+,
+"politics": {
+  "items": [
+    {
+      "date": "2026-12-10",
+      "source": "Drop Site News",
+      "summary": "A roundup of the day's stories on a congressional fight over FISA, last month's climate data and the effect of aid cuts.",
+      "title": "Daily brief: US surveillance law, a November climate record and HIV care in Zambia",
+      "url": "https://www.dropsitenews.com/p/democrats-fisa-november-climate-record-hiv-zambia-usaid"
+    },
+    {
+      "date": "2026-12-09",
+      "source": "FDD",
+      "summary": "A daily digest of foreign-policy and security news from around the world.",
+      "title": "Overnight brief: world security headlines",
+      "url": "https://www.fdd.org/overnight-brief/december-9-2026/"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "Drop Site News",
+      "summary": "A roundup covering a Palestinian death in an Israeli prison, Hezbollah and Lebanon, and House Democrats.",
+      "title": "Daily brief: Israel, Lebanon and the US House",
+      "url": "https://dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon"
+    }
+  ],
+  "updated": "2026-12-13"
+}
+,
+"mind": {
+  "items": [
+    {
+      "date": "2026-12-02",
+      "source": "PsyPost",
+      "summary": "A rat study in Science Advances found that a frontal brain area blends recent experience into what we feel right now.",
+      "title": "Why the same touch can feel different seconds apart",
+      "url": "https://www.psypost.org/two-identical-sensations-can-feel-different-seconds-apart-and-neuroscientists-found-a-clue-to-why/"
+    },
+    {
+      "date": "2026-11-18",
+      "source": "ScienceDaily",
+      "summary": "New research suggests the brain uses surprisingly similar processes whether we choose freely or are told what to do.",
+      "title": "Free choices and forced decisions look alike in the brain",
+      "url": "https://sciencedaily.com/news/mind_brain/psychology/"
+    },
+    {
+      "date": "2026-11-24",
+      "source": "ScienceDaily",
+      "summary": "An AI analysis of thousands of children's brain scans grouped them into three distinct patterns.",
+      "title": "Three brain types found behind ADHD and anxiety in children",
+      "url": "https://www.sciencedaily.com/news/mind_brain/neuroscience"
+    }
+  ],
+  "updated": "2026-12-13"
+}
+
+}
