@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-13",
+  "days": [
+    {
+      "date": "2026-12-13",
+      "papers": {
+        "gs1": {
+          "label": "GS I",
+          "area": "Art & Culture · Heritage",
+          "topic": "Sarnath on the World Heritage List and India's growing Tentative List",
+          "why": "Sarnath was inscribed as a UNESCO World Heritage Site in July 2026, and five more Indian sites were added to the Tentative List in September, taking it to 78. Heritage sites linked to Buddhism are a favourite UPSC theme.",
+          "news": [
+            { "title": "Ancient Buddhist site of Sarnath inscribed on UNESCO World Heritage List", "source": "News On AIR", "date": "2026-07-25", "url": "https://newsonair.gov.in/ancient-buddhist-site-of-sarnath-inscribed-on-unesco-world-heritage-list/" },
+            { "title": "Five new heritage sites and proposals added to India's UNESCO Tentative List", "source": "News On AIR", "date": "2026-09-29", "url": "https://newsonair.gov.in/five-new-heritage-sites-and-proposals-added-to-indias-unesco-tentative-list/" }
+          ],
+          "points": [
+            "Sarnath, near Varanasi, is where the Buddha gave his first sermon (Dhammacakkappavattana Sutta), 'setting the wheel of Dhamma in motion'.",
+            "Key monuments: Dhamek Stupa, Dharmarajika Stupa, Chaukhandi Stupa and the Mauryan Ashokan pillar.",
+            "The Lion Capital of Ashoka from Sarnath was adopted as India's national emblem on 26 January 1950; the Dharma Chakra on it appears on the national flag.",
+            "Sarnath is one of the four main Buddhist pilgrimage sites, with Lumbini (birth), Bodh Gaya (enlightenment) and Kushinagar (Mahaparinirvana).",
+            "A site must be on a country's Tentative List before it can be nominated for the World Heritage List.",
+            "Newly added to the Tentative List: the Bagh Cave paintings, the Chambal Valley temples and Gupta-era Udaigiri, among others."
+          ],
+          "facts": [
+            "The Lion Capital of Ashoka is made of polished Chunar sandstone and is kept in the Sarnath Museum.",
+            "Bodh Gaya's Mahabodhi Temple Complex was inscribed on the World Heritage List in 2002."
+          ],
+          "questions": [
+            { "type": "Mains · 150 words", "q": "Discuss the significance of Sarnath in the history of Buddhism and its contribution to Mauryan art.", "hints": ["First sermon and the idea of the Dhamma Chakra", "Ashoka's patronage: pillar, stupas, edicts", "Mauryan polish and animal capitals; Lion Capital as national emblem", "Pilgrimage circuit and soft power today"] },
+            { "type": "Mains · 250 words", "q": "World Heritage tags bring both recognition and pressure. Examine the challenges of conserving India's heritage sites after inscription.", "hints": ["Over-tourism and urban encroachment", "Funding and ASI capacity", "Community participation and livelihoods", "Examples: Hampi, Sarnath; Heritage Impact Assessment"] },
+            { "type": "Prelims", "q": "Which of the following is correctly matched? 1. Sarnath – First sermon 2. Kushinagar – Enlightenment 3. Lumbini – Birth", "hints": ["Answer: 1 and 3 only. Kushinagar is the site of the Mahaparinirvana; enlightenment was at Bodh Gaya."] }
+          ],
+          "keywords": ["Sarnath", "Dhamek Stupa", "Lion Capital", "Tentative List", "World Heritage Committee"]
+        },
+        "gs2": {
+          "label": "GS II",
+          "area": "Polity · Parliament",
+          "topic": "A short Winter Session: sittings, scrutiny and supplementary grants",
+          "why": "Parliament's Winter Session runs only from 21 to 30 December 2026, mainly to pass supplementary demands for grants, after a special sitting took up the delimitation bills. Shrinking sittings are a recurring Mains theme.",
+          "news": [
+            { "title": "Parliament Winter Session from December 21 to 30", "source": "Deccan Herald", "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330" },
+            { "title": "Parliament Winter Session scheduled for 21–30 December 2026", "source": "The Quint", "url": "https://www.thequint.com/news/breaking-news/parliament-winter-session-dates-duration-christmas-holiday-considered" }
+          ],
+          "points": [
+            "Article 85: the President summons and prorogues Parliament; no more than six months may pass between two sessions.",
+            "The Constitution fixes no minimum number of sitting days; the three-session pattern is a convention.",
+            "The National Commission to Review the Working of the Constitution (NCRWC, 2002) recommended at least 120 sitting days a year for Lok Sabha and 100 for Rajya Sabha.",
+            "Article 115 covers supplementary, additional and excess grants; Article 114 requires an Appropriation Act before money leaves the Consolidated Fund.",
+            "Tools of scrutiny that need sitting days: Question Hour, Zero Hour, committee reports, debates on bills.",
+            "Reform ideas: a fixed parliamentary calendar, more referral of bills to committees, opposition-led agenda days."
+          ],
+          "facts": [
+            "Article 118 lets each House make its own rules of procedure.",
+            "A Money Bill can be introduced only in the Lok Sabha, on the President's recommendation (Article 110 and 117)."
+          ],
+          "questions": [
+            { "type": "Mains · 250 words", "q": "The declining number of sitting days weakens Parliament's ability to hold the executive accountable. Critically examine and suggest reforms.", "hints": ["Data trend and NCRWC benchmark", "Question Hour, committees and debate as accountability tools", "Counter-view: productivity matters more than days", "Reforms: fixed calendar, committee referral, opposition days"] },
+            { "type": "Mains · 150 words", "q": "What are supplementary demands for grants? How do they reflect on the quality of budgeting?", "hints": ["Article 115 and the process", "Signals of poor estimation or new needs", "Role of the Public Accounts Committee and CAG"] },
+            { "type": "Prelims", "q": "Under the Constitution of India, the maximum gap permitted between two sessions of Parliament is:", "hints": ["Answer: six months (Article 85)."] }
+          ],
+          "keywords": ["Article 85", "Article 115", "NCRWC", "Appropriation Act", "Parliamentary committees"]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Economy · Environment",
+          "topic": "RBI raises growth forecast to 7.5%: strong GDP, and the climate-finance question",
+          "why": "On 4 December 2026 the RBI raised its FY27 GDP growth projection to 7.5% from 7.1%, after Q2 growth of 7.9%. At COP31, India again pressed developed countries on climate finance. Growth with sustainability is a core GS III theme.",
+          "news": [
+            { "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1%", "source": "Siasat", "date": "2026-12-04", "url": "https://www.siasat.com/rbi-raises-fy27-gdp-growth-forecast-to-7-5-pc-from-7-1-pc-3593232/amp/" },
+            { "title": "COP31: India urges developed countries to fulfil climate finance obligations", "source": "Down To Earth", "url": "https://www.downtoearth.org.in/climate-change/cop31-india-urges-developed-countries-to-fulfil-climate-finance-obligations" }
+          ],
+          "points": [
+            "Monetary Policy Committee: six members (three from the RBI including the Governor, three nominated by the government), set up under Section 45ZB of the RBI Act.",
+            "India follows flexible inflation targeting: CPI inflation target of 4% with a band of ±2%.",
+            "High GDP growth raises questions about its quality: employment, private investment, rural demand and inequality.",
+            "Climate finance: developed countries' commitments under the UNFCCC and Paris Agreement; India stresses 'common but differentiated responsibilities and respective capabilities' (CBDR-RC).",
+            "India's updated NDC targets include cutting the emissions intensity of GDP by 45% from 2005 levels by 2030 and about 50% of installed power capacity from non-fossil sources by 2030.",
+            "Link for answers: green growth needs both domestic investment and predictable international finance."
+          ],
+          "facts": [
+            "The MPC was first constituted in 2016 after amendments to the RBI Act.",
+            "India's net-zero target year, announced at COP26 in Glasgow, is 2070."
+          ],
+          "questions": [
+            { "type": "Mains · 250 words", "q": "Despite high GDP growth, concerns about job creation and the quality of growth persist in India. Examine.", "hints": ["Growth numbers vs employment elasticity", "Formal vs informal jobs; female labour participation", "Private investment and manufacturing share", "Way forward: labour-intensive sectors, skilling, MSMEs"] },
+            { "type": "Mains · 250 words", "q": "Climate finance is the missing link between ambition and action. Discuss with reference to India's position at recent COPs.", "hints": ["Unmet finance pledges and the new goal", "Adaptation vs mitigation funding", "CBDR-RC and equity", "Domestic tools: green bonds, carbon market"] },
+            { "type": "Prelims", "q": "Consider the following about the Monetary Policy Committee: 1. It has six members. 2. The Governor has a casting vote in case of a tie. 3. All members are appointed by the RBI.", "hints": ["Answer: 1 and 2 only. Three members are nominated by the Central Government."] }
+          ],
+          "keywords": ["MPC", "Flexible inflation targeting", "GDP growth", "Climate finance", "CBDR-RC", "NDC"]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics · Case study",
+          "topic": "Access to medicines: affordability, innovation and justice",
+          "why": "This week the FDA began reviewing a generic version of tirzepatide, and new biosimilars await decisions. Who gets life-saving medicines, and at what price, is a classic GS IV dilemma.",
+          "news": [
+            { "title": "Regulatory tracker: FDA starts review of Sandoz's generic tirzepatide", "source": "Fierce Pharma", "url": "https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026" },
+            { "title": "FDA decisions expected in December 2026", "source": "Prime Therapeutics", "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026" }
+          ],
+          "points": [
+            "Stakeholders: patients, innovator companies, generic makers, government, doctors, future patients who need new research.",
+            "Utilitarian view: maximise health for the most people, which favours cheap generics.",
+            "Rights-based view: access to essential medicines is part of the right to life (Article 21 has been read to include health).",
+            "Rawls' difference principle: arrange policy so it benefits the least advantaged.",
+            "Counter-concern: without fair returns, companies may invest less in new cures.",
+            "Indian tools: compulsory licensing under Section 84 of the Patents Act, 1970; Section 3(d) against 'evergreening'; price control by NPPA."
+          ],
+          "facts": [
+            "India's first compulsory licence was granted in 2012 to Natco for Bayer's cancer drug Nexavar (sorafenib).",
+            "In Novartis v. Union of India (2013), the Supreme Court upheld Section 3(d) and refused a patent for a new form of Glivec."
+          ],
+          "questions": [
+            { "type": "Case study · 250 words", "q": "You head a state health department. A new cancer drug costs ₹2 lakh a month; a generic maker offers it at a tenth of the price if the state backs a compulsory licence, but the innovator warns it will stop launching new drugs in India. What will you do? Justify your choice.", "hints": ["Identify stakeholders and the dilemma", "Options: negotiate, compulsory licence, pooled procurement, patient-assistance scheme", "Apply utilitarian, rights-based and Rawlsian lenses", "Choose a balanced course with transparency"] },
+            { "type": "Mains · 150 words", "q": "Is access to affordable medicine a question of law, economics or ethics? Discuss.", "hints": ["Law: Article 21, Patents Act", "Economics: incentives, market failure", "Ethics: justice, compassion, duty of care"] }
+          ],
+          "keywords": ["Distributive justice", "Compulsory licensing", "Section 3(d)", "Article 21", "Rawls"]
+        },
+        "essay": {
+          "label": "Essay",
+          "area": "Essay paper",
+          "topic": "Essay themes from this week's news",
+          "why": "UPSC essay topics are usually philosophical lines that need examples from current affairs. Here are likely themes built from this week's news, with an outline for the first one.",
+          "news": [
+            { "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1%", "source": "Siasat", "date": "2026-12-04", "url": "https://www.siasat.com/rbi-raises-fy27-gdp-growth-forecast-to-7-5-pc-from-7-1-pc-3593232/amp/" },
+            { "title": "Parliament Winter Session from December 21 to 30", "source": "Deccan Herald", "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330" }
+          ],
+          "points": [
+            "Outline for “Growth that does not reach people is only a statistic”: open with a short story of a fast-growing district with jobless youth.",
+            "Body 1: what growth numbers measure, and what they miss (jobs, health, inequality, environment).",
+            "Body 2: Amartya Sen's idea of development as freedom; capabilities over income.",
+            "Body 3: examples from India: digital public infrastructure, welfare delivery, but also informal work and urban stress.",
+            "Counter-view: growth funds welfare; redistribution needs a growing pie.",
+            "Conclusion: a balanced line about growth as means, people as the end."
+          ],
+          "facts": [
+            "A good essay uses 3 to 4 dimensions (social, economic, political, ethical, environmental) and real examples.",
+            "Keep the introduction and conclusion short and linked; the examiner reads them first and last."
+          ],
+          "questions": [
+            { "type": "Essay · 1000–1200 words", "q": "Growth that does not reach people is only a statistic.", "hints": ["Use the outline beside", "Data: GDP vs jobs", "Thinkers: Amartya Sen, Gandhi's talisman"] },
+            { "type": "Essay · 1000–1200 words", "q": "A Parliament that does not sit cannot speak for the people.", "hints": ["Deliberation as the heart of democracy", "Sitting days, committees, opposition voice", "Counter-view: efficiency and outcomes"] },
+            { "type": "Essay · 1000–1200 words", "q": "Heritage is not what we inherit, but what we choose to protect.", "hints": ["Sarnath and the World Heritage tag", "Living vs dead heritage; communities", "Development vs conservation"] },
+            { "type": "Essay · 1000–1200 words", "q": "Truth without compassion is cold; compassion without truth is blind.", "hints": ["Ethics in governance and personal life", "Examples: whistleblowers, welfare delivery, medicine pricing", "Balance as the highest value"] }
+          ],
+          "keywords": ["Development as freedom", "Deliberative democracy", "Heritage", "Compassion", "Gandhi's talisman"]
+        }
+      }
+    }
+  ]
+}

@@ -278,6 +278,37 @@ section.subj::before { content: ""; position: absolute; left: 0; top: 0; bottom:
 .lr-prog { height: 3px; background: var(--rule); }
 .lr-prog i { display: block; height: 100%; width: 0; background: var(--phil); transition: width .4s; }
 
+/* UPSC daily desk */
+.desk { margin-top: 32px; border-radius: 18px; border: 1.5px solid color-mix(in srgb, var(--civil) 50%, var(--rule)); background: var(--sheet); overflow: hidden; }
+.desk-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 20px; background: linear-gradient(90deg, color-mix(in srgb, var(--civil) 18%, var(--sheet)), var(--sheet)); border-bottom: 1px solid var(--rule); }
+.desk-top h3 { margin: 0; font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+.desk-top h3 .badge { font-family: var(--mono); font-size: .66rem; letter-spacing: .08em; padding: 4px 8px; border-radius: 6px; background: var(--civil); color: #fff; }
+.desk-top p { margin: 2px 0 0; font-size: .85rem; color: var(--ink-soft); }
+.desk-days, .desk-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.desk-tabs { padding: 12px 20px 0; }
+.desk-tabs .mini { font-size: .78rem; padding: 8px 14px; }
+.desk-body { padding: 18px 20px 22px; }
+.desk-body .area { font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--civil); }
+.desk-body h4 { font-family: var(--display); font-size: 1.45rem; line-height: 1.2; margin: 6px 0 8px; text-wrap: balance; }
+.desk-body .why { margin: 0 0 14px; color: var(--ink-soft); max-width: 75ch; }
+.desk-news { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.desk-news a { display: inline-flex; flex-direction: column; gap: 2px; max-width: 100%; text-decoration: none; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--rule); background: var(--paper); font-size: .88rem; min-width: 0; }
+.desk-news a span { font-family: var(--mono); font-size: .64rem; text-transform: uppercase; letter-spacing: .06em; color: var(--civil); }
+.desk-news a:hover { border-color: var(--civil); }
+.desk-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 22px; }
+.desk-grid h5 { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 10px; color: var(--ink-soft); }
+.desk-grid ul { margin: 0 0 16px; padding-left: 1.1em; display: grid; gap: 6px; font-size: .96rem; }
+.desk-grid li::marker { color: var(--civil); }
+.desk-facts { display: grid; gap: 8px; }
+.desk-facts div { padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--civil) 10%, var(--paper)); font-size: .92rem; }
+.pq { border: 1px solid var(--rule); border-left: 4px solid var(--civil); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: var(--paper); }
+.pq .t { font-family: var(--mono); font-size: .66rem; letter-spacing: .06em; text-transform: uppercase; color: var(--civil); }
+.pq p { margin: 4px 0 8px; font-weight: 600; font-family: var(--body); }
+.pq ul { margin: 8px 0 0; font-size: .9rem; color: var(--ink-soft); }
+.desk-kw { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.desk-kw span { font-family: var(--mono); font-size: .72rem; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--rule); background: var(--paper); }
+@media (max-width: 800px) { .desk-grid { grid-template-columns: 1fr; } }
+
 /* Minnie the owl */
 .owl { position: fixed; left: 0; top: 0; z-index: 12; width: 66px; height: 74px; border: 0; padding: 0; background: none; cursor: pointer;
   transition: transform .9s cubic-bezier(.45,.05,.3,1); will-change: transform; }
@@ -935,6 +966,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     function render(key, data) {
       var box = boxes[key]; if (!box) return;
       var items = (data && Array.isArray(data.items)) ? data.items.slice(0, 6) : [];
+      // Show only stories added in the last 2 days (items without an "added" date are kept).
+      var cutoff = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+      items = items.filter(function (it) { return !it.added || String(it.added) >= cutoff; });
       if (data && data.updated) box.querySelector('[data-upd]').textContent = 'Updated ' + fmtDate(String(data.updated));
       if (!items.length) return setEmpty(box, 'No news yet. New stories are added here every day.');
       var list = box.querySelector('[data-list]'); list.textContent = '';
@@ -1012,7 +1046,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     }
     function render(key, data) {
       var box = boxes[key]; if (!box) return;
-      var items = (data && Array.isArray(data.items)) ? data.items.slice(0, 7) : [];
+      var items = (data && Array.isArray(data.items)) ? data.items.slice(0, 2) : []; // last 2 days only
       store[key] = items;
       (window.__site = window.__site || { news: {}, notes: {} }).notes[key] = items;
       var dates = box.querySelector('[data-dates]'); dates.textContent = '';
@@ -1035,6 +1069,63 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           if (snap.exists) render(k, snap.data()); else if (!snap.metadata.fromCache) render(k, null);
         }, function () { msg(boxes[k], 'Today’s note can’t be loaded right now. Try again later.'); });
       });
+    });
+  })();
+
+  /* ---------- UPSC Daily Desk: GS I–IV and Essay, last 2 days only ---------- */
+  (function () {
+    var civilWrap = document.querySelector('#civil > .wrap'); if (!civilWrap) return;
+    var ORDER = ['gs1', 'gs2', 'gs3', 'gs4', 'essay'];
+    var desk = document.createElement('div'); desk.className = 'desk'; desk.id = 'upsc-desk';
+    desk.innerHTML = '<div class="desk-top"><div><h3><span class="badge">UPSC</span>Daily Desk</h3><p>Trending news turned into GS notes and likely exam questions. Only the last 2 days are kept.</p></div><div class="desk-days" data-days></div></div>'
+      + '<div class="desk-tabs" role="tablist" aria-label="GS papers" data-tabs></div><div class="desk-body" data-body><p class="why">Loading today’s desk…</p></div>';
+    var grid = civilWrap.querySelector('.grid2'); if (grid && grid.nextSibling) civilWrap.insertBefore(desk, grid.nextSibling); else civilWrap.appendChild(desk);
+    var days = [], dayIdx = 0, paper = 'gs1';
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+    function fmt(iso) { try { return new Date(iso + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' }); } catch (e) { return iso; } }
+    function safeUrl(u) { return typeof u === 'string' && u.indexOf('https://') === 0 ? u : null; }
+    function msg(t) { var b = desk.querySelector('[data-body]'); b.textContent = ''; b.appendChild(el('p', 'why', t)); }
+    function draw() {
+      var d = days[dayIdx]; if (!d) return msg('No desk yet. A new one is added every morning.');
+      var dd = desk.querySelector('[data-days]'); [].forEach.call(dd.children, function (b, i) { b.setAttribute('aria-pressed', i === dayIdx); });
+      var tabs = desk.querySelector('[data-tabs]'); tabs.textContent = '';
+      ORDER.forEach(function (k) { var p = d.papers && d.papers[k]; if (!p) return; var b = el('button', 'mini', p.label || k.toUpperCase()); b.type = 'button'; b.setAttribute('role', 'tab');
+        b.style.setProperty('--c', 'var(--civil)'); b.setAttribute('aria-selected', k === paper); b.addEventListener('click', function () { paper = k; draw(); }); tabs.appendChild(b); });
+      var p = d.papers && (d.papers[paper] || d.papers[ORDER.filter(function (k) { return d.papers[k]; })[0]]); if (!p) return msg('No notes for this day.');
+      var body = desk.querySelector('[data-body]'); body.textContent = ''; body.classList.remove('fade-swap'); void body.offsetWidth; body.classList.add('fade-swap');
+      body.appendChild(el('span', 'area', (p.area || '') + ' · ' + fmt(d.date)));
+      body.appendChild(el('h4', '', p.topic || ''));
+      if (p.why) body.appendChild(el('p', 'why', p.why));
+      if (Array.isArray(p.news) && p.news.length) { var nw = el('div', 'desk-news'); p.news.forEach(function (n) { var u = safeUrl(n.url); var a = el(u ? 'a' : 'div'); if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
+        a.appendChild(el('span', '', 'In the news · ' + (n.source || ''))); a.appendChild(document.createTextNode(n.title || '')); nw.appendChild(a); }); body.appendChild(nw); }
+      var g = el('div', 'desk-grid'), left = el('div'), right = el('div'); left.style.minWidth = right.style.minWidth = '0';
+      if (Array.isArray(p.points)) { left.appendChild(el('h5', '', paper === 'essay' ? 'Outline' : 'Key points')); var ul = el('ul'); p.points.forEach(function (t) { ul.appendChild(el('li', '', t)); }); left.appendChild(ul); }
+      if (Array.isArray(p.facts) && p.facts.length) { left.appendChild(el('h5', '', paper === 'essay' ? 'Writing tips' : 'Prelims facts')); var fx = el('div', 'desk-facts'); p.facts.forEach(function (t) { fx.appendChild(el('div', '', t)); }); left.appendChild(fx); }
+      if (Array.isArray(p.questions) && p.questions.length) { right.appendChild(el('h5', '', paper === 'essay' ? 'Likely essay topics' : 'Predicted questions'));
+        p.questions.forEach(function (q) { var c = el('div', 'pq'); c.appendChild(el('span', 't', q.type || 'Question')); c.appendChild(el('p', '', q.q || ''));
+          if (Array.isArray(q.hints) && q.hints.length) { var hb = el('button', 'mini', 'Show answer hints'); hb.type = 'button'; hb.style.setProperty('--c', 'var(--civil)'); var hl = el('ul'); hl.hidden = true;
+            q.hints.forEach(function (h) { hl.appendChild(el('li', '', h)); }); hb.addEventListener('click', function () { hl.hidden = !hl.hidden; hb.textContent = hl.hidden ? 'Show answer hints' : 'Hide hints'; hb.setAttribute('aria-pressed', !hl.hidden); });
+            c.appendChild(hb); c.appendChild(hl); }
+          right.appendChild(c); }); }
+      if (Array.isArray(p.keywords) && p.keywords.length) { var kw = el('div', 'desk-kw'); p.keywords.forEach(function (w) { kw.appendChild(el('span', '', w)); }); right.appendChild(kw); }
+      g.appendChild(left); g.appendChild(right); body.appendChild(g);
+    }
+    function load(data) {
+      days = (data && Array.isArray(data.days) ? data.days : []).slice(0, 2); dayIdx = 0;
+      var dd = desk.querySelector('[data-days]'); dd.textContent = '';
+      days.forEach(function (d, i) { var b = el('button', 'mini', i === 0 ? 'Latest · ' + fmt(d.date) : fmt(d.date)); b.type = 'button'; b.style.setProperty('--c', 'var(--civil)'); b.addEventListener('click', function () { dayIdx = i; draw(); }); dd.appendChild(b); });
+      (window.__site = window.__site || { news: {}, notes: {} }).desk = days;
+      draw();
+    }
+    var timer = setTimeout(function () { if (!days.length) msg('Today’s desk can’t be loaded right now. Try again later.'); }, 10000);
+    if (!(window.claude && window.claude.use)) {
+      fetch('upsc.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) { clearTimeout(timer); load(d); }).catch(function () { clearTimeout(timer); msg('Today’s desk can’t be loaded right now. Try again later.'); });
+      return;
+    }
+    window.claude.use('db').then(function (db) {
+      if (!db) { clearTimeout(timer); return msg('Sign in to see today’s desk.'); }
+      db.doc('upsc/desk').onSnapshot(function (snap) { if (!snap.metadata.fromCache) clearTimeout(timer); if (snap.exists) load(snap.data()); else if (!snap.metadata.fromCache) load(null); },
+        function () { msg('Today’s desk can’t be loaded right now. Try again later.'); });
     });
   })();
 
@@ -1164,6 +1255,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       + '<polygon points="29.5,38 36.5,38 33,45" fill="#f0a73a"/>'
       + '<path d="M25 70l-3 3M27 70v4M29 70l3 3M37 70l-3 3M39 70v4M41 70l3 3" stroke="#f0a73a" stroke-width="2" stroke-linecap="round"/></svg>';
     var EMAIL = 'owl@manthantrivedi16.com';
+    // Address of Minnie's AI server (Cloudflare Worker). Empty = built-in answers only.
+    var MINNIE_API = '';
     var owl = document.createElement('button'); owl.type = 'button'; owl.className = 'owl'; owl.setAttribute('aria-label', 'Ask Minnie the owl a question');
     owl.innerHTML = OWL_SVG + '<span class="hint">Hoo! Ask me anything</span>';
     document.body.appendChild(owl);
@@ -1208,8 +1301,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       [/dissertation|thesis|paper|research|msc|doxorubicin|polymer|scaffold|3d print|cancer/i, function () { return [PAPER + ' Press “▶ Listen” on the paper card for a spoken explainer.', 'papers']; }],
       [/book|court inside|inner court|thought|karma|dharma|moral/i, function () { return [BOOK + ' Press “▶ Listen · spoken edition” to hear it read aloud.', 'inner-court']; }],
       [/listen|audio|voice|read aloud|podcast/i, function () { return ['Both his dissertation and his book have spoken editions. Look for the “▶ Listen” buttons in Papers and in My Inner Court.', 'inner-court']; }],
-      [/upsc|civil service|ias|exam|notes?|gs ?(i|ii|iii|iv|1|2|3|4)\b|prelims|mains/i, function () { var t = ['philosophy', 'chemistry', 'pharma', 'civil', 'politics', 'mind'].map(function (k) { var x = noteTopic(k); return x ? '• ' + SECT[k][1] + ': ' + x : ''; }).filter(Boolean).join('\n');
-        return ['Every section has a “Civil services note of the day”, with key points, a prelims fact and a mains practice question. A new one is added every morning.' + (t ? '\n\nToday’s notes:\n' + t : ''), 'civil']; }],
+      [/upsc|civil service|ias|exam|notes?|gs ?(i|ii|iii|iv|1|2|3|4)\b|prelims|mains|predict|essay|desk/i, function () { var t = ['philosophy', 'chemistry', 'pharma', 'civil', 'politics', 'mind'].map(function (k) { var x = noteTopic(k); return x ? '• ' + SECT[k][1] + ': ' + x : ''; }).filter(Boolean).join('\n');
+        var dk = (site().desk || [])[0], dt = dk && dk.papers ? ['gs1', 'gs2', 'gs3', 'gs4', 'essay'].map(function (k) { var p = dk.papers[k]; return p ? '• ' + (p.label || k) + ': ' + p.topic : ''; }).filter(Boolean).join('\n') : '';
+        return ['The Civil services section has a UPSC Daily Desk with GS I, GS II, GS III, GS IV and Essay tabs: trending news turned into notes and predicted exam questions, with answer hints. Every section also has a “Civil services note of the day”. Only the last 2 days are kept.' + (dt ? '\n\nToday’s desk:\n' + dt : (t ? '\n\nToday’s notes:\n' + t : '')), 'upsc-desk']; }],
       [/news|today|latest|current affairs|happening/i, function () { var t = ['civil', 'politics', 'pharma'].map(function (k) { var h = headlines(k, 1); return h ? SECT[k][1] + ':\n' + h : ''; }).filter(Boolean).join('\n\n');
         return ['Each section has a “Today in …” news feed, refreshed every morning.' + (t ? '\n\nA few of today’s stories:\n\n' + t : ''), 'civil']; }],
       [/philosoph|ethic|kant|socrates|stoic/i, function () { var n = noteTopic('philosophy'); return ['The Philosophy section explores ' + SECT.philosophy[2] + ', with flip cards, a harmonograph and a daily GS IV note.' + (n ? ' Today’s note: ' + n + '.' : ''), 'philosophy']; }],
@@ -1245,6 +1339,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     async function ask(q) {
       q = (q || '').trim(); if (!q) return; addMsg('me', q); input.value = '';
       var local = kb(q);
+      if (MINNIE_API && !NEG.test(q) && !(window.claude && window.claude.use)) {
+        var w = addMsg('bot', 'Minnie is thinking…'); w.classList.add('typing'); owl.classList.add('flying');
+        var ctx = Object.keys(SECT).map(function (k) { var n = noteTopic(k), h = headlines(k, 2); return (n || h) ? SECT[k][1] + (n ? ' — today’s UPSC note: ' + n : '') + (h ? '\n' + h : '') : ''; }).filter(Boolean).join('\n');
+        try {
+          var resp = await fetch(MINNIE_API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ question: q, context: ctx, history: history.slice(-8).map(function (h) { return { role: h[0], text: h[1] }; }) }) });
+          var data = await resp.json().catch(function () { return {}; });
+          owl.classList.remove('flying'); w.remove();
+          var ans2 = resp.ok && data.answer ? data.answer : (resp.status === 429 && data.error ? data.error : local[0]);
+          addMsg('bot', ans2, local[1]); history.push(['user', q], ['assistant', ans2]);
+        } catch (e) { owl.classList.remove('flying'); w.remove(); addMsg('bot', local[0], local[1]); history.push(['user', q], ['assistant', local[0]]); }
+        return;
+      }
       var sample = NEG.test(q) ? null : await getSample();
       if (!sample) { owl.classList.add('flying'); setTimeout(function () { owl.classList.remove('flying'); addMsg('bot', local[0], local[1]); }, 450); history.push(['user', q], ['assistant', local[0]]); return; }
       var t = addMsg('bot', 'Minnie is thinking…'); t.classList.add('typing');
