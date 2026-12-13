@@ -245,6 +245,39 @@ section.subj::before { content: ""; position: absolute; left: 0; top: 0; bottom:
 .book-text .mini { text-decoration: none; }
 @media (max-width: 520px) { .book { grid-template-columns: 1fr; } .book-cover { width: 110px; } }
 
+/* listening room */
+.mini.listen { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.mini.listen:hover { background: var(--c, var(--phil)); border-color: var(--c, var(--phil)); color: var(--sheet); }
+.lr { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: color-mix(in srgb, var(--ink) 55%, transparent); backdrop-filter: blur(6px); }
+.lr-card { width: min(760px, 100%); max-height: 100%; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; background: var(--sheet); border-radius: 18px; border: 1px solid var(--rule); box-shadow: 0 30px 80px rgb(0 0 0 / .3); overflow: hidden; animation: swap .35s ease; }
+.lr-head { display: flex; align-items: center; gap: 14px; padding: 18px 20px 12px; }
+.lr-head h3 { margin: 0; font-size: 1.3rem; line-height: 1.15; }
+.lr-head p { margin: 2px 0 0; font-size: .85rem; color: var(--ink-soft); }
+.lr-head .grow { flex: 1; min-width: 0; }
+.lr-x { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--rule); background: var(--paper); cursor: pointer; font-size: 1.1rem; }
+.eq { display: flex; align-items: flex-end; gap: 3px; height: 28px; width: 34px; flex: 0 0 auto; }
+.eq i { flex: 1; background: var(--phil); border-radius: 2px; height: 20%; transition: height .2s; }
+.lr.playing .eq i { animation: eq 1s ease-in-out infinite; }
+.lr.playing .eq i:nth-child(2) { animation-delay: -.3s } .lr.playing .eq i:nth-child(3) { animation-delay: -.6s } .lr.playing .eq i:nth-child(4) { animation-delay: -.15s }
+@keyframes eq { 0%, 100% { height: 20%; } 50% { height: 100%; } }
+.lr-chaps { display: flex; gap: 6px; overflow-x: auto; padding: 0 20px 12px; border-bottom: 1px solid var(--rule); }
+.lr-chaps .mini { flex: 0 0 auto; }
+.lr-text { overflow-y: auto; padding: 18px 22px 30vh; scroll-behavior: smooth; }
+.lr-text h4 { font-family: var(--display); font-size: 1.05rem; margin: 22px 0 8px; color: var(--phil); }
+.lr-text h4:first-child { margin-top: 0; }
+.lr-line { margin: 0 0 8px; padding: 4px 10px; border-radius: 8px; font-size: 1.08rem; line-height: 1.55; color: var(--ink-soft); cursor: pointer; transition: background .25s, color .25s; }
+.lr-line:hover { background: var(--paper); }
+.lr-line.host { border-left: 3px solid var(--civil); font-style: italic; }
+.lr-line.host::before { content: "Example · "; font-family: var(--mono); font-style: normal; font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--civil); }
+.lr-line.now { background: color-mix(in srgb, var(--phil) 14%, var(--sheet)); color: var(--ink); }
+.lr-ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 20px; border-top: 1px solid var(--rule); background: var(--paper); }
+.lr-ctrl button.round { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--rule); background: var(--sheet); cursor: pointer; font-size: 1rem; }
+.lr-ctrl button.play { width: 54px; height: 54px; background: var(--phil); color: #fff; border: 0; font-size: 1.2rem; }
+.lr-ctrl select { font: inherit; font-size: .85rem; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); max-width: 100%; min-width: 0; }
+.lr-ctrl .note { flex: 1 1 200px; font-size: .78rem; color: var(--ink-soft); min-width: 0; }
+.lr-prog { height: 3px; background: var(--rule); }
+.lr-prog i { display: block; height: 100%; width: 0; background: var(--phil); transition: width .4s; }
+
 /* papers */
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
 .filters .mini[data-f] { --c: var(--ink); }
@@ -497,7 +530,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <h3>The Court Inside Me</h3>
           <p class="book-sub">A Small Book of My Inner Debate</p>
           <p>“Sometimes I feel there is a court inside my mind. One side of me asks questions. The other side gives answers.” A search for the real base of morality, karma, dharma, religion and truth.</p>
-          <div class="row"><a class="mini" href="https://docs.google.com/document/d/1oWemgTmTzYcxDxU15wGxyksw1lGTdTSmTHJp5idcKSo/preview" target="_blank" rel="noopener">Read the book ↗</a><a class="mini" href="https://docs.google.com/document/d/1oWemgTmTzYcxDxU15wGxyksw1lGTdTSmTHJp5idcKSo/export?format=pdf" target="_blank" rel="noopener">PDF ↗</a></div>
+          <div class="row"><button class="mini listen" type="button" data-listen="court">▶ Listen · spoken edition</button><a class="mini" href="https://docs.google.com/document/d/1oWemgTmTzYcxDxU15wGxyksw1lGTdTSmTHJp5idcKSo/preview" target="_blank" rel="noopener">Read the book ↗</a><a class="mini" href="https://docs.google.com/document/d/1oWemgTmTzYcxDxU15wGxyksw1lGTdTSmTHJp5idcKSo/export?format=pdf" target="_blank" rel="noopener">PDF ↗</a></div>
         </div>
       </article>
       <div class="court">
@@ -552,6 +585,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <footer><div class="wrap"><span class="label">© 2026 Manthan V Trivedi</span><span class="label">Driven by science · Guided by thought</span></div></footer>
 </main>
 
+<script src="spoken.js"></script>
 <script>
 (function () {
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -832,11 +866,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   // [subject, label, title, description, Google Doc id, meta]
   var PAPERS = [['pharma', 'Pharma · MSc Dissertation', 'A Systematic Review of Polymers in Doxorubicin-Loaded 3D Printed Scaffolds for Cancer Therapy',
     'How polymer choice, scaffold design and drug-release behaviour shape localised doxorubicin delivery for cancer treatment.',
-    '1HsuUC0Lha_5Bo40WghtvHr3Z5kWMDQScPXeqryz-X1c', 'University of East London · BS7202 · Supervisor: Dr Kejing Shi']];
+    '1HsuUC0Lha_5Bo40WghtvHr3Z5kWMDQScPXeqryz-X1c', 'University of East London · BS7202 · Supervisor: Dr Kejing Shi', 'thesis']];
   (function () {
     var list = document.getElementById('paperList'), cmap = { pharma: '--pharma', chem: '--chem', phil: '--phil', civil: '--civil', pol: '--pol' };
     list.innerHTML = PAPERS.map(function (p) { var d = 'https://docs.google.com/document/d/' + p[4];
-      return '<article class="paper" data-s="' + p[0] + '" style="--c:var(' + cmap[p[0]] + ')"><span class="ptag">' + p[1] + '</span><h3>' + p[2] + '</h3><p>' + p[3] + '</p><span class="example">' + p[5] + '</span><div class="acts"><a class="mini" href="' + d + '/preview" target="_blank" rel="noopener">Read ↗</a><a class="mini" href="' + d + '/export?format=pdf" target="_blank" rel="noopener">PDF ↗</a></div></article>'; }).join('')
+      return '<article class="paper" data-s="' + p[0] + '" style="--c:var(' + cmap[p[0]] + ')"><span class="ptag">' + p[1] + '</span><h3>' + p[2] + '</h3><p>' + p[3] + '</p><span class="example">' + p[5] + '</span><div class="acts">' + (p[6] ? '<button class="mini listen" type="button" data-listen="' + p[6] + '">▶ Listen</button>' : '') + '<a class="mini" href="' + d + '/preview" target="_blank" rel="noopener">Read ↗</a><a class="mini" href="' + d + '/export?format=pdf" target="_blank" rel="noopener">PDF ↗</a></div></article>'; }).join('')
       + '<div class="news-empty" id="papersEmpty" hidden>No papers in this subject yet.</div>';
     var empty = document.getElementById('papersEmpty');
     var fb = document.querySelectorAll('#filters button');
@@ -961,6 +995,116 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         }, function () { msg(boxes[k], 'Today’s note can’t be loaded right now. Try again later.'); });
       });
     });
+  })();
+
+  /* ---------- listening room: spoken editions with an expressive narrator ---------- */
+  (function () {
+    if (!window.SPOKEN) return;
+    var lr = null, book = null, queue = [], pos = 0, playing = false, token = 0, rate = 1, ttsP = null, tts = null, voiceName = '';
+    var synth = window.speechSynthesis || null;
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+    // Claude's own voice when the page runs on claude.ai; the browser's best voice elsewhere.
+    function getTts() { if (!ttsP) ttsP = (window.claude && window.claude.use) ? window.claude.use('tts').then(function (t) { tts = t; return t; }, function () { return null; }) : Promise.resolve(null); return ttsP; }
+    function voices() { return synth ? synth.getVoices().filter(function (v) { return /^en/i.test(v.lang); }) : []; }
+    function bestVoice() {
+      var vs = voices(); if (voiceName) { var m = vs.filter(function (v) { return v.name === voiceName; })[0]; if (m) return m; }
+      var pref = [/natural|neural|online/i, /google uk english male/i, /google uk english female/i, /en-IN/i, /google us english/i, /en-GB/i];
+      for (var i = 0; i < pref.length; i++) { var f = vs.filter(function (v) { return pref[i].test(v.name) || pref[i].test(v.lang); })[0]; if (f) return f; }
+      return vs[0] || null;
+    }
+    // Expression: questions lift, short punchy lines slow down, examples are warmer and a touch slower.
+    function style(q) {
+      var t = q.text, words = t.split(/\s+/).length, s = { rate: 1, pitch: 1, pause: 280 };
+      if (q.head) { s.rate = .9; s.pitch = .95; s.pause = 900; }
+      else if (q.host) { s.rate = .94; s.pitch = 1.02; s.pause = 500; }
+      if (/\?\s*$/.test(t)) { s.pitch += .12; s.pause = Math.max(s.pause, 550); }
+      if (words <= 5 && !q.head) { s.rate -= .1; s.pause = Math.max(s.pause, 650); }
+      if (/[:]\s*$/.test(t)) s.pause = Math.max(s.pause, 500);
+      return s;
+    }
+    function build(key) {
+      book = window.SPOKEN[key]; queue = [];
+      book.chapters.forEach(function (c, ci) { queue.push({ ci: ci, head: true, text: c.t });
+        c.l.forEach(function (line) { var host = line.indexOf('» ') === 0; queue.push({ ci: ci, host: host, text: host ? line.slice(2) : line }); }); });
+    }
+    function render() {
+      lr.querySelector('[data-title]').textContent = book.title; lr.querySelector('[data-sub]').textContent = book.sub;
+      var chaps = lr.querySelector('[data-chaps]'), text = lr.querySelector('[data-text]'); chaps.textContent = ''; text.textContent = '';
+      book.chapters.forEach(function (c, ci) { var b = el('button', 'mini', c.t.replace(/^Chapter (\d+):.*/, 'Ch $1')); b.type = 'button'; b.title = c.t;
+        b.addEventListener('click', function () { var i = queue.findIndex(function (q) { return q.ci === ci; }); jump(i); }); chaps.appendChild(b); });
+      queue.forEach(function (q, i) { var n = q.head ? el('h4', '', q.text) : el('p', 'lr-line' + (q.host ? ' host' : ''), q.text); q.node = n; if (!q.head) n.addEventListener('click', function () { jump(i); }); text.appendChild(n); });
+      mark();
+    }
+    function mark() {
+      queue.forEach(function (q, i) { if (q.node && !q.head) q.node.classList.toggle('now', i === pos); });
+      var cur = queue[pos]; if (cur && cur.node) { var box = lr.querySelector('[data-text]'); box.scrollTop = cur.node.offsetTop - box.clientHeight * .3; }
+      [].forEach.call(lr.querySelectorAll('[data-chaps] .mini'), function (b, ci) { b.setAttribute('aria-pressed', cur && cur.ci === ci); });
+      lr.querySelector('[data-prog]').style.width = (queue.length ? (pos / (queue.length - 1)) * 100 : 0) + '%';
+      lr.querySelector('[data-play]').textContent = playing ? '❚❚' : '▶';
+      lr.querySelector('[data-play]').setAttribute('aria-label', playing ? 'Pause' : 'Play');
+      lr.classList.toggle('playing', playing);
+    }
+    function wait(ms) { return new Promise(function (r) { setTimeout(r, ms / rate); }); }
+    function sayBrowser(text, s, my) {
+      return new Promise(function (resolve) {
+        if (!synth) return resolve();
+        var parts = text.match(/[^.!?]+[.!?”"]*\s*/g) || [text], i = 0;
+        (function next() {
+          if (my !== token || i >= parts.length) return resolve();
+          var u = new SpeechSynthesisUtterance(parts[i++].trim()); var v = bestVoice(); if (v) { u.voice = v; u.lang = v.lang; }
+          u.rate = Math.min(2, s.rate * rate); u.pitch = s.pitch;
+          var done = false, words = u.text.split(/\s+/).length, guard = setTimeout(function () { finish(); }, (words / 2.2 / u.rate) * 1000 + 4000);
+          function finish() { if (done) return; done = true; clearTimeout(guard); setTimeout(next, 120); }
+          u.onend = u.onerror = finish; synth.speak(u);
+        })();
+      });
+    }
+    function sayClaude(text, s) { return tts.speak(text, { voice: 'buttery', rate: Math.max(.7, Math.min(1.5, s.rate * rate)) }); }
+    async function run() {
+      var my = ++token; playing = true; mark();
+      try { await getTts(); } catch (e) {}
+      while (my === token && pos < queue.length) {
+        var q = queue[pos], s = style(q); mark();
+        try { if (tts) await sayClaude(q.text, s); else await sayBrowser(q.text, s, my); }
+        catch (e) { if (e && (e.code === 'not_granted' || e.code === 'rate_limited')) { tts = null; continue; } if (my !== token) return; }
+        if (my !== token) return;
+        await wait(s.pause);
+        if (my !== token) return;
+        pos++;
+      }
+      if (my === token) { playing = false; if (pos >= queue.length) pos = queue.length - 1; mark(); }
+    }
+    function stopSpeech() { token++; if (synth) synth.cancel(); if (tts) { try { tts.stop(); } catch (e) {} } }
+    function pause() { stopSpeech(); playing = false; mark(); }
+    function jump(i) { if (i < 0) i = 0; if (i >= queue.length) i = queue.length - 1; var was = playing; stopSpeech(); pos = i; playing = false; mark(); if (was) run(); }
+    function open(key) {
+      if (!lr) {
+        lr = el('div', 'lr'); lr.setAttribute('role', 'dialog'); lr.setAttribute('aria-modal', 'true'); lr.setAttribute('aria-label', 'Listening room');
+        lr.innerHTML = '<div class="lr-card"><div class="lr-head"><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="grow"><h3 data-title></h3><p data-sub></p></div><button class="lr-x" type="button" aria-label="Close" data-close>✕</button></div>'
+          + '<div class="lr-chaps" data-chaps></div><div class="lr-text" data-text></div>'
+          + '<div><div class="lr-prog"><i data-prog></i></div><div class="lr-ctrl"><button class="round" type="button" aria-label="Previous line" data-prev>⏮</button><button class="round play" type="button" data-play>▶</button><button class="round" type="button" aria-label="Next line" data-next>⏭</button>'
+          + '<label class="label" for="lrRate">Speed</label><select id="lrRate" data-rate><option value=".85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select>'
+          + '<select id="lrVoice" data-voice aria-label="Voice" hidden></select><span class="note" data-note>Tap any line to start from there. Highlighted lines marked “Example” are the narrator’s own illustrations.</span></div></div></div>';
+        document.body.appendChild(lr);
+        lr.addEventListener('click', function (e) { if (e.target === lr) close(); });
+        lr.querySelector('[data-close]').addEventListener('click', close);
+        lr.querySelector('[data-play]').addEventListener('click', function () { if (playing) pause(); else run(); });
+        lr.querySelector('[data-prev]').addEventListener('click', function () { jump(pos - 1); });
+        lr.querySelector('[data-next]').addEventListener('click', function () { jump(pos + 1); });
+        lr.querySelector('[data-rate]').addEventListener('change', function (e) { rate = parseFloat(e.target.value) || 1; });
+        var vsel = lr.querySelector('[data-voice]');
+        function fillVoices() { if (tts) return; var vs = voices(); if (!vs.length) return; vsel.hidden = false; var b = bestVoice(); vsel.textContent = '';
+          vs.forEach(function (v) { var o = el('option', '', v.name.replace(/Microsoft |Google /, '') + ' (' + v.lang + ')'); o.value = v.name; if (b && v.name === b.name) o.selected = true; vsel.appendChild(o); }); }
+        vsel.addEventListener('change', function () { voiceName = vsel.value; });
+        if (synth) { fillVoices(); synth.addEventListener && synth.addEventListener('voiceschanged', fillVoices); }
+        getTts().then(function (t) { if (t) { vsel.hidden = true; lr.querySelector('[data-note]').textContent = 'Read in a Claude voice. Tap any line to start from there.'; } else if (!synth) lr.querySelector('[data-note]').textContent = 'This browser cannot read aloud. You can still follow the text.'; });
+        document.addEventListener('keydown', function (e) { if (lr.hidden) return; if (e.key === 'Escape') close(); });
+      }
+      if (!book || book !== window.SPOKEN[key]) { stopSpeech(); build(key); pos = 0; playing = false; render(); }
+      lr.hidden = false; document.body.style.overflow = 'hidden'; lr.querySelector('[data-play]').focus();
+    }
+    function close() { pause(); lr.hidden = true; document.body.style.overflow = ''; }
+    document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-listen]'); if (b) open(b.getAttribute('data-listen')); });
   })();
 
   /* ---------- copy email ---------- */
