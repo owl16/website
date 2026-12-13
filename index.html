@@ -233,6 +233,18 @@ section.subj::before { content: ""; position: absolute; left: 0; top: 0; bottom:
 @media (max-width: 860px) { .court { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 440px) { .court { grid-template-columns: 1fr; } .court button { min-height: 0; } }
 
+/* inner court book */
+.book { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 24px; align-items: center; margin-bottom: 24px; padding: 22px; border-radius: 16px; background: var(--sheet); border: 1px solid var(--rule); }
+.book-cover { aspect-ratio: 3 / 4; max-width: 100%; border-radius: 4px 10px 10px 4px; background: linear-gradient(135deg, var(--phil), color-mix(in srgb, var(--phil) 55%, var(--ink))); display: grid; place-items: center; box-shadow: 6px 8px 0 color-mix(in srgb, var(--phil) 20%, transparent); transform: rotate(-3deg); transition: transform .4s; position: relative; }
+.book-cover::before { content: ""; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: rgb(255 255 255 / .35); }
+.book:hover .book-cover { transform: rotate(0deg) translateY(-4px); }
+.book-cover span { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: #fff; }
+.book-text h3 { margin: 4px 0 0; font-size: 1.6rem; }
+.book-sub { margin: 0 0 10px; font-style: italic; color: var(--ink-soft); }
+.book-text p { margin: 0 0 14px; }
+.book-text .mini { text-decoration: none; }
+@media (max-width: 520px) { .book { grid-template-columns: 1fr; } .book-cover { width: 110px; } }
+
 /* papers */
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
 .filters .mini[data-f] { --c: var(--ink); }
@@ -245,7 +257,7 @@ section.subj::before { content: ""; position: absolute; left: 0; top: 0; bottom:
 .paper h3 { margin: 0; font-size: 1.12rem; line-height: 1.25; }
 .paper p { margin: 0; font-size: .92rem; color: var(--ink-soft); }
 .paper .acts { display: flex; gap: 6px; margin-top: auto; flex-wrap: wrap; }
-.paper .acts .mini { cursor: default; }
+.paper .acts .mini { text-decoration: none; }
 .example { font-family: var(--mono); font-size: .66rem; color: var(--ink-soft); }
 @media (max-width: 900px) { .papers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .papers { grid-template-columns: 1fr; } }
@@ -478,6 +490,16 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <h2>Thoughts on morality, discipline, identity and mind</h2>
         <p class="lede">Personal reflections, filed under four themes. Open one for the question it starts from.</p>
       </div></div>
+      <article class="book">
+        <div class="book-cover" aria-hidden="true"><span>Q16</span></div>
+        <div class="book-text">
+          <span class="label">My thoughts · 16 September 2025</span>
+          <h3>The Court Inside Me</h3>
+          <p class="book-sub">A Small Book of My Inner Debate</p>
+          <p>“Sometimes I feel there is a court inside my mind. One side of me asks questions. The other side gives answers.” A search for the real base of morality, karma, dharma, religion and truth.</p>
+          <div class="row"><a class="mini" href="https://docs.google.com/document/d/1oWemgTmTzYcxDxU15wGxyksw1lGTdTSmTHJp5idcKSo/preview" target="_blank" rel="noopener">Read the book ↗</a><a class="mini" href="https://docs.google.com/document/d/1oWemgTmTzYcxDxU15wGxyksw1lGTdTSmTHJp5idcKSo/export?format=pdf" target="_blank" rel="noopener">PDF ↗</a></div>
+        </div>
+      </article>
       <div class="court">
         <button type="button" aria-expanded="false" style="--c:var(--phil)"><span class="label">Theme I</span><h3>Morality</h3><p>What we owe each other.</p><p class="prompt">Is it enough to mean well?</p></button>
         <button type="button" aria-expanded="false" style="--c:var(--pharma)"><span class="label">Theme II</span><h3>Discipline</h3><p>Routines that hold on hard days.</p><p class="prompt">What do I do when motivation runs out?</p></button>
@@ -493,7 +515,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="subj-head"><div>
         <div class="tag"><span class="sym">Pa</span>Papers</div>
         <h2>Papers and write-ups</h2>
-        <p class="lede">Filter by subject. The cards below are examples showing the layout; your real papers will replace them.</p>
+        <p class="lede">My research and academic writing. Filter by subject.</p>
       </div></div>
       <div class="filters" id="filters">
         <button class="mini" data-f="all" aria-pressed="true" type="button">All</button>
@@ -807,19 +829,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   document.querySelectorAll('.court button').forEach(function (b) { b.addEventListener('click', function () { b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'); }); });
 
   /* ---------- papers ---------- */
-  var PAPERS = [['pharma', 'Pharma', 'CAR-T cell therapies: how engineered immune cells fight cancer', 'Review of mechanism, manufacturing and safety.'],
-    ['pharma', 'Pharma', 'Practical report: dissolution testing of tablets', 'Method, results and what the release curve shows.'],
-    ['chem', 'Chemistry', 'Structure–activity of common painkillers', 'Comparing aspirin, paracetamol and ibuprofen.'],
-    ['phil', 'Philosophy', 'Duty without reward: Kant and the Gita', 'Two traditions on acting rightly.'],
-    ['civil', 'Civil services', 'Ethics case study: integrity in public health', 'A GS IV-style answer on a hard decision.'],
-    ['pol', 'Politics', 'Access to medicines and drug pricing policy', 'How price control shapes who gets treatment.']];
+  // [subject, label, title, description, Google Doc id, meta]
+  var PAPERS = [['pharma', 'Pharma · MSc Dissertation', 'A Systematic Review of Polymers in Doxorubicin-Loaded 3D Printed Scaffolds for Cancer Therapy',
+    'How polymer choice, scaffold design and drug-release behaviour shape localised doxorubicin delivery for cancer treatment.',
+    '1HsuUC0Lha_5Bo40WghtvHr3Z5kWMDQScPXeqryz-X1c', 'University of East London · BS7202 · Supervisor: Dr Kejing Shi']];
   (function () {
     var list = document.getElementById('paperList'), cmap = { pharma: '--pharma', chem: '--chem', phil: '--phil', civil: '--civil', pol: '--pol' };
-    list.innerHTML = PAPERS.map(function (p) { return '<article class="paper" data-s="' + p[0] + '" style="--c:var(' + cmap[p[0]] + ')"><span class="ptag">' + p[1] + '</span><h3>' + p[2] + '</h3><p>' + p[3] + '</p><div class="acts"><span class="mini">Read</span><span class="mini">PDF</span></div><span class="example">Example card · replace with your paper</span></article>'; }).join('');
+    list.innerHTML = PAPERS.map(function (p) { var d = 'https://docs.google.com/document/d/' + p[4];
+      return '<article class="paper" data-s="' + p[0] + '" style="--c:var(' + cmap[p[0]] + ')"><span class="ptag">' + p[1] + '</span><h3>' + p[2] + '</h3><p>' + p[3] + '</p><span class="example">' + p[5] + '</span><div class="acts"><a class="mini" href="' + d + '/preview" target="_blank" rel="noopener">Read ↗</a><a class="mini" href="' + d + '/export?format=pdf" target="_blank" rel="noopener">PDF ↗</a></div></article>'; }).join('')
+      + '<div class="news-empty" id="papersEmpty" hidden>No papers in this subject yet.</div>';
+    var empty = document.getElementById('papersEmpty');
     var fb = document.querySelectorAll('#filters button');
     fb.forEach(function (b) { b.addEventListener('click', function () { fb.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
-      var f = b.dataset.f; list.querySelectorAll('.paper').forEach(function (c, i) { var show = f === 'all' || c.dataset.s === f; c.classList.toggle('hide', !show);
-        if (show) { c.classList.remove('fade-swap'); void c.offsetWidth; c.style.animationDelay = (i * 50) + 'ms'; c.classList.add('fade-swap'); } }); }); });
+      var f = b.dataset.f, shown = 0; list.querySelectorAll('.paper').forEach(function (c, i) { var show = f === 'all' || c.dataset.s === f; c.classList.toggle('hide', !show);
+        if (show) { shown++; c.classList.remove('fade-swap'); void c.offsetWidth; c.style.animationDelay = (i * 50) + 'ms'; c.classList.add('fade-swap'); } });
+      empty.hidden = shown > 0; }); });
   })();
 
   /* ---------- daily world news (read from the artifact's db; updated by Claude each day) ---------- */
