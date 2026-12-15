@@ -9,11 +9,12 @@
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#8a5a2b">
+<meta name="theme-color" content="#08090d">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
 <body><title>Manthan V Trivedi</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<script>document.documentElement.classList.add('premium')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -303,6 +304,96 @@ html.bg-dots body { background-image: radial-gradient(color-mix(in srgb, var(--i
 html.bg-lines body { background-image: repeating-linear-gradient(0deg, transparent 0 31px, color-mix(in srgb, var(--rule) 60%, transparent) 31px 32px); background-attachment: fixed; }
 .month-tag { cursor: default; }
 
+/* ===================== PREMIUM SKIN (active when <html> has class "premium") =====================
+   Direction: "night observatory" — a deep midnight canvas, aurora light, glass panels, champagne-gold hairlines,
+   an elegant serif display with a clean modern body. */
+:root.premium.premium {
+  --paper: #08090d; --sheet: #12141b; --ink: #eeeae2; --ink-soft: #9b9aa6; --rule: #262833;
+  --phil: #b69cff; --chem: #5fd4c4; --pharma: #ff8fa3; --civil: #e8c27a; --pol: #86abff;
+  --gold: #e8c27a; --glass: rgba(255,255,255,.045); --glass-edge: rgba(255,255,255,.09);
+  --display: "Instrument Serif", "Cormorant Garamond", Georgia, serif; --body: "Manrope", "Segoe UI", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --dw: 400; color-scheme: dark;
+}
+.premium body { background: radial-gradient(1100px 620px at 12% -8%, rgba(182,156,255,.15), transparent 60%), radial-gradient(900px 520px at 96% 6%, rgba(95,212,196,.10), transparent 60%), radial-gradient(900px 700px at 50% 112%, rgba(232,194,122,.09), transparent 60%), #08090d; background-attachment: fixed; font-size: 1.02rem; letter-spacing: .005em; }
+.premium body::before { background: #08090d; }
+.premium .label { letter-spacing: .22em; color: #8d8879; }
+.premium ::selection { background: rgba(232,194,122,.35); color: #fff; }
+.premium .grain { position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.premium .glow { position: fixed; z-index: 0; width: 560px; height: 560px; left: 0; top: 0; margin: -280px 0 0 -280px; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle, rgba(232,194,122,.10), rgba(182,156,255,.05) 40%, transparent 70%); transition: opacity .4s; }
+.premium main, .premium footer { position: relative; z-index: 2; }
+
+/* header + dock as glass */
+.premium header.top { background: rgba(8,9,13,.55); backdrop-filter: blur(18px) saturate(140%); border-bottom: 1px solid var(--glass-edge); }
+.premium .brand { font-family: var(--display); font-weight: 400; font-size: 1.25rem; letter-spacing: .01em; }
+.premium .mono-mark { border-color: var(--gold); color: var(--gold); }
+.premium .mono-mark::after { border-color: rgba(232,194,122,.5); }
+.premium .top-links a { border-color: var(--glass-edge); background: var(--glass); }
+.premium .top-links a:hover { border-color: var(--gold); color: var(--gold); }
+.premium .dock { background: rgba(18,20,27,.7); backdrop-filter: blur(16px); border-color: var(--glass-edge); box-shadow: 0 20px 60px -20px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.06); }
+.premium .dock a.active { box-shadow: 0 0 22px -2px var(--c); }
+.premium #progress { height: 2px; background: linear-gradient(90deg, #b69cff, #e8c27a, #5fd4c4); box-shadow: 0 0 12px rgba(232,194,122,.6); }
+
+/* hero */
+.premium .hero::before { content: ""; position: absolute; width: 62vw; height: 62vw; max-width: 900px; max-height: 900px; right: -18vw; top: -24vw; border-radius: 50%;
+  background: radial-gradient(circle, rgba(182,156,255,.20), rgba(95,212,196,.08) 45%, transparent 68%); filter: blur(10px); animation: drift 22s ease-in-out infinite alternate; pointer-events: none; }
+@keyframes drift { to { transform: translate(-8vw, 10vw) scale(1.1); } }
+.premium .hero .wrap { padding-block: 96px 72px; }
+.premium .hero h1 { font-size: clamp(3.4rem, 9vw, 7.6rem); line-height: .9; letter-spacing: -.025em; }
+.premium .hero h1 .grad { font-style: italic; background: linear-gradient(100deg, #f6e5b8, #e8c27a 38%, #c9a6ff 72%, #7fdccf); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; }
+.premium .roles { color: var(--gold); }
+.premium .roles .caret { background: var(--gold); }
+.premium .tagline { font-family: var(--display); font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+.premium .sbtn { background: var(--glass); border-color: var(--glass-edge); padding: 9px 15px 9px 11px; }
+.premium .sbtn:hover { background: color-mix(in srgb, var(--c) 18%, transparent); color: var(--ink); border-color: var(--c); box-shadow: 0 0 24px -6px var(--c); }
+.premium .sbtn:hover i { background: var(--c); }
+.premium .marquee { background: linear-gradient(90deg, transparent, rgba(232,194,122,.06), transparent); border-color: var(--glass-edge); }
+.premium .marquee .track { color: #a7a39a; }
+.premium .marquee span b { color: var(--gold); }
+
+/* sections */
+.premium main { counter-reset: sec; }
+.premium section.subj { counter-increment: sec; border-bottom: 0; }
+.premium section.subj::before { width: 1px; background: linear-gradient(180deg, transparent, var(--c), transparent); opacity: .7; }
+.premium section.subj::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(232,194,122,.35), transparent); }
+.premium section.subj > .wrap { position: relative; padding-block: 104px; }
+.premium section.subj > .wrap::before { content: counter(sec, decimal-leading-zero); position: absolute; top: 40px; right: max(16px, env(safe-area-inset-right, 0px)); font-family: var(--display); font-size: clamp(5rem, 15vw, 12rem); line-height: 1;
+  color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.08); pointer-events: none; }
+.premium .subj h2 { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: .98; letter-spacing: -.015em; }
+.premium .subj .lede { font-size: 1.15rem; }
+.premium .tag .sym { border-radius: 50%; border-width: 1px; background: radial-gradient(circle, color-mix(in srgb, var(--c) 25%, transparent), transparent 70%); font-family: var(--display); font-weight: 400; font-size: 1.05rem; }
+
+/* glass surfaces */
+.premium :is(.panel, .news-item, .paper, .court button, .upsc, .desk, .book, .empty, .flip .f, .pq, .desk-news a, .news-empty, .el, .theme, .chip, .upsc-box, .themes) {
+  background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.018)); border: 1px solid var(--glass-edge);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 24px 60px -28px rgba(0,0,0,.8); }
+.premium :is(.panel, .upsc, .desk, .book) { border-radius: 22px; backdrop-filter: blur(8px); }
+.premium .themes { gap: 10px; background: none; border: 0; box-shadow: none; }
+.premium .theme { border-radius: 16px; }
+.premium .news-item:hover, .premium .paper:hover, .premium .court button:hover { border-color: color-mix(in srgb, var(--c, var(--gold)) 60%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--c, var(--gold)) 30%, transparent), 0 30px 60px -28px rgba(0,0,0,.9), 0 0 40px -18px var(--c, var(--gold)); }
+.premium .mini { background: var(--glass); border-color: var(--glass-edge); }
+.premium .mini:hover { border-color: var(--c, var(--gold)); color: var(--c, var(--gold)); }
+.premium .mini[aria-pressed="true"], .premium .mini[aria-selected="true"] { background: var(--c, var(--gold)); border-color: var(--c, var(--gold)); color: #0b0c10; box-shadow: 0 0 20px -6px var(--c, var(--gold)); }
+.premium .el:hover, .premium .el[aria-pressed="true"] { background: var(--c); color: #0b0c10; }
+.premium .dock a.active { color: #0b0c10; }
+.premium .mini.listen { background: linear-gradient(100deg, #f1d79b, #e8c27a); color: #14110a; border-color: transparent; }
+.premium .upsc-top, .premium .desk-top { background: linear-gradient(90deg, color-mix(in srgb, var(--c, var(--gold)) 16%, transparent), transparent); }
+.premium .desk-top h3 .badge, .premium .upsc-top h3 .badge { background: linear-gradient(100deg, #f1d79b, #e8c27a); color: #14110a; }
+.premium :is(.upsc-box, .desk-facts div, .kw span, .desk-kw span, .chip) { background: rgba(255,255,255,.035); }
+.premium .lr-card, .premium .minnie { background: rgba(16,18,25,.94); backdrop-filter: blur(20px); border-color: var(--glass-edge); }
+.premium .lr { background: rgba(4,5,8,.7); }
+.premium .mn-head { background: linear-gradient(90deg, rgba(232,194,122,.14), transparent); }
+.premium .mn-form button { background: linear-gradient(100deg, #f1d79b, #e8c27a); color: #14110a; }
+.premium .mn-msg.me { background: var(--gold); color: #14110a; }
+.premium .owl .hint { background: var(--gold); color: #14110a; }
+.premium .book-cover { background: linear-gradient(135deg, #3a2d63, #b69cff); }
+.premium .mail { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 5vw, 3rem); border-bottom-color: var(--gold); }
+.premium .socials a { background: var(--glass); border-color: var(--glass-edge); }
+.premium .socials a:hover { border-color: var(--gold); color: var(--gold); }
+.premium footer .wrap { justify-content: center; text-align: center; padding-block: 48px; border-top: 1px solid var(--glass-edge); }
+.premium .flip .b { background: linear-gradient(135deg, color-mix(in srgb, var(--c) 70%, #000), var(--c)); color: #fff; }
+
 /* UPSC daily desk */
 .desk { margin-top: 32px; border-radius: 18px; border: 1.5px solid color-mix(in srgb, var(--civil) 50%, var(--rule)); background: var(--sheet); overflow: hidden; }
 .desk-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 20px; background: linear-gradient(90deg, color-mix(in srgb, var(--civil) 18%, var(--sheet)), var(--sheet)); border-bottom: 1px solid var(--rule); }
@@ -465,7 +556,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="hero-text">
         <div class="label">Manthan’s learning journey</div>
         <h1>One mind, <span class="grad">many disciplines.</span></h1>
-        <p class="roles" aria-live="polite"><span id="role">Pharmaceutical science student</span><span class="caret"></span></p>
         <p class="tagline"><b>Driven by science.</b> Guided by thought.</p>
         <div class="subject-btns">
           <a class="sbtn" href="#philosophy" style="--c:var(--phil)"><i></i>Philosophy</a>
@@ -712,6 +802,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       ['#f5efea','#fffaf6','#241612','#6b544c','#e4d4cb','#6e3f8e','#0f766e','#c2410c','#a16207','#1e3a8a'], ['#160e0b','#201511','#f3e7e1','#bba49a','#3a2822','#c296dc','#4fc6b7','#f5915c','#e4b452','#8da2ee']],
     ['Winter Notebook', null, 800, null, null, 'hero-left head-left r-soft', null, null]
   ];
+  if (document.documentElement.classList.contains('premium')) {
+    // Premium skin: its own fonts, a film-grain layer and a soft light that follows the cursor.
+    var pl = document.createElement('link'); pl.rel = 'stylesheet';
+    pl.href = 'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap';
+    document.head.appendChild(pl);
+    var gr = document.createElement('div'); gr.className = 'grain'; gr.setAttribute('aria-hidden', 'true'); document.body.appendChild(gr);
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(pointer: fine)').matches) {
+      var gl = document.createElement('div'); gl.className = 'glow'; gl.setAttribute('aria-hidden', 'true'); document.body.appendChild(gl);
+      var gx = 0, gy = 0, pend = false;
+      addEventListener('pointermove', function (e) { gx = e.clientX; gy = e.clientY; if (!pend) { pend = true; requestAnimationFrame(function () { pend = false; gl.style.transform = 'translate(' + gx + 'px,' + gy + 'px)'; }); } }, { passive: true });
+    }
+    return;
+  }
   var m = new Date().getMonth();
   try { var q = parseInt(new URLSearchParams(location.search).get('layout'), 10); if (q >= 1 && q <= 12) m = q - 1; } catch (e) {}
   var t = T[m], root = document.documentElement;
@@ -756,9 +859,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   addEventListener('scroll', spy, { passive: true }); spy();
 
   /* ---------- typewriter roles ---------- */
-  var roles = ['Pharmaceutical science student', 'Chemistry enthusiast', 'Reader of philosophy', 'Civil services learner', 'Follower of politics', 'All-rounder in progress'];
+  var roles = ['Chemistry enthusiast', 'Reader of philosophy', 'Civil services learner', 'Follower of politics', 'All-rounder in progress'];
   var roleEl = document.getElementById('role');
-  if (!reduce) {
+  if (!reduce && roleEl) {
     var ri = 0, ci = roles[0].length, del = true;
     setTimeout(function tick() {
       var w = roles[ri];
