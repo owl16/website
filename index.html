@@ -721,7 +721,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   function vars(p) { return names.map(function (n, i) { return n + ':' + p[i]; }).join(';'); }
   var css = ':root{--dw:' + t[2] + (t[1] ? ';--display:"' + t[1] + '","Segoe UI",system-ui,sans-serif;--body:"' + t[4] + '",Georgia,serif' : '') + (t[6] ? ';' + vars(t[6]) : '') + '}';
   if (t[7]) css += '@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){' + vars(t[7]) + ';color-scheme:dark}}:root[data-theme="dark"]{' + vars(t[7]) + ';color-scheme:dark}';
-  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var st = document.createElement('style'); st.textContent = css; document.body.appendChild(st); // after the main stylesheet, so it wins
   if (t[3]) { var ln = document.createElement('link'); ln.rel = 'stylesheet'; ln.href = 'https://fonts.googleapis.com/css2?family=' + t[3] + '&display=swap'; document.head.appendChild(ln); }
   var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   var fw = document.querySelector('footer .wrap');
