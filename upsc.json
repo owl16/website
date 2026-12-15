@@ -1,148 +1,278 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "days": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "papers": {
         "gs1": {
           "label": "GS I",
-          "area": "Art & Culture · Heritage",
-          "topic": "Sarnath on the World Heritage List and India's growing Tentative List",
-          "why": "Sarnath was inscribed as a UNESCO World Heritage Site in July 2026, and five more Indian sites were added to the Tentative List in September, taking it to 78. Heritage sites linked to Buddhism are a favourite UPSC theme.",
+          "area": "Art & Culture · Intangible heritage",
+          "topic": "Henna traditions on UNESCO's list: India's 17th intangible heritage element",
+          "why": "At the 21st session of UNESCO's Intergovernmental Committee in Xiamen, China, India joined a UAE-led multinational inscription of henna rituals and practices, taking its count of elements on the Representative List to 17. Intangible heritage, the 2003 Convention and India's list of elements are recurring Prelims topics, and living traditions feed Mains questions on culture and society.",
           "news": [
-            { "title": "Ancient Buddhist site of Sarnath inscribed on UNESCO World Heritage List", "source": "News On AIR", "date": "2026-07-25", "url": "https://newsonair.gov.in/ancient-buddhist-site-of-sarnath-inscribed-on-unesco-world-heritage-list/" },
-            { "title": "Five new heritage sites and proposals added to India's UNESCO Tentative List", "source": "News On AIR", "date": "2026-09-29", "url": "https://newsonair.gov.in/five-new-heritage-sites-and-proposals-added-to-indias-unesco-tentative-list/" }
+            {
+              "title": "UNESCO inscribes henna rituals and practices on Representative List",
+              "source": "News On AIR",
+              "date": "2026-12-04",
+              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
+            },
+            {
+              "title": "Henna inscribed on UNESCO list, India's tally reaches 17",
+              "source": "Swarajya",
+              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
+            }
           ],
           "points": [
-            "Sarnath, near Varanasi, is where the Buddha gave his first sermon (Dhammacakkappavattana Sutta), 'setting the wheel of Dhamma in motion'.",
-            "Key monuments: Dhamek Stupa, Dharmarajika Stupa, Chaukhandi Stupa and the Mauryan Ashokan pillar.",
-            "The Lion Capital of Ashoka from Sarnath was adopted as India's national emblem on 26 January 1950; the Dharma Chakra on it appears on the national flag.",
-            "Sarnath is one of the four main Buddhist pilgrimage sites, with Lumbini (birth), Bodh Gaya (enlightenment) and Kushinagar (Mahaparinirvana).",
-            "A site must be on a country's Tentative List before it can be nominated for the World Heritage List.",
-            "Newly added to the Tentative List: the Bagh Cave paintings, the Chambal Valley temples and Gupta-era Udaigiri, among others."
+            "Intangible cultural heritage (ICH) means living practices, expressions, knowledge and skills that communities pass on and recognise as part of their heritage.",
+            "UNESCO's Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003; India ratified it in 2005.",
+            "Five domains: oral traditions; performing arts; social practices, rituals and festive events; knowledge about nature and the universe; traditional craftsmanship.",
+            "Three lists: the Representative List, the List in Need of Urgent Safeguarding, and the Register of Good Safeguarding Practices.",
+            "India's elements include Kutiyattam, Vedic chanting and Ramlila (2008), Ramman (2009), Chhau, Kalbelia and Mudiyettu (2010), Yoga and Navroz (2016), Kumbh Mela (2017), Durga Puja in Kolkata (2021), Garba (2023), Deepavali (2025) and henna (2026).",
+            "The Sangeet Natak Akademi (Ministry of Culture) is the nodal body for ICH nominations; multinational nominations and extensions, like henna and Navroz, show shared regional culture."
           ],
           "facts": [
-            "The Lion Capital of Ashoka is made of polished Chunar sandstone and is kept in the Sarnath Museum.",
-            "Bodh Gaya's Mahabodhi Temple Complex was inscribed on the World Heritage List in 2002."
+            "Henna (mehndi) comes from the plant Lawsonia inermis; its colour comes from the dye molecule lawsone.",
+            "Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) were inscribed on the Representative List just before Deepavali (2025)."
           ],
           "questions": [
-            { "type": "Mains · 150 words", "q": "Discuss the significance of Sarnath in the history of Buddhism and its contribution to Mauryan art.", "hints": ["First sermon and the idea of the Dhamma Chakra", "Ashoka's patronage: pillar, stupas, edicts", "Mauryan polish and animal capitals; Lion Capital as national emblem", "Pilgrimage circuit and soft power today"] },
-            { "type": "Mains · 250 words", "q": "World Heritage tags bring both recognition and pressure. Examine the challenges of conserving India's heritage sites after inscription.", "hints": ["Over-tourism and urban encroachment", "Funding and ASI capacity", "Community participation and livelihoods", "Examples: Hampi, Sarnath; Heritage Impact Assessment"] },
-            { "type": "Prelims", "q": "Which of the following is correctly matched? 1. Sarnath – First sermon 2. Kushinagar – Enlightenment 3. Lumbini – Birth", "hints": ["Answer: 1 and 3 only. Kushinagar is the site of the Mahaparinirvana; enlightenment was at Bodh Gaya."] }
+            {
+              "type": "Prelims",
+              "q": "Which of the following elements of India are inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity? 1. Garba  2. Kumbh Mela  3. Navroz  4. Chhau. Select: (a) 1 and 2 only (b) 2, 3 and 4 only (c) 1, 3 and 4 only (d) 1, 2, 3 and 4",
+              "hints": ["Answer: (d) — all four are inscribed: Garba (2023), Kumbh Mela (2017), Navroz (2016, multinational) and Chhau (2010)."]
+            },
+            {
+              "type": "Prelims",
+              "q": "With reference to the UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, consider: 1. It maintains a List in Need of Urgent Safeguarding. 2. Only one country can nominate an element. Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
+              "hints": ["Answer: (a) — the Convention has an urgent-safeguarding list, and multinational nominations (e.g. henna, Navroz) are allowed."]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "What is intangible cultural heritage? How does UNESCO recognition help safeguard India's living traditions, and what are its limits?",
+              "hints": ["Define ICH and the five domains of the 2003 Convention", "Benefits: visibility, documentation, pride, tourism, funding", "Limits: commercialisation, freezing of living practice, community ownership", "Steps: National ICH inventory, Sangeet Natak Akademi, support to practitioners"]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Shared cultural practices across South and West Asia reflect centuries of exchange. Discuss with examples, and explain how such heritage can support India's cultural diplomacy.",
+              "hints": ["Examples: Navroz, henna, Sufi music, cuisine, textiles", "Trade and migration routes (Indian Ocean, Silk Routes)", "Multinational UNESCO nominations as soft power", "Link to India's neighbourhood and Gulf policy"]
+            }
           ],
-          "keywords": ["Sarnath", "Dhamek Stupa", "Lion Capital", "Tentative List", "World Heritage Committee"]
+          "keywords": ["Intangible cultural heritage", "UNESCO 2003 Convention", "Representative List", "Sangeet Natak Akademi", "Multinational nomination", "Henna"]
         },
         "gs2": {
           "label": "GS II",
-          "area": "Polity · Parliament",
-          "topic": "A short Winter Session: sittings, scrutiny and supplementary grants",
-          "why": "Parliament's Winter Session runs only from 21 to 30 December 2026, mainly to pass supplementary demands for grants, after a special sitting took up the delimitation bills. Shrinking sittings are a recurring Mains theme.",
+          "area": "International Relations · India and its neighbourhood",
+          "topic": "The Ganga Water Treaty lapses: India–Bangladesh water sharing at a crossroads",
+          "why": "The 30-year India–Bangladesh treaty on sharing Ganga waters at Farakka, signed in December 1996, expired on 12 December 2026 with no agreed successor. The treaty only covered the dry season, so a new arrangement is needed before January; the issue tests India's 'Neighbourhood First' policy and transboundary river diplomacy.",
           "news": [
-            { "title": "Parliament Winter Session from December 21 to 30", "source": "Deccan Herald", "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330" },
-            { "title": "Parliament Winter Session scheduled for 21–30 December 2026", "source": "The Quint", "url": "https://www.thequint.com/news/breaking-news/parliament-winter-session-dates-duration-christmas-holiday-considered" }
+            {
+              "title": "With no consensus, Ganga Water Treaty expires on Dec 12",
+              "source": "Deccan Chronicle",
+              "date": "2026-12-12",
+              "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
+            },
+            {
+              "title": "India-Bangladesh face fresh diplomatic challenge as water treaty set to expire",
+              "source": "The Kathmandu Post",
+              "date": "2026-12-08",
+              "url": "https://kathmandupost.com/world/2026/12/08/india-bangladesh-face-fresh-diplomatic-challenge-as-water-treaty-set-to-expire"
+            },
+            {
+              "title": "Ganga treaty: experts differ on terms but agree talks cannot wait",
+              "source": "Down To Earth",
+              "url": "https://www.downtoearth.org.in/amp/story/rivers/india-bangladesh-ganga-treaty-experts-differ-on-terms-but-agree-talks-cannot-wait"
+            }
           ],
           "points": [
-            "Article 85: the President summons and prorogues Parliament; no more than six months may pass between two sessions.",
-            "The Constitution fixes no minimum number of sitting days; the three-session pattern is a convention.",
-            "The National Commission to Review the Working of the Constitution (NCRWC, 2002) recommended at least 120 sitting days a year for Lok Sabha and 100 for Rajya Sabha.",
-            "Article 115 covers supplementary, additional and excess grants; Article 114 requires an Appropriation Act before money leaves the Consolidated Fund.",
-            "Tools of scrutiny that need sitting days: Question Hour, Zero Hour, committee reports, debates on bills.",
-            "Reform ideas: a fixed parliamentary calendar, more referral of bills to committees, opposition-led agenda days."
+            "The Ganga Water Sharing Treaty was signed on 12 December 1996 for 30 years; it set a formula for sharing the river's lean-season flow at the Farakka Barrage from 1 January to 31 May, in 10-day periods.",
+            "The Farakka Barrage (West Bengal) was commissioned in 1975 to divert water into the Bhagirathi–Hooghly to keep Kolkata port navigable, which became the root of the dispute with Bangladesh.",
+            "The treaty has no automatic renewal; it can be renewed only by mutual consent. India has signalled it wants a fresh agreement reflecting current needs.",
+            "India and Bangladesh share 54 rivers; the Joint Rivers Commission (set up in 1972) is the main bilateral mechanism. The Teesta water-sharing deal is still pending.",
+            "Key issues: lower flows due to upstream use and climate change, salinity in Bangladesh's south-west, the Sundarbans, Kolkata port's needs, and West Bengal's role as a stakeholder State.",
+            "International principles: equitable and reasonable use and no significant harm (Helsinki Rules 1966; UN Watercourses Convention 1997, which India has not joined)."
           ],
           "facts": [
-            "Article 118 lets each House make its own rules of procedure.",
-            "A Money Bill can be introduced only in the Lok Sabha, on the President's recommendation (Article 110 and 117)."
+            "The 1996 Ganga treaty was signed by Prime Ministers H.D. Deve Gowda and Sheikh Hasina; Farakka Barrage is in West Bengal's Murshidabad district.",
+            "The Ganga is called the Padma after it enters Bangladesh; it later joins the Brahmaputra (Jamuna) and the Meghna."
           ],
           "questions": [
-            { "type": "Mains · 250 words", "q": "The declining number of sitting days weakens Parliament's ability to hold the executive accountable. Critically examine and suggest reforms.", "hints": ["Data trend and NCRWC benchmark", "Question Hour, committees and debate as accountability tools", "Counter-view: productivity matters more than days", "Reforms: fixed calendar, committee referral, opposition days"] },
-            { "type": "Mains · 150 words", "q": "What are supplementary demands for grants? How do they reflect on the quality of budgeting?", "hints": ["Article 115 and the process", "Signals of poor estimation or new needs", "Role of the Public Accounts Committee and CAG"] },
-            { "type": "Prelims", "q": "Under the Constitution of India, the maximum gap permitted between two sessions of Parliament is:", "hints": ["Answer: six months (Article 85)."] }
+            {
+              "type": "Mains · 250 words",
+              "q": "The expiry of the Ganga Water Treaty is both a challenge and an opportunity for India–Bangladesh relations. Discuss the issues involved and suggest the elements of a new water-sharing framework.",
+              "hints": ["Background: 1996 treaty, Farakka, lean-season sharing", "Issues: reduced flows, climate change, Teesta, domestic federal politics, trust deficit", "Framework: basin-wide approach, data sharing, minimum guaranteed flow, dispute-resolution clause, joint projects", "Link to Neighbourhood First and Act East"]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "What role should States play in India's transboundary water agreements? Illustrate with the Teesta and Ganga cases.",
+              "hints": ["Water is a State subject (Entry 17, State List) but treaties are a Union subject", "West Bengal's objections on Teesta", "Cooperative federalism: consult States early", "Article 253 and the federal balance"]
+            },
+            {
+              "type": "Prelims",
+              "q": "With reference to the India–Bangladesh Ganga Water Treaty of 1996, consider: 1. It governed sharing of water at the Farakka Barrage during the dry season. 2. It was renewed automatically after 30 years. Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
+              "hints": ["Answer: (a) — it covered lean-season sharing (1 Jan–31 May) at Farakka; it had no automatic renewal and lapsed on 12 December 2026."]
+            }
           ],
-          "keywords": ["Article 85", "Article 115", "NCRWC", "Appropriation Act", "Parliamentary committees"]
+          "keywords": ["Ganga Water Treaty 1996", "Farakka Barrage", "Joint Rivers Commission", "Teesta", "Neighbourhood First", "Transboundary rivers"]
         },
         "gs3": {
           "label": "GS III",
-          "area": "Economy · Environment",
-          "topic": "RBI raises growth forecast to 7.5%: strong GDP, and the climate-finance question",
-          "why": "On 4 December 2026 the RBI raised its FY27 GDP growth projection to 7.5% from 7.1%, after Q2 growth of 7.9%. At COP31, India again pressed developed countries on climate finance. Growth with sustainability is a core GS III theme.",
+          "area": "Economy · External sector & trade",
+          "topic": "India's trade pact push: Canada CEPA concluded, India–EU FTA up for signing",
+          "why": "During PM Modi's tour, India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement, and the EU Council cleared the India–EU free trade agreement for signing in Brussels on 16 December. These deals mark a shift in India's trade policy after it stayed out of RCEP in 2019, and are central to questions on exports, manufacturing and the rules of global trade.",
           "news": [
-            { "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1%", "source": "Siasat", "date": "2026-12-04", "url": "https://www.siasat.com/rbi-raises-fy27-gdp-growth-forecast-to-7-5-pc-from-7-1-pc-3593232/amp/" },
-            { "title": "COP31: India urges developed countries to fulfil climate finance obligations", "source": "Down To Earth", "url": "https://www.downtoearth.org.in/climate-change/cop31-india-urges-developed-countries-to-fulfil-climate-finance-obligations" }
+            {
+              "title": "India, Canada announce trade deal: how do they each gain?",
+              "source": "Al Jazeera",
+              "date": "2026-12-13",
+              "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+            },
+            {
+              "title": "Brussels greenlights EU–India trade pact, sets December 16 signing",
+              "source": "Business Today",
+              "date": "2026-12-10",
+              "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
+            },
+            {
+              "title": "21 agreements signed in trade, investment, energy, critical minerals, defence and technology",
+              "source": "News On AIR",
+              "date": "2026-12-13",
+              "url": "https://newsonair.gov.in/21-agreements-signed-in-trade-investment-energy-critical-minerals-defence-and-technology/"
+            }
           ],
           "points": [
-            "Monetary Policy Committee: six members (three from the RBI including the Governor, three nominated by the government), set up under Section 45ZB of the RBI Act.",
-            "India follows flexible inflation targeting: CPI inflation target of 4% with a band of ±2%.",
-            "High GDP growth raises questions about its quality: employment, private investment, rural demand and inequality.",
-            "Climate finance: developed countries' commitments under the UNFCCC and Paris Agreement; India stresses 'common but differentiated responsibilities and respective capabilities' (CBDR-RC).",
-            "India's updated NDC targets include cutting the emissions intensity of GDP by 45% from 2005 levels by 2030 and about 50% of installed power capacity from non-fossil sources by 2030.",
-            "Link for answers: green growth needs both domestic investment and predictable international finance."
+            "FTA vs CEPA/CECA: an FTA mainly cuts tariffs on goods; a CEPA or CECA is broader, also covering services, investment, intellectual property and regulatory cooperation.",
+            "India's recent pacts: India–UAE CEPA and India–Australia ECTA (2022), India–EFTA TEPA (signed 2024), India–UK CETA (signed 2025), and now Canada (concluded) and the EU (signing).",
+            "India–EU talks began in 2007, stalled in 2013, restarted in 2022 and concluded in January 2026; after signing, the pact needs European Parliament consent before it takes effect.",
+            "Gains: lower tariffs for labour-intensive exports (textiles, leather, gems, marine products), services and mobility, investment and supply-chain diversification away from single-country dependence.",
+            "Concerns: rules of origin, non-tariff barriers, the EU's Carbon Border Adjustment Mechanism (CBAM) on steel and aluminium, protection of farmers and dairy, and patent rules on generic medicines.",
+            "Readiness: PLI schemes, logistics (PM Gati Shakti, National Logistics Policy 2022), quality standards and MSME support decide whether India can use these preferences."
           ],
           "facts": [
-            "The MPC was first constituted in 2016 after amendments to the RBI Act.",
-            "India's net-zero target year, announced at COP26 in Glasgow, is 2070."
+            "India withdrew from the RCEP negotiations in November 2019.",
+            "The EU's CBAM is a charge on the carbon content of imports such as iron and steel, aluminium, cement, fertilisers, electricity and hydrogen."
           ],
           "questions": [
-            { "type": "Mains · 250 words", "q": "Despite high GDP growth, concerns about job creation and the quality of growth persist in India. Examine.", "hints": ["Growth numbers vs employment elasticity", "Formal vs informal jobs; female labour participation", "Private investment and manufacturing share", "Way forward: labour-intensive sectors, skilling, MSMEs"] },
-            { "type": "Mains · 250 words", "q": "Climate finance is the missing link between ambition and action. Discuss with reference to India's position at recent COPs.", "hints": ["Unmet finance pledges and the new goal", "Adaptation vs mitigation funding", "CBDR-RC and equity", "Domestic tools: green bonds, carbon market"] },
-            { "type": "Prelims", "q": "Consider the following about the Monetary Policy Committee: 1. It has six members. 2. The Governor has a casting vote in case of a tie. 3. All members are appointed by the RBI.", "hints": ["Answer: 1 and 2 only. Three members are nominated by the Central Government."] }
+            {
+              "type": "Mains · 250 words",
+              "q": "India's recent free trade agreements with developed economies mark a shift in its trade policy. Examine the opportunities and challenges they present for Indian manufacturing and MSMEs.",
+              "hints": ["Shift from RCEP exit to deals with UAE, Australia, EFTA, UK, Canada, EU", "Opportunities: market access, investment, services, GVCs", "Challenges: CBAM, standards, rules of origin, low FTA utilisation", "Way forward: competitiveness, logistics, export promotion, FTA awareness"]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "What is the Carbon Border Adjustment Mechanism? Discuss its implications for India's exports.",
+              "hints": ["Definition and covered sectors", "Impact on steel and aluminium exporters", "Equity: common but differentiated responsibilities", "India's options: carbon market (CCTS), green steel, negotiation"]
+            },
+            {
+              "type": "Prelims",
+              "q": "Consider: 1. A Comprehensive Economic Partnership Agreement usually covers services and investment besides trade in goods. 2. India is a member of the Regional Comprehensive Economic Partnership (RCEP). Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
+              "hints": ["Answer: (a) — CEPAs are broader than goods-only FTAs; India left RCEP talks in 2019 and is not a member."]
+            }
           ],
-          "keywords": ["MPC", "Flexible inflation targeting", "GDP growth", "Climate finance", "CBDR-RC", "NDC"]
+          "keywords": ["CEPA", "India–EU FTA", "CBAM", "Rules of origin", "RCEP", "Export competitiveness"]
         },
         "gs4": {
           "label": "GS IV",
-          "area": "Ethics · Case study",
-          "topic": "Access to medicines: affordability, innovation and justice",
-          "why": "This week the FDA began reviewing a generic version of tirzepatide, and new biosimilars await decisions. Who gets life-saving medicines, and at what price, is a classic GS IV dilemma.",
+          "area": "Ethics · Public administration & accountability",
+          "topic": "Hooch tragedies: duty, complicity and courage in local administration",
+          "why": "A PTI roundup counts at least 150 deaths in nine suspected illicit-liquor tragedies in India in 2026, with Odisha's Balasore the worst hit. Such tragedies keep recurring because of weak enforcement, nexus between bootleggers and local officials, and neglect of poor consumers — a classic GS IV setting on integrity, accountability and compassion.",
           "news": [
-            { "title": "Regulatory tracker: FDA starts review of Sandoz's generic tirzepatide", "source": "Fierce Pharma", "url": "https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026" },
-            { "title": "FDA decisions expected in December 2026", "source": "Prime Therapeutics", "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026" }
+            {
+              "title": "150 killed in 9 suspected hooch tragedies across India in 2026",
+              "source": "Oneindia (PTI)",
+              "date": "2026-12-09",
+              "url": "https://www.oneindia.com/india/150-killed-in-9-suspected-hooch-tragedies-across-india-in-2026-odishas-balasore-worst-hit-8283701.html"
+            },
+            {
+              "title": "India and the problem of toxic liquor: 5 worst hooch tragedies in 10 years",
+              "source": "ThePrint",
+              "url": "https://theprint.in/feature/india-and-the-problem-of-toxic-liquor-5-worst-hooch-tragedies-in-10-years/2945353/"
+            }
           ],
           "points": [
-            "Stakeholders: patients, innovator companies, generic makers, government, doctors, future patients who need new research.",
-            "Utilitarian view: maximise health for the most people, which favours cheap generics.",
-            "Rights-based view: access to essential medicines is part of the right to life (Article 21 has been read to include health).",
-            "Rawls' difference principle: arrange policy so it benefits the least advantaged.",
-            "Counter-concern: without fair returns, companies may invest less in new cures.",
-            "Indian tools: compulsory licensing under Section 84 of the Patents Act, 1970; Section 3(d) against 'evergreening'; price control by NPPA."
+            "Stakeholders: victims and families (mostly poor daily-wage workers), district administration, police and excise staff, bootleggers, local politicians, health workers, media.",
+            "Values at stake: integrity and incorruptibility, accountability, compassion for the weakest, courage to act against powerful networks, objectivity in inquiry.",
+            "Ethical failures: tolerance of illicit trade in return for bribes ('complicity by silence'), delayed medical response, scapegoating junior staff.",
+            "Constitutional and legal angle: Article 47 (DPSP) directs the State to work towards prohibition of intoxicating drinks injurious to health; liquor is a State subject (State List Entry 8).",
+            "Prohibition debates: total bans (e.g. Gujarat, Bihar) can push trade underground; regulation, awareness and de-addiction may protect lives better.",
+            "Public-health response: methanol poisoning needs fast diagnosis, antidotes and dialysis; prepared district hospitals save lives."
           ],
           "facts": [
-            "India's first compulsory licence was granted in 2012 to Natco for Bayer's cancer drug Nexavar (sorafenib).",
-            "In Novartis v. Union of India (2013), the Supreme Court upheld Section 3(d) and refused a patent for a new form of Glivec."
+            "Methanol, often found in spurious liquor, is broken down in the body to formic acid, which can cause blindness and death.",
+            "Article 47 is a Directive Principle: it directs the State to raise nutrition and public health and to bring about prohibition of intoxicating drinks and drugs injurious to health, except for medicinal purposes."
           ],
           "questions": [
-            { "type": "Case study · 250 words", "q": "You head a state health department. A new cancer drug costs ₹2 lakh a month; a generic maker offers it at a tenth of the price if the state backs a compulsory licence, but the innovator warns it will stop launching new drugs in India. What will you do? Justify your choice.", "hints": ["Identify stakeholders and the dilemma", "Options: negotiate, compulsory licence, pooled procurement, patient-assistance scheme", "Apply utilitarian, rights-based and Rawlsian lenses", "Choose a balanced course with transparency"] },
-            { "type": "Mains · 150 words", "q": "Is access to affordable medicine a question of law, economics or ethics? Discuss.", "hints": ["Law: Article 21, Patents Act", "Economics: incentives, market failure", "Ethics: justice, compassion, duty of care"] }
+            {
+              "type": "Case study · 250 words",
+              "q": "You have just joined as District Magistrate of a district where 30 people died last month after drinking spurious liquor. Inquiry papers suggest that some excise and police officials, who are close to a local legislator, were aware of the illicit units. Victims' families are angry and the media is demanding action. Some colleagues advise you to suspend a few junior constables and move on. (a) Identify the ethical issues. (b) What options do you have? (c) What course of action will you take, and why?",
+              "hints": ["Issues: corruption and collusion, accountability vs scapegoating, political pressure, the right to life and dignity of the poor", "Options: token suspensions; a full, fair inquiry; seek transfer; act only on the legal side", "Course: immediate relief and treatment, an impartial time-bound inquiry, action on all culpable officials regardless of rank, crackdown on supply, community awareness", "Long term: SOPs for methanol poisoning, whistle-blower channels, de-addiction centres"]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "\"Corruption at the cutting edge of administration often costs lives, not just money.\" Discuss with reference to recurring hooch tragedies.",
+              "hints": ["Nexus of officials and bootleggers", "Lack of accountability and fear", "Integrity as a public value", "Institutional fixes: rotation, vigilance, citizen charters"]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Should the State impose total prohibition to protect public health? Examine the ethical arguments on both sides.",
+              "hints": ["Paternalism vs individual liberty (Mill's harm principle)", "Article 47 and Gandhian view", "Consequences: illicit trade, loss of revenue, enforcement burden", "Middle path: regulation, awareness, treatment"]
+            }
           ],
-          "keywords": ["Distributive justice", "Compulsory licensing", "Section 3(d)", "Article 21", "Rawls"]
+          "keywords": ["Integrity", "Accountability", "Article 47", "Collusive corruption", "Compassion", "Paternalism vs liberty"]
         },
         "essay": {
           "label": "Essay",
-          "area": "Essay paper",
-          "topic": "Essay themes from this week's news",
-          "why": "UPSC essay topics are usually philosophical lines that need examples from current affairs. Here are likely themes built from this week's news, with an outline for the first one.",
+          "area": "Essay · Themes from this week's news",
+          "topic": "Rivers, trade, heritage and duty: essay themes from the week",
+          "why": "This week's news — the lapse of the Ganga Water Treaty, India's new trade pacts with Canada and the EU, henna joining UNESCO's heritage list, Human Rights Day and recurring hooch tragedies — raises deeper questions about cooperation, trust, identity and responsibility. These map well onto UPSC's philosophical essay style.",
           "news": [
-            { "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1%", "source": "Siasat", "date": "2026-12-04", "url": "https://www.siasat.com/rbi-raises-fy27-gdp-growth-forecast-to-7-5-pc-from-7-1-pc-3593232/amp/" },
-            { "title": "Parliament Winter Session from December 21 to 30", "source": "Deccan Herald", "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330" }
+            {
+              "title": "With no consensus, Ganga Water Treaty expires on Dec 12",
+              "source": "Deccan Chronicle",
+              "date": "2026-12-12",
+              "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
+            },
+            {
+              "title": "India, Canada announce trade deal: how do they each gain?",
+              "source": "Al Jazeera",
+              "date": "2026-12-13",
+              "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
+            },
+            {
+              "title": "Vice President calls human rights a shared responsibility of every citizen",
+              "source": "Tripura Star News",
+              "date": "2026-12-10",
+              "url": "https://www.tripurastarnews.com/vice-president-calls-for-making-human-rights-a-shared-responsibility-of-every-citizen-at-nhrc-programme-commemorating-human-rights-day/"
+            }
           ],
           "points": [
-            "Outline for “Growth that does not reach people is only a statistic”: open with a short story of a fast-growing district with jobless youth.",
-            "Body 1: what growth numbers measure, and what they miss (jobs, health, inequality, environment).",
-            "Body 2: Amartya Sen's idea of development as freedom; capabilities over income.",
-            "Body 3: examples from India: digital public infrastructure, welfare delivery, but also informal work and urban stress.",
-            "Counter-view: growth funds welfare; redistribution needs a growing pie.",
-            "Conclusion: a balanced line about growth as means, people as the end."
+            "Theme 1 — 'Rivers do not know borders, but people must learn to share them': water as a common good; upstream–downstream ethics; from conflict to cooperation (Indus, Ganga, Mekong).",
+            "Theme 2 — 'Trade is built on tariffs, but it lasts on trust': trade as peace-building; interdependence vs dependence; fairness for small producers.",
+            "Theme 3 — 'Culture travels further than armies': shared heritage like henna and Navroz as bridges between peoples; identity that is open, not closed.",
+            "Theme 4 — 'Rights are guarded best by citizens who know their duties': link to Human Rights Day and Fundamental Duties.",
+            "Suggested outline: hook (a short story or image) → meaning of the theme → historical and philosophical view → Indian context with examples → counter-view → balanced way forward → reflective conclusion.",
+            "Use multiple dimensions: social, economic, political, ethical, environmental and global."
           ],
           "facts": [
-            "A good essay uses 3 to 4 dimensions (social, economic, political, ethical, environmental) and real examples.",
-            "Keep the introduction and conclusion short and linked; the examiner reads them first and last."
+            "Writing tip: open with a concrete image (for example, a Farakka fisherman in the dry season) before moving to the abstract idea; it makes the essay memorable.",
+            "Writing tip: give each paragraph one idea and one example, and always include a fair counter-argument before your conclusion."
           ],
           "questions": [
-            { "type": "Essay · 1000–1200 words", "q": "Growth that does not reach people is only a statistic.", "hints": ["Use the outline beside", "Data: GDP vs jobs", "Thinkers: Amartya Sen, Gandhi's talisman"] },
-            { "type": "Essay · 1000–1200 words", "q": "A Parliament that does not sit cannot speak for the people.", "hints": ["Deliberation as the heart of democracy", "Sitting days, committees, opposition voice", "Counter-view: efficiency and outcomes"] },
-            { "type": "Essay · 1000–1200 words", "q": "Heritage is not what we inherit, but what we choose to protect.", "hints": ["Sarnath and the World Heritage tag", "Living vs dead heritage; communities", "Development vs conservation"] },
-            { "type": "Essay · 1000–1200 words", "q": "Truth without compassion is cold; compassion without truth is blind.", "hints": ["Ethics in governance and personal life", "Examples: whistleblowers, welfare delivery, medicine pricing", "Balance as the highest value"] }
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Rivers unite what borders divide.",
+              "hints": ["Rivers as civilisational cradles", "Treaty successes and failures (Indus Waters Treaty, Ganga, Teesta)", "Climate change as a stress test for sharing", "Ethics of the upstream: power and responsibility"]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Trade is the continuation of trust by other means.",
+              "hints": ["Historic trade routes and cultural exchange", "Modern FTAs and interdependence", "When trade becomes a weapon: sanctions, tariffs", "Trust, fairness and inclusion as foundations"]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "A right is only as strong as the conscience that guards it.",
+              "hints": ["Legal rights vs moral culture", "Role of citizens, institutions and civil servants", "Examples: dignity of the poor, hooch victims, marginalised groups", "Duties as the other face of rights"]
+            }
           ],
-          "keywords": ["Development as freedom", "Deliberative democracy", "Heritage", "Compassion", "Gandhi's talisman"]
+          "keywords": ["Shared resources", "Interdependence", "Trust", "Cultural identity", "Rights and duties", "Conscience"]
         }
       }
     }

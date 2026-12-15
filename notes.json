@@ -1,130 +1,133 @@
 {
   "philosophy": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "items": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-15",
         "paper": "GS IV · Ethics",
-        "topic": "Kant's categorical imperative and impartiality in public service",
-        "summary": "Kant argued that a moral act follows a rule you could want everyone to follow, and treats people as ends in themselves. Both ideas map directly onto the values expected of a civil servant.",
+        "topic": "Human dignity as the foundation of human rights and public service",
+        "summary": "Human Rights Day (10 December) marks the adoption of the Universal Declaration of Human Rights in 1948. For a civil servant, dignity is not only a legal right but an ethical value that should shape every interaction with citizens. The Vice President's call to treat rights as a shared duty links rights to civic virtue.",
         "points": [
-          "Formula of universal law: act only on a maxim you could will to become a universal law.",
-          "Formula of humanity: never treat a person merely as a means to an end.",
-          "Deontology judges the act and the duty behind it, not only its consequences (contrast with utilitarianism).",
-          "Link to civil service values: impartiality, non-partisanship, objectivity and equal treatment of citizens.",
-          "Use in answers: a Kantian officer refuses a 'small' bribe because the rule 'officers may take bribes' cannot be universalised."
+          "Dignity means every person has intrinsic worth and must never be treated merely as a means; rights are its legal expression.",
+          "Indian sources: the Preamble assures 'the dignity of the individual'; the Supreme Court has read a right to live with dignity into Article 21 (e.g. Francis Coralie Mullin, 1981).",
+          "Gandhi's 'talisman' (recall the face of the poorest person) and Ambedkar's stress on social dignity give a home-grown ethical basis for rights.",
+          "Rights and duties go together: Article 51A lists Fundamental Duties, and Gandhi held that rights flow from duties well performed.",
+          "In administration, dignity shows in courtesy at the counter, privacy of records, humane policing and accessible services for persons with disabilities.",
+          "Institutional checks: the Protection of Human Rights Act, 1993 created the NHRC and State Human Rights Commissions."
         ],
-        "fact": "The Nolan Committee (UK, 1995) set out seven principles of public life: selflessness, integrity, objectivity, accountability, openness, honesty and leadership.",
-        "question": "\"Treat every citizen as an end, never merely as a means.\" Discuss the relevance of this Kantian idea for a district administrator. (150 words)",
-        "keywords": ["Deontology", "Categorical imperative", "Impartiality", "Nolan principles", "GS IV"]
+        "fact": "The UN General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948 in Paris; that date is observed as Human Rights Day.",
+        "question": "\"Rights without duties are hollow, duties without rights are oppressive.\" Discuss with reference to the role of civil servants in upholding human dignity. (150 words)",
+        "keywords": ["Human dignity", "UDHR 1948", "Article 21", "Fundamental Duties", "NHRC", "Gandhian talisman"]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "items": [
       {
-        "date": "2026-12-13",
-        "paper": "GS III · Science & Technology",
-        "topic": "Chirality: why mirror-image molecules matter in medicine",
-        "summary": "Many drug molecules exist as two mirror-image forms (enantiomers) that cannot be superimposed, like left and right hands. The body can respond to each form very differently. Recent research on chiral molecules was recognised with the 2026 Nobel Prize in Chemistry.",
+        "date": "2026-12-15",
+        "paper": "GS III · Environment / Science & Technology",
+        "topic": "Ground-level (tropospheric) ozone: the 'invisible' summer pollutant",
+        "summary": "Reports based on Copernicus (CAMS) data say surface ozone reached hazardous levels over most of India in 2026, and a CSE study found most of 25 big cities breached the national standard in summer. Unlike stratospheric ozone, which shields us from UV radiation, ground-level ozone is a harmful secondary pollutant.",
         "points": [
-          "Enantiomers have the same formula and bonds but a mirror-image 3D arrangement.",
-          "Enzymes and receptors in the body are themselves chiral, so they often 'fit' only one form.",
-          "Thalidomide is the classic warning: one form had the intended sedative effect, the other was linked to severe birth defects.",
-          "Asymmetric synthesis lets chemists make mainly one form, giving safer drugs with lower doses.",
-          "Policy link: drug regulators now ask manufacturers to study each enantiomer separately."
+          "Ozone (O3) near the ground is not emitted directly; it forms when nitrogen oxides (NOx) and volatile organic compounds (VOCs) react in sunlight — hence a secondary pollutant.",
+          "Main precursor sources: vehicle exhaust, power plants, industry, solvents, and biomass and crop-residue burning.",
+          "It peaks on hot, sunny afternoons and in the pre-monsoon season, and can be higher downwind of cities than in their centres.",
+          "Health effects: airway inflammation and worse asthma and COPD; crop effects: it damages leaves and lowers yields of wheat and rice.",
+          "It is one of the pollutants in India's National Ambient Air Quality Standards (2009) and in the National Air Quality Index; the 8-hour standard is 100 µg/m³.",
+          "Control needs cutting both NOx and VOCs; NCAP has focused mainly on particulate matter (PM10/PM2.5), so ozone needs separate attention."
         ],
-        "fact": "Enantiomers have identical physical properties (melting point, boiling point, solubility) except the direction in which they rotate plane-polarised light.",
-        "question": "What is chirality? Explain its significance for drug safety with suitable examples. (150 words)",
-        "keywords": ["Enantiomer", "Chirality", "Asymmetric synthesis", "Thalidomide", "Optical activity"]
+        "fact": "Stratospheric ozone ('good' ozone) is protected by the Montreal Protocol (1987); ground-level ozone is a greenhouse gas and a short-lived climate pollutant.",
+        "question": "Ground-level ozone is emerging as a serious summer air pollutant in India. Explain how it forms and suggest measures to control it. (150 words)",
+        "keywords": ["Tropospheric ozone", "Secondary pollutant", "NOx and VOCs", "NAAQS", "NCAP", "Short-lived climate pollutant"]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "items": [
       {
-        "date": "2026-12-13",
-        "paper": "GS II · Health / GS III · Economy",
-        "topic": "Generics, biosimilars and affordable medicines in India",
-        "summary": "This week's news on new biosimilars and a generic weight-loss drug raises a recurring UPSC theme: how a country balances innovation with access to cheap medicines.",
+        "date": "2026-12-15",
+        "paper": "GS III · Science & Technology / GS II · Health",
+        "topic": "mRNA vaccines beyond COVID-19: how they work and what they mean for India",
+        "summary": "The EMA's expert committee has recommended Moderna's mRNA influenza vaccine for adults aged 50 and above, showing the platform's spread beyond COVID-19. mRNA vaccines can be redesigned quickly for new strains, which matters for pandemic preparedness in India.",
         "points": [
-          "Generic: an exact copy of a small-molecule drug, shown to be bioequivalent to the original.",
-          "Biosimilar: a highly similar (not identical) copy of a biological medicine such as an antibody; it needs more testing.",
-          "Regulation: CDSCO under the Drugs and Cosmetics Act, 1940 and the New Drugs and Clinical Trials Rules, 2019.",
-          "Price control: NPPA fixes ceiling prices of essential medicines under the Drug Price Control Order (DPCO), 2013.",
-          "Access: Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) sells quality generics through Jan Aushadhi Kendras.",
-          "India is often called the 'pharmacy of the world' for its large share of global generic supply."
+          "mRNA vaccines deliver genetic instructions (wrapped in lipid nanoparticles) that make our cells produce a harmless viral protein, prompting an immune response.",
+          "The mRNA does not enter the cell nucleus or change DNA, and it breaks down within days.",
+          "Advantages: fast design and scale-up, easy updating for new strains (useful for seasonal flu), no live virus needed.",
+          "Limits: many need cold-chain storage, production is costly, and they need strong regulatory and pharmacovigilance systems.",
+          "India: Gennova's GEMCOVAC became India's first mRNA COVID-19 vaccine to get emergency use authorisation (2022); CDSCO is the national drug regulator.",
+          "Wider uses under research: cancer vaccines, rare diseases and vaccines for diseases such as RSV."
         ],
-        "fact": "The National Pharmaceutical Pricing Authority (NPPA) was set up in 1997 under the Department of Pharmaceuticals.",
-        "question": "\"India's generic drug industry is both a public-health asset and a trade issue.\" Examine. (250 words)",
-        "keywords": ["Biosimilar", "Bioequivalence", "CDSCO", "NPPA", "DPCO 2013", "Jan Aushadhi"]
+        "fact": "The 2023 Nobel Prize in Physiology or Medicine went to Katalin Karikó and Drew Weissman for nucleoside base modifications that made mRNA vaccines effective.",
+        "question": "What are mRNA vaccines? Discuss their advantages over conventional vaccines and the steps India must take to become self-reliant in this technology. (250 words)",
+        "keywords": ["mRNA", "Lipid nanoparticles", "Pandemic preparedness", "GEMCOVAC", "CDSCO", "Cold chain"]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "items": [
       {
-        "date": "2026-12-13",
-        "paper": "GS II · Polity",
-        "topic": "Sessions of Parliament and supplementary demands for grants",
-        "summary": "Parliament's short Winter Session (21–30 December 2026) has been called mainly to pass supplementary demands for grants. Know the constitutional rules behind both.",
+        "date": "2026-12-15",
+        "paper": "GS II · Polity & Governance",
+        "topic": "Treaty-making power under the Constitution: the case of India's new trade pacts",
+        "summary": "India has concluded CEPA talks with Canada and is set to sign a free trade agreement with the EU. Such pacts are signed by the Union executive, not ratified by Parliament, which raises questions about legislative scrutiny and the role of States.",
         "points": [
-          "Article 85: the President summons each House; the gap between two sessions cannot exceed six months.",
-          "Budget, Monsoon and Winter sessions are a convention, not a constitutional requirement.",
-          "Article 115: supplementary, additional or excess grants when the money already voted is not enough.",
-          "Article 114: no money can be withdrawn from the Consolidated Fund of India without an Appropriation Act.",
-          "Article 116: vote on account, votes of credit and exceptional grants.",
-          "Debate point: fewer sitting days weaken scrutiny of the executive."
+          "Entry 14 of the Union List covers entering into treaties and agreements with foreign countries; Entry 10 covers foreign affairs.",
+          "Article 73: the Union's executive power extends to matters on which Parliament can legislate, so the executive can sign treaties.",
+          "Article 253: Parliament can make laws for any part of India to implement treaties, even on State List subjects.",
+          "Maganbhai Ishwarbhai Patel v Union of India (1969): a treaty that does not touch citizens' rights or require ceding territory needs no law; Berubari (1960): ceding territory needs a constitutional amendment.",
+          "Article 51(c), a Directive Principle, asks the State to foster respect for international law and treaty obligations.",
+          "Debate: no formal parliamentary approval is required for trade deals, though they affect farmers, MSMEs and State revenues; experts suggest committee scrutiny and consultation with States."
         ],
-        "fact": "Under Article 85, Parliament must meet at least twice a year, since no more than six months may pass between two sessions.",
-        "question": "Declining sitting days of Parliament weaken legislative oversight of the executive. Critically analyse. (250 words)",
-        "keywords": ["Article 85", "Article 115", "Appropriation Act", "Vote on account", "Prorogation"]
+        "fact": "Article 253 lets Parliament legislate on a State List subject if needed to implement an international treaty or agreement.",
+        "question": "Treaty-making in India is an executive act, yet its effects are borne by citizens and States. Critically examine the need for parliamentary oversight of trade agreements. (250 words)",
+        "keywords": ["Article 253", "Article 73", "Union List Entry 14", "Berubari case", "Maganbhai case", "Parliamentary oversight"]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "items": [
       {
-        "date": "2026-12-13",
-        "paper": "GS II · International Relations / GS III · Energy",
-        "topic": "The Strait of Hormuz and India's energy security",
-        "summary": "Recent tension around the Strait of Hormuz is a reminder of how exposed India's oil supply is to West Asian chokepoints.",
+        "date": "2026-12-15",
+        "paper": "GS II · International Relations",
+        "topic": "The G20: origin, working and relevance after the Miami summit",
+        "summary": "The 21st G20 Leaders' Summit is being held in Miami on 14–15 December under the US presidency, with a narrow agenda and doubts over a joint declaration. The forum's ability to reach consensus is tested by war, trade tensions and selective invitations.",
         "points": [
-          "The strait links the Persian Gulf to the Gulf of Oman and the Arabian Sea, between Iran and Oman.",
-          "Roughly a fifth of the world's oil consumption passes through it, making it the most important oil chokepoint.",
-          "India imports more than 85% of the crude oil it uses, much of it from Gulf countries.",
-          "Buffers: Strategic Petroleum Reserves at Visakhapatnam, Mangaluru and Padur, run by ISPRL.",
-          "Strategy: diversify suppliers, build more reserves, push renewables and ethanol blending.",
-          "Chabahar port in Iran lies on the Gulf of Oman, outside the strait."
+          "Origin: set up in 1999 as a forum of finance ministers and central bank governors after the Asian financial crisis; raised to leaders' level in 2008 after the global financial crisis.",
+          "Members: 19 countries, the European Union and (since 2023) the African Union; it has no permanent secretariat and works through a rotating presidency.",
+          "Two tracks: the Finance Track and the Sherpa Track; India's Sherpa leads its negotiations.",
+          "India's 2023 presidency (New Delhi) adopted a consensus declaration and admitted the African Union as a permanent member.",
+          "Challenges: falling consensus (chair's statements instead of declarations), geopolitics overshadowing economics, and questions of representation.",
+          "India's interests: voice of the Global South, debt relief, climate finance, digital public infrastructure and reform of multilateral development banks."
         ],
-        "fact": "India's three strategic petroleum reserve sites (Visakhapatnam, Mangaluru, Padur) hold about 5.33 million tonnes of crude oil.",
-        "question": "Discuss the vulnerability of India's energy security to maritime chokepoints in West Asia. Suggest measures to reduce it. (250 words)",
-        "keywords": ["Strait of Hormuz", "Chokepoint", "ISPRL", "Strategic Petroleum Reserve", "Chabahar"]
+        "fact": "The African Union became a permanent member of the G20 at the New Delhi summit in September 2023, under India's presidency.",
+        "question": "Is the G20 losing its relevance as a forum for global economic governance? Discuss in the light of recent summits and India's role. (250 words)",
+        "keywords": ["G20", "Sherpa track", "African Union", "Global South", "Chair's statement", "Multilateralism"]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-15",
     "items": [
       {
-        "date": "2026-12-13",
-        "paper": "GS IV · Emotional intelligence",
-        "topic": "Emotional intelligence in administration and governance",
-        "summary": "The GS IV syllabus names emotional intelligence, its concepts and its use in administration. Brain research on how past experience colours present perception shows why self-awareness matters for fair decisions.",
+        "date": "2026-12-15",
+        "paper": "GS IV · Attitude / Emotional Intelligence",
+        "topic": "The 'dark triad' and ethical leadership in organisations",
+        "summary": "A new case study reads the 1629 Batavia shipwreck mutiny as an early example of 'corporate psychopathy'. It is a reminder that toxic personality traits in leaders can damage whole organisations, a key GS IV theme.",
         "points": [
-          "Goleman's five components: self-awareness, self-regulation, motivation, empathy and social skills.",
-          "Self-regulation helps an officer stay calm and fair during protests, disasters or political pressure.",
-          "Empathy improves public service delivery and grievance redressal.",
-          "Social skills help in building consensus among departments and communities.",
-          "Recent research suggests the brain blends recent experience into what we feel now. Pausing before deciding reduces bias."
+          "The dark triad (Paulhus and Williams, 2002): narcissism (grandiosity), Machiavellianism (manipulation) and psychopathy (low empathy, impulsivity).",
+          "Such traits may help people rise quickly but often lead to bullying, fraud, poor morale and unethical decisions.",
+          "Emotional intelligence (Goleman: self-awareness, self-regulation, motivation, empathy, social skills) is the counterweight in good leaders.",
+          "Safeguards in government: merit-based selection, 360-degree appraisal, codes of conduct and whistle-blower protection.",
+          "Servant leadership and Gandhian trusteeship stress service over power, the opposite of dark-triad leadership.",
+          "Example for answers: an officer who takes credit for subordinates' work and hides failures erodes trust and the culture of an entire office."
         ],
-        "fact": "The idea of emotional intelligence was set out by Peter Salovey and John Mayer in 1990 and popularised by Daniel Goleman's 1995 book.",
-        "question": "What is emotional intelligence? How can it help a civil servant handle a crisis situation? Illustrate with an example. (150 words)",
-        "keywords": ["Emotional intelligence", "Goleman", "Empathy", "Self-regulation", "GS IV"]
+        "fact": "The 'dark triad' term was introduced by psychologists Delroy Paulhus and Kevin Williams in 2002.",
+        "question": "What is meant by the 'dark triad' of personality? How can emotional intelligence help prevent toxic leadership in public organisations? (150 words)",
+        "keywords": ["Dark triad", "Psychopathy", "Machiavellianism", "Emotional intelligence", "Servant leadership", "Organisational culture"]
       }
     ]
   }
