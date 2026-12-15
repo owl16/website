@@ -1,0 +1,189 @@
+{
+  "updated": "2026-12-15",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "subjects": {
+        "history": {
+          "label": "History", "paper": "GS I · Modern India",
+          "topic": "Komagata Maru (1914) and the Ghadar movement",
+          "why": "India and Canada concluded a trade agreement (CEPA) and signed 21 agreements during the PM's visit on 11–12 December 2026. The history of Indians in Canada begins with a famous injustice.",
+          "news": [{ "title": "Key takeaways from the PM's Canada visit: trade deal and defence ties", "source": "Gulf News", "url": "https://gulfnews.com/amp/story/world%2Fasia%2Findia%2Ffrom-landmark-trade-deal-to-defence-ties-key-takeaways-from-modis-canada-visit-1.500781960" }],
+          "mcq": { "q": "The Komagata Maru incident of 1914 is best described as:", "options": ["A naval mutiny of Indian sailors in Bombay", "A challenge to Canada's 'continuous journey' rule by mostly Punjabi passengers who were refused entry at Vancouver", "A peasant revolt against indigo planters", "The first session of the Ghadar Party in San Francisco"], "answer": 1, "explain": "The ship carried 376 passengers, mostly Sikhs, to Vancouver. Canada refused entry under the continuous-journey regulation. On return, police firing at Budge Budge near Calcutta killed several passengers. The 1946 naval mutiny is the RIN revolt." },
+          "mains": { "q": "The Ghadar movement marked a shift in Indian nationalism abroad from petitions to revolution. Discuss with reference to the Komagata Maru episode.", "words": 150,
+            "intro": "Founded in 1913 on the North American Pacific coast by Indian migrants under leaders such as Lala Har Dayal and Sohan Singh Bhakna, the Ghadar Party called openly for armed revolt against British rule.",
+            "body": ["Racial exclusion in Canada and the US, symbolised by the Komagata Maru (1914), turned economic migrants into political radicals.", "The Ghadar newspaper spread a secular, anti-colonial message in Punjabi and Urdu.", "During the First World War many Ghadarites returned to India to incite mutiny in the army (the planned February 1915 uprising).", "The plan failed due to infiltration and the Lahore Conspiracy Case trials, but it inspired later revolutionaries such as Bhagat Singh."],
+            "conclusion": "Ghadar showed that the diaspora could become a front of the freedom struggle and that colonial racism abroad strengthened nationalism at home." },
+          "keywords": ["Ghadar Party", "Continuous journey", "Budge Budge", "Lala Har Dayal", "Diaspora nationalism"]
+        },
+        "culture": {
+          "label": "Art & Culture", "paper": "GS I · Heritage",
+          "topic": "Sarnath and Buddhist heritage on the world stage",
+          "why": "Sarnath was inscribed on the UNESCO World Heritage List in July 2026, and India's Tentative List has grown to 78 sites. Buddhist sites and Mauryan art are UPSC favourites.",
+          "news": [{ "title": "Ancient Buddhist site of Sarnath inscribed on UNESCO World Heritage List", "source": "News On AIR", "url": "https://newsonair.gov.in/ancient-buddhist-site-of-sarnath-inscribed-on-unesco-world-heritage-list/" }],
+          "mcq": { "q": "With reference to Sarnath, which statement is correct?", "options": ["It is where the Buddha attained enlightenment", "The Lion Capital found here was adopted as India's national emblem", "Its Dhamek Stupa was built by Kanishka in the 10th century", "It is the site of the Buddha's Mahaparinirvana"], "answer": 1, "explain": "The Buddha gave his first sermon at Sarnath. Enlightenment was at Bodh Gaya and Mahaparinirvana at Kushinagar. The Ashokan Lion Capital from Sarnath became the national emblem on 26 January 1950." },
+          "mains": { "q": "Discuss the contribution of the Mauryan period to Indian art, with special reference to Ashokan pillars.", "words": 150,
+            "intro": "Mauryan art (c. 322–185 BCE) combined court patronage with popular traditions, and Ashoka used art to spread the message of Dhamma.",
+            "body": ["Monolithic pillars of polished Chunar sandstone with a mirror-like 'Mauryan polish'.", "Animal capitals (lion, bull, elephant) such as the Sarnath Lion Capital, showing skill and possible Persian influence.", "Stupas (Sanchi, Dharmarajika) and rock-cut caves (Barabar caves for the Ajivikas).", "Popular art: yaksha and yakshi figures such as the Didarganj Yakshi."],
+            "conclusion": "Mauryan art set the foundation for later Buddhist art and remains central to India's identity, from the national emblem to its World Heritage sites." },
+          "keywords": ["Mauryan polish", "Lion Capital", "Dhamek Stupa", "Tentative List", "Dhamma"]
+        },
+        "geography": {
+          "label": "Geography", "paper": "GS I · Physical geography & disasters",
+          "topic": "Why the Bay of Bengal breeds more cyclones",
+          "why": "Cyclone Murasu made landfall in Andhra Pradesh in early November 2026, the second cyclone to hit the region in a week. Post-monsoon cyclones are a recurring exam topic.",
+          "news": [{ "title": "Cyclone Murasu makes landfall on India's eastern coast", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2026/11/3/cyclone-murasu-makes-landfall-on-indias-eastern-coast" }],
+          "mcq": { "q": "Which body acts as the Regional Specialised Meteorological Centre (RSMC) for tropical cyclones over the North Indian Ocean?", "options": ["NDMA", "India Meteorological Department, New Delhi", "INCOIS, Hyderabad", "ISRO, Bengaluru"], "answer": 1, "explain": "IMD New Delhi is the RSMC for the North Indian Ocean. It issues advisories to member countries and assigns cyclone names from the list prepared by the WMO/ESCAP Panel on Tropical Cyclones." },
+          "mains": { "q": "Why does the Bay of Bengal experience more and stronger tropical cyclones than the Arabian Sea? Discuss recent changes in this pattern.", "words": 250,
+            "intro": "Tropical cyclones need warm seas (above about 26.5°C), moisture, low wind shear and the Coriolis force. The Bay of Bengal meets these conditions more often.",
+            "body": ["Warmer sea surface due to weak winds and heavy river freshwater input, which keeps warm water near the surface.", "Remnants of Pacific typhoons often move west into the Bay and re-intensify.", "The Bay's funnel shape and shallow coast cause high storm surges in Odisha, Andhra Pradesh, West Bengal and Bangladesh.", "Peak seasons are pre-monsoon (April–May) and post-monsoon (October–December).", "Recent trend: the Arabian Sea is warming fast and producing more intense cyclones, so the west coast also needs preparation."],
+            "conclusion": "Early warning by IMD and community shelters, as in Odisha, have cut deaths sharply. Building resilience on both coasts is the next step." },
+          "keywords": ["RSMC", "Storm surge", "Sea surface temperature", "Coriolis force", "Post-monsoon cyclones"]
+        },
+        "society": {
+          "label": "Indian Society", "paper": "GS I · Society & vulnerable sections",
+          "topic": "Children and climate change",
+          "why": "Around Human Rights Day 2026, the NHRC held a national conference linking child rights and the environment. Children bear long-term costs of heat, pollution and disasters.",
+          "news": [{ "title": "Human Rights Day 2026 and India's human rights framework", "source": "Vajiram & Ravi", "url": "https://vajiramandravi.com/current-affairs/human-rights-day-2026/" }],
+          "mcq": { "q": "The UN Convention on the Rights of the Child (UNCRC) was adopted in:", "options": ["1948", "1966", "1989", "2000"], "answer": 2, "explain": "The UN General Assembly adopted the UNCRC in 1989; India accepted it in 1992. 1948 is the UDHR, and 1966 the two International Covenants." },
+          "mains": { "q": "Climate change is an injustice between generations, and children pay the highest price. Discuss with reference to India.", "words": 150,
+            "intro": "Children contribute least to emissions but face the longest exposure to climate risks such as heat, floods and air pollution.",
+            "body": ["Health: heatwaves and polluted air harm developing lungs; disasters disrupt immunisation and nutrition.", "Education: school closures during heat and floods cause learning loss.", "Livelihood shocks push families towards child labour and early marriage.", "Policy: include children in heat action plans and disaster plans, build climate-resilient schools, and use the Right to Education and child protection laws."],
+            "conclusion": "Treating children as stakeholders, not just victims, makes climate policy fairer and more durable." },
+          "keywords": ["UNCRC", "Intergenerational equity", "Heat action plan", "Vulnerable groups", "Child protection"]
+        },
+        "polity": {
+          "label": "Polity", "paper": "GS II · Parliament",
+          "topic": "Sessions of Parliament and supplementary grants",
+          "why": "Parliament's Winter Session runs from 21 to 30 December 2026, mainly to pass supplementary demands for grants. Opposition leaders say it leaves only six or seven working days.",
+          "news": [{ "title": "Parliament Winter Session from December 21 to 30", "source": "Deccan Herald", "url": "https://www.deccanherald.com/india/parliament-winter-session-from-december-21-to-30-4242330" }],
+          "mcq": { "q": "Under Article 108, a joint sitting of the two Houses of Parliament can be summoned by:", "options": ["The Speaker of the Lok Sabha", "The President", "The Prime Minister", "The Chairman of the Rajya Sabha"], "answer": 1, "explain": "The President summons a joint sitting to resolve a deadlock on an ordinary bill. The Speaker presides over it. There is no joint sitting for Money Bills or Constitution Amendment Bills." },
+          "mains": { "q": "Fewer sitting days weaken Parliament's control over the executive. Critically examine and suggest reforms.", "words": 250,
+            "intro": "Parliament holds the executive accountable through debate, questions, committees and control of public money. All of these need time on the floor.",
+            "body": ["Article 85 only requires that no more than six months pass between sessions; there is no minimum number of days.", "The NCRWC (2002) recommended at least 120 sitting days a year for the Lok Sabha and 100 for the Rajya Sabha.", "Short sessions mean less Question Hour, hurried bills and fewer committee referrals.", "Counter-view: output and committee work matter, not just days.", "Reforms: a fixed annual calendar, compulsory committee scrutiny of major bills, and opposition days for setting the agenda."],
+            "conclusion": "A Parliament that meets regularly and deliberates seriously is the best guarantee of accountable government." },
+          "keywords": ["Article 85", "Article 108", "Article 115", "NCRWC", "Legislative scrutiny"]
+        },
+        "governance": {
+          "label": "Governance", "paper": "GS II · Statutory bodies",
+          "topic": "The NHRC: powers, limits and reform",
+          "why": "The NHRC marked Human Rights Day on 10 December 2026. Its role and effectiveness come up in both Prelims and Mains.",
+          "news": [{ "title": "NHRC Human Rights Day function, New Delhi", "source": "PIB", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345582" }],
+          "mcq": { "q": "Consider the following about the National Human Rights Commission: 1. It was set up under the Protection of Human Rights Act, 1993. 2. Its recommendations are binding on the government. 3. It generally cannot inquire into a matter after one year from the date of the alleged violation. Which are correct?", "options": ["1 and 2 only", "1 and 3 only", "2 and 3 only", "1, 2 and 3"], "answer": 1, "explain": "The NHRC is a statutory body (PHRA 1993). Its recommendations are advisory, not binding, which is its main weakness. It does not look into matters more than one year old." },
+          "mains": { "q": "The NHRC has been called a 'toothless tiger'. Do you agree? Suggest measures to strengthen it.", "words": 250,
+            "intro": "Set up in 1993, the NHRC protects rights under the Constitution and international covenants through inquiries, recommendations and awareness.",
+            "body": ["Strengths: suo motu cognisance, visits to prisons, guidelines on custodial deaths and encounter killings.", "Limits: recommendations are advisory; it cannot punish or award binding compensation.", "It cannot inquire into matters older than one year, and its role in cases involving the armed forces is limited.", "Staff shortages and dependence on government investigators.", "Reforms: binding compensation orders, an independent investigation wing, wider membership, and time-bound action reports from governments."],
+            "conclusion": "A stronger NHRC would turn rights on paper into rights in practice." },
+          "keywords": ["PHRA 1993", "Statutory body", "Suo motu", "Custodial justice", "Accountability"]
+        },
+        "rights": {
+          "label": "Human Rights & Social Justice", "paper": "GS II · Rights",
+          "topic": "UDHR at 78 and India's rights framework",
+          "why": "Human Rights Day (10 December) marks the adoption of the Universal Declaration of Human Rights in 1948. Questions often link the UDHR to Fundamental Rights and Article 21.",
+          "news": [{ "title": "Human Rights Day 2026: theme, history and India's framework", "source": "Utkarsh", "url": "https://utkarsh.com/current-affairs/national/importants-day/human-rights-day-2026-theme-history-and-indias-hr-framework" }],
+          "mcq": { "q": "The Universal Declaration of Human Rights was adopted by the UN General Assembly in:", "options": ["New York, 1945", "Paris, 1948", "Geneva, 1949", "Vienna, 1993"], "answer": 1, "explain": "The UDHR was adopted on 10 December 1948 at the Palais de Chaillot in Paris. Vienna 1993 is the World Conference on Human Rights." },
+          "mains": { "q": "The Supreme Court has made Article 21 the heart of human rights in India. Discuss with suitable judgments.", "words": 250,
+            "intro": "Article 21 protects life and personal liberty. Since Maneka Gandhi (1978), the Court has read it to mean a life with dignity under a fair, just and reasonable procedure.",
+            "body": ["Livelihood: Olga Tellis (1985).", "Clean environment: Subhash Kumar (1991) and later cases.", "Privacy: K.S. Puttaswamy (2017).", "Education was read into Article 21 (Unni Krishnan, 1993) and then made Article 21A by the 86th Amendment (2002).", "Dignity in custody: D.K. Basu (1997) guidelines on arrest."],
+            "conclusion": "Judicial creativity has brought the spirit of the UDHR into Indian law; the task now is delivery on the ground." },
+          "keywords": ["UDHR", "Article 21", "Maneka Gandhi", "Puttaswamy", "Dignity"]
+        },
+        "ir": {
+          "label": "International Relations", "paper": "GS II · India and the world",
+          "topic": "India–Canada reset: CEPA and defence ties",
+          "why": "During the PM's visit on 11–12 December 2026, India and Canada concluded a Comprehensive Economic Partnership Agreement and signed a defence cooperation arrangement, after the diplomatic row of 2023.",
+          "news": [{ "title": "India, Canada begin new era in ties; conclude CEPA, sign 21 agreements", "source": "Greater Kashmir", "url": "https://www.greaterkashmir.com/world/india-canada-begin-new-era-in-ties-conclude-cepa-sign-21-agreements-12905476" }, { "title": "India, Canada sign agreements to deepen defence and skills cooperation", "source": "Deccan Herald", "url": "https://www.deccanherald.com/india/india-canada-sign-four-agreements-to-deepen-defence-skills-cooperation-4252344" }],
+          "mcq": { "q": "Before Canada, India had signed a Comprehensive Economic Partnership Agreement (CEPA) with which of the following in 2022?", "options": ["United Kingdom", "United Arab Emirates", "European Union", "Australia (CEPA)"], "answer": 1, "explain": "India and the UAE signed their CEPA in February 2022. With Australia, India signed an interim Economic Cooperation and Trade Agreement (ECTA) in 2022." },
+          "mains": { "q": "Discuss the significance of the recent reset in India–Canada relations. What challenges remain?", "words": 250,
+            "intro": "After a sharp downturn in 2023, India and Canada have rebuilt ties around trade, energy, defence and people-to-people links.",
+            "body": ["Trade: CEPA can expand market access in goods, services and investment.", "Energy: Canadian LNG, crude, uranium and critical minerals support India's energy security.", "Defence and security: a cooperation arrangement and an information-security agreement.", "Diaspora: a large Indian community and many Indian students in Canada.", "Challenges: concerns over extremism, visa and student-mobility issues, and keeping trust stable."],
+            "conclusion": "With pragmatic engagement, Canada can become a key partner in India's search for resilient supply chains and clean energy." },
+          "keywords": ["CEPA", "Energy security", "Diaspora", "Critical minerals", "Strategic autonomy"]
+        },
+        "economy": {
+          "label": "Economy", "paper": "GS III · Growth & monetary policy",
+          "topic": "RBI raises growth forecast to 7.5%",
+          "why": "On 4 December 2026 the RBI raised its FY27 GDP growth projection to 7.5% from 7.1%, after Q2 growth of 7.9%.",
+          "news": [{ "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1%", "source": "Siasat", "url": "https://www.siasat.com/rbi-raises-fy27-gdp-growth-forecast-to-7-5-pc-from-7-1-pc-3593232/amp/" }],
+          "mcq": { "q": "In India's flexible inflation targeting framework, the CPI inflation target is:", "options": ["2% ± 1%", "4% ± 2%", "5% ± 1%", "6% ± 2%"], "answer": 1, "explain": "The target is 4% CPI inflation with a tolerance band of 2% to 6%, set by the government in consultation with the RBI. The six-member MPC sets the repo rate to meet it." },
+          "mains": { "q": "Despite high GDP growth, concerns about job creation persist in India. Examine the reasons and suggest measures.", "words": 250,
+            "intro": "India is among the fastest-growing major economies, but growth has not always created enough good-quality jobs.",
+            "body": ["Growth led by capital-intensive and services sectors with low employment elasticity.", "Large informal sector and low female labour force participation.", "Manufacturing's share of GDP has stayed modest.", "Skill mismatch between education and industry needs.", "Measures: labour-intensive manufacturing (textiles, food processing, tourism), MSME credit, apprenticeships, and urban employment programmes."],
+            "conclusion": "Jobs-rich growth is the bridge from high GDP numbers to higher living standards." },
+          "keywords": ["MPC", "Flexible inflation targeting", "Employment elasticity", "Informal sector", "MSMEs"]
+        },
+        "environment": {
+          "label": "Environment", "paper": "GS III · Climate change",
+          "topic": "Climate finance after COP31",
+          "why": "At COP31, India again urged developed countries to meet their climate finance obligations, the core of the North–South divide in climate talks.",
+          "news": [{ "title": "COP31: India urges developed countries to fulfil climate finance obligations", "source": "Down To Earth", "url": "https://www.downtoearth.org.in/climate-change/cop31-india-urges-developed-countries-to-fulfil-climate-finance-obligations" }],
+          "mcq": { "q": "The New Collective Quantified Goal (NCQG) on climate finance agreed at COP29 in Baku aims to mobilise for developing countries at least:", "options": ["USD 100 billion a year by 2025", "USD 300 billion a year by 2035", "USD 1 trillion a year by 2030", "USD 500 billion a year by 2040"], "answer": 1, "explain": "COP29 (2024) set a goal of at least USD 300 billion a year by 2035, led by developed countries, with a wider call to scale finance to USD 1.3 trillion. The old USD 100 billion goal was set in 2009." },
+          "mains": { "q": "Climate finance is the missing link between ambition and action. Discuss with reference to India's position.", "words": 250,
+            "intro": "Developing countries need large, predictable finance to cut emissions and adapt, yet flows remain far below needs.",
+            "body": ["The principle of Common but Differentiated Responsibilities and Respective Capabilities (CBDR-RC).", "Gap between pledges and delivery; too much finance as loans rather than grants.", "Adaptation is underfunded compared to mitigation.", "India's domestic steps: sovereign green bonds, carbon credit trading scheme, renewable energy targets.", "Way forward: reform of multilateral development banks, clear accounting, and technology transfer."],
+            "conclusion": "Fair and reliable finance will decide whether global climate goals are met." },
+          "keywords": ["NCQG", "CBDR-RC", "Adaptation finance", "Green bonds", "COP31"]
+        },
+        "scitech": {
+          "label": "Science & Tech", "paper": "GS III · Space",
+          "topic": "PSLV's return and private industry in space",
+          "why": "ISRO plans to resume PSLV flights after two successive failures, with the first industry-built PSLV expected in the first quarter of 2027.",
+          "news": [{ "title": "ISRO to launch PSLV next month after two successive failures", "source": "Business Today", "url": "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01" }],
+          "mcq": { "q": "The four stages of the PSLV, from first to fourth, use:", "options": ["Solid, liquid, solid, liquid", "Liquid, solid, liquid, solid", "Solid, solid, liquid, cryogenic", "Cryogenic, liquid, solid, solid"], "answer": 0, "explain": "PSLV alternates solid and liquid stages: PS1 solid, PS2 liquid (Vikas engine), PS3 solid, PS4 liquid. Cryogenic stages are used on the GSLV and LVM3." },
+          "mains": { "q": "Discuss the role of private industry in India's space sector. How can reliability be ensured as launches scale up?", "words": 250,
+            "intro": "Since the 2020 reforms and the Indian Space Policy 2023, private firms can build rockets, satellites and services, with IN-SPACe as the authoriser.",
+            "body": ["NSIL contracted an HAL–L&T consortium to build PSLVs; start-ups build small launchers and satellites.", "Benefits: more launches, lower costs, exports and jobs.", "Risks: quality control and failure analysis as production shifts to industry.", "Need for independent failure-review boards and transparent reports.", "Regulation: a space activities law, liability rules and insurance."],
+            "conclusion": "Industry partnership can make India a global launch hub, if reliability stays the first priority." },
+          "keywords": ["PSLV", "IN-SPACe", "NSIL", "Space Policy 2023", "Reliability"]
+        },
+        "security": {
+          "label": "Internal Security", "paper": "GS III · Left-wing extremism",
+          "topic": "After the 'Naxal-free' milestone: holding the gains",
+          "why": "A government document states that no district remains affected by Left-Wing Extremism and that the 31 March 2026 target was met. Exams will ask how to consolidate peace.",
+          "news": [{ "title": "PIB backgrounder on Left-Wing Extremism", "source": "PIB", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182437" }],
+          "mcq": { "q": "'SAMADHAN', announced by the Ministry of Home Affairs in 2017, is a strategy related to:", "options": ["Cyber security", "Left-Wing Extremism", "Coastal security", "Border management in the North-East"], "answer": 1, "explain": "SAMADHAN stands for Smart leadership, Aggressive strategy, Motivation and training, Actionable intelligence, Dashboard-based KPIs, Harnessing technology, Action plan for each theatre, and No access to financing." },
+          "mains": { "q": "Security operations can end an insurgency, but only good governance can prevent its return. Discuss with reference to Left-Wing Extremism.", "words": 250,
+            "intro": "LWE grew in tribal and forest areas where land alienation, poverty and weak administration created grievances.",
+            "body": ["Security: better intelligence, central and state coordination, and new camps in remote areas.", "Development: roads, mobile towers, banks and schools in former affected districts.", "Rights: implement PESA (1996) and the Forest Rights Act (2006) faithfully.", "Rehabilitation of surrendered cadres and reintegration.", "Risks: complacency, revival of grievances, and displacement from mining projects."],
+            "conclusion": "Lasting peace needs the state to stay present through services, justice and trust, not only through security forces." },
+          "keywords": ["SAMADHAN", "PESA", "Forest Rights Act", "Red corridor", "Rehabilitation"]
+        },
+        "ethics": {
+          "label": "Ethics", "paper": "GS IV · Theory",
+          "topic": "Human dignity as the foundation of public service",
+          "why": "Human Rights Day is a reminder that dignity is the moral core of rights. GS IV often asks how dignity guides an officer's daily decisions.",
+          "news": [{ "title": "Human Rights Day 2026 and India's human rights framework", "source": "Vajiram & Ravi", "url": "https://vajiramandravi.com/current-affairs/human-rights-day-2026/" }],
+          "mcq": { "q": "'Act so that you treat humanity, whether in yourself or in another, always as an end and never merely as a means.' This principle is associated with:", "options": ["Jeremy Bentham", "Immanuel Kant", "John Stuart Mill", "Aristotle"], "answer": 1, "explain": "This is Kant's formula of humanity, part of his categorical imperative. Bentham and Mill are utilitarians; Aristotle is linked to virtue ethics." },
+          "mains": { "q": "What does respect for human dignity mean for a civil servant in everyday administration? Illustrate with examples.", "words": 150,
+            "intro": "Dignity means every person has equal worth, whatever their status. For an officer it turns rules into service.",
+            "body": ["Courtesy and patience at public counters, especially with the poor and illiterate.", "Privacy and respect in welfare delivery: no humiliating checks or publicity.", "Humane policing and custody, following D.K. Basu guidelines.", "Accessible services for persons with disabilities and the elderly.", "Listening to grievances seriously and explaining decisions."],
+            "conclusion": "When dignity guides action, efficiency and empathy go together." },
+          "keywords": ["Dignity", "Kant", "Empathy", "Citizen-centric administration", "Compassion"]
+        },
+        "case": {
+          "label": "Case Study", "paper": "GS IV · Case study",
+          "topic": "Cyclone rescue under political pressure",
+          "why": "Cyclones such as Murasu test administrators' integrity as well as their capacity. This case mirrors real situations in coastal districts.",
+          "news": [{ "title": "Cyclone Murasu makes landfall on India's eastern coast", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2026/11/3/cyclone-murasu-makes-landfall-on-indias-eastern-coast" }],
+          "mcq": { "q": "During disaster relief, rescuing people by level of risk rather than by their influence is mainly an application of:", "options": ["Loyalty", "Impartiality and equity", "Confidentiality", "Political neutrality only"], "answer": 1, "explain": "Impartiality means treating people without favour, and equity means giving priority to those in greatest need. Both are foundational values of the civil service." },
+          "mains": { "q": "You are the collector of a coastal district hit by a severe cyclone. You have only ten rescue boats. A local MLA insists that boats go first to his home village, which is relatively safe, while two low-lying fishing hamlets are flooding fast. He threatens to complain to the minister. What will you do? Justify your answer.", "words": 250,
+            "intro": "This is a conflict between political pressure and the duty to save the most lives impartially, under time pressure.",
+            "body": ["Stakeholders: residents of the flooding hamlets, the MLA's village, rescue teams, the MLA, the state government.", "Options: (a) obey the MLA; (b) ignore him completely; (c) prioritise by risk, explain the plan to him, and keep him involved.", "Choose (c): send boats to the most at-risk hamlets first, as the disaster plan requires; arrange monitoring and supplies for the MLA's village.", "Inform the MLA politely with facts; invite him to help coordinate relief; record decisions in writing and brief senior officers.", "Values: integrity, impartiality, compassion and courage of conviction."],
+            "conclusion": "Saving the most vulnerable first, transparently and respectfully, protects both lives and public trust." },
+          "keywords": ["Impartiality", "Equity", "Courage of conviction", "Disaster management", "Transparency"]
+        },
+        "essay": {
+          "label": "Essay", "paper": "Essay paper",
+          "topic": "Rights are written in law but lived in dignity",
+          "why": "This week's Human Rights Day, the NHRC's role and the debate on public services give rich material for a philosophical essay.",
+          "news": [{ "title": "Human Rights Day 2026 and India's human rights framework", "source": "Vajiram & Ravi", "url": "https://vajiramandravi.com/current-affairs/human-rights-day-2026/" }],
+          "mains": { "q": "Rights are written in law but lived in dignity.", "words": 1200,
+            "intro": "Open with a short story: a woman with every legal right to a ration card is turned away at the counter because of how she looks. Her rights exist; her dignity does not.",
+            "body": ["Meaning: laws give rights; dignity is how people experience them in daily life.", "History: from the UDHR (1948) and the Constitution's Preamble to Article 21's expansion.", "Social dimension: caste, gender and disability shape who actually enjoys rights.", "Administrative dimension: last-mile delivery, the attitude of officials, grievance redress.", "Counter-view: without law, dignity has no protection; both are needed.", "Way forward: rights awareness, sensitive institutions, and citizens who respect each other's dignity."],
+            "conclusion": "End by returning to the woman at the counter: the day she is served with respect is the day her rights become real." },
+          "keywords": ["Dignity", "UDHR", "Article 21", "Last-mile delivery", "Constitutional morality"]
+        }
+      }
+    }
+  ]
+}

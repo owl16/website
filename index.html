@@ -394,6 +394,58 @@ html.bg-lines body { background-image: repeating-linear-gradient(0deg, transpare
 .premium footer .wrap { justify-content: center; text-align: center; padding-block: 48px; border-top: 1px solid var(--glass-edge); }
 .premium .flip .b { background: linear-gradient(135deg, color-mix(in srgb, var(--c) 70%, #000), var(--c)); color: #fff; }
 
+/* UPSC practice hub */
+.hub { display: grid; gap: 18px; }
+.hub-bar { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+.hub-days { display: flex; flex-wrap: wrap; gap: 6px; }
+.hub-stats { display: flex; align-items: center; gap: 12px; }
+.hub-stats b { font-family: var(--display); font-size: 1.15rem; display: block; }
+.ring { position: relative; width: 52px; height: 52px; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke-width: 3.2; }
+.ring .bg { stroke: var(--rule); }
+.ring .fg { stroke: var(--civil); stroke-linecap: round; stroke-dasharray: 97.4; stroke-dashoffset: 97.4; transition: stroke-dashoffset .6s ease; }
+.ring b { position: absolute; inset: 0; display: grid; place-items: center; font-size: .9rem !important; }
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.subj-tile { --c: var(--civil); position: relative; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--rule); background: var(--sheet); cursor: pointer; display: grid; gap: 2px; transition: transform .2s, border-color .2s, box-shadow .2s; min-width: 0; }
+.subj-tile:hover { transform: translateY(-2px); border-color: var(--c); }
+.subj-tile[aria-selected="true"] { border-color: var(--c); box-shadow: 0 0 0 1px var(--c), 0 10px 30px -12px var(--c); }
+.subj-tile b { font-family: var(--display); font-weight: 600; font-size: 1rem; line-height: 1.2; overflow-wrap: anywhere; }
+.subj-tile span { font-family: var(--mono); font-size: .62rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+.subj-tile i { position: absolute; top: 10px; right: 10px; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--rule); display: grid; place-items: center; font-style: normal; font-size: .7rem; color: transparent; }
+.subj-tile.done i { background: var(--chem); border-color: var(--chem); color: #fff; }
+.hub-card { border-radius: 20px; border: 1px solid var(--rule); background: var(--sheet); padding: 22px; }
+.hub-card .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: baseline; }
+.hub-card .paper-t { font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--civil); }
+.hub-card h3 { font-size: clamp(1.4rem, 3vw, 2rem); margin: 6px 0 8px; line-height: 1.15; }
+.hub-card .why { color: var(--ink-soft); margin: 0 0 14px; max-width: 80ch; }
+.hub-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 22px; margin-top: 8px; }
+.hub-cols h4 { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 10px; font-weight: 500; }
+.mcq-q { font-weight: 600; margin: 0 0 12px; }
+.mcq-opts { display: grid; gap: 8px; }
+.mcq-opt { text-align: left; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--rule); background: var(--paper); cursor: pointer; font: inherit; font-size: .95rem; color: var(--ink); display: flex; gap: 10px; align-items: flex-start; transition: border-color .2s, background .2s; }
+.mcq-opt:hover:not([disabled]) { border-color: var(--civil); }
+.mcq-opt em { font-style: normal; font-family: var(--mono); font-size: .75rem; color: var(--ink-soft); padding-top: 2px; }
+.mcq-opt.right { border-color: var(--chem); background: color-mix(in srgb, var(--chem) 16%, var(--paper)); }
+.mcq-opt.wrong { border-color: var(--pharma); background: color-mix(in srgb, var(--pharma) 14%, var(--paper)); }
+.mcq-opt[disabled] { cursor: default; }
+.mcq-exp { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--civil) 10%, var(--paper)); font-size: .93rem; animation: swap .4s ease; }
+.mains-q { font-weight: 600; margin: 0 0 6px; }
+.mains-meta { font-family: var(--mono); font-size: .7rem; color: var(--ink-soft); margin-bottom: 10px; }
+.mains-draft { width: 100%; min-height: 110px; resize: vertical; font: inherit; font-size: .95rem; padding: 12px; border-radius: 12px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); }
+.mains-draft:focus { outline: 2px solid var(--civil); outline-offset: 1px; }
+.draft-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin: 8px 0 12px; }
+.model { padding: 16px; border-radius: 14px; border: 1px dashed color-mix(in srgb, var(--civil) 60%, var(--rule)); animation: swap .4s ease; }
+.model p { margin: 0 0 10px; }
+.model ul { margin: 0 0 10px; padding-left: 1.1em; display: grid; gap: 6px; }
+.model li::marker { color: var(--civil); }
+.model .part { font-family: var(--mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase; color: var(--civil); display: block; margin-bottom: 4px; }
+.hub-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
+@media (max-width: 860px) { .hub-cols { grid-template-columns: 1fr; } }
+.premium :is(.subj-tile, .hub-card) { background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.018)); border-color: var(--glass-edge); box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 24px 60px -28px rgba(0,0,0,.8); }
+.premium .hub-card { border-radius: 24px; }
+.premium :is(.mcq-opt, .mains-draft) { background: rgba(255,255,255,.03); border-color: var(--glass-edge); }
+
 /* UPSC daily desk */
 .desk { margin-top: 32px; border-radius: 18px; border: 1.5px solid color-mix(in srgb, var(--civil) 50%, var(--rule)); background: var(--sheet); overflow: hidden; }
 .desk-top { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 20px; background: linear-gradient(90deg, color-mix(in srgb, var(--civil) 18%, var(--sheet)), var(--sheet)); border-bottom: 1px solid var(--rule); }
@@ -543,6 +595,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <a href="#chemistry" style="--c:var(--chem)"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7 15h10"/></svg><span class="tip">Chemistry</span></a>
   <a href="#pharma" style="--c:var(--pharma)"><svg viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.6 8.6l4.8 6.8"/></svg><span class="tip">Pharmaceuticals</span></a>
   <a href="#civil" style="--c:var(--civil)"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V11M9.5 21V11M14.5 21V11M19 21V11M3 11h18M12 3l9 5H3z"/></svg><span class="tip">Civil services</span></a>
+  <a href="#practice" style="--c:var(--civil)"><svg viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4.5 2.6c-.9.5-1.5 1.2-1.5 2.4M12 17.5v.5"/><circle cx="12" cy="12" r="9.5"/></svg><span class="tip">UPSC Practice Hub</span></a>
   <a href="#politics" style="--c:var(--pol)"><svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM8 12V5h8v7M10 8h4"/></svg><span class="tip">Politics</span></a>
   <a href="#inner-court" style="--c:var(--phil)"><svg viewBox="0 0 24 24"><circle cx="8" cy="11" r="3"/><circle cx="16" cy="11" r="3"/><path d="M5 6l3 2M19 6l-3 2M12 15l-1.5 2h3z"/></svg><span class="tip">Inner court</span></a>
   <a href="#papers" style="--c:var(--ink)"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span class="tip">Papers</span></a>
@@ -678,6 +731,25 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <svg id="globe" viewBox="0 0 240 240" aria-hidden="true"></svg>
           <p class="civil-quote">Learn the country, serve the people.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPSC PRACTICE HUB -->
+  <section class="subj" id="practice" style="--c:var(--civil)">
+    <div class="wrap">
+      <div class="subj-head"><div>
+        <div class="tag"><span class="sym">Qs</span>UPSC Practice Hub</div>
+        <h2>Daily questions, every subject</h2>
+        <p class="lede">Fifteen subjects, refreshed every morning: today’s news, a prelims MCQ to answer, and a mains question with a model answer. Only the last 2 days are kept.</p>
+      </div></div>
+      <div class="hub" id="hub">
+        <div class="hub-bar">
+          <div class="hub-days" data-days></div>
+          <div class="hub-stats" aria-live="polite"><div class="ring" data-ring><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" class="bg"/><circle cx="18" cy="18" r="15.5" class="fg" data-arc/></svg><b data-done>0</b></div><div><b data-score>0 / 0</b><span class="label">MCQs correct today</span></div></div>
+        </div>
+        <div class="hub-grid" data-grid role="tablist" aria-label="Subjects"></div>
+        <div class="hub-card" data-card><p class="why">Loading today’s practice…</p></div>
       </div>
     </div>
   </section>
@@ -1247,6 +1319,103 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     });
   })();
 
+  /* ---------- UPSC Practice Hub: 15 subjects, daily MCQ + mains with model answers ---------- */
+  (function () {
+    var hub = document.getElementById('hub'); if (!hub) return;
+    var ORDER = ['history', 'culture', 'geography', 'society', 'polity', 'governance', 'rights', 'ir', 'economy', 'environment', 'scitech', 'security', 'ethics', 'case', 'essay'];
+    var days = [], di = 0, cur = null, state = {};
+    function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+    function fmt(iso) { try { return new Date(iso + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' }); } catch (e) { return iso; } }
+    function key() { return 'upsc-hub:' + (days[di] ? days[di].date : ''); }
+    function loadState() { try { state = JSON.parse(localStorage.getItem(key()) || '{}') || {}; } catch (e) { state = {}; } state.a = state.a || {}; state.d = state.d || {}; state.r = state.r || {}; }
+    function saveState() { try { localStorage.setItem(key(), JSON.stringify(state)); } catch (e) {} }
+    function subjects() { var s = (days[di] && days[di].subjects) || {}; return ORDER.filter(function (k) { return s[k]; }).concat(Object.keys(s).filter(function (k) { return ORDER.indexOf(k) < 0; })); }
+    function isDone(k) { return state.r[k] || state.a[k] != null; }
+    function stats() {
+      var s = days[di].subjects, ks = subjects(), done = ks.filter(isDone).length, ans = 0, right = 0;
+      ks.forEach(function (k) { if (state.a[k] != null && s[k].mcq) { ans++; if (state.a[k] === s[k].mcq.answer) right++; } });
+      hub.querySelector('[data-done]').textContent = done + '/' + ks.length;
+      hub.querySelector('[data-score]').textContent = right + ' / ' + ans;
+      hub.querySelector('[data-arc]').style.strokeDashoffset = 97.4 * (1 - (ks.length ? done / ks.length : 0));
+      [].forEach.call(hub.querySelectorAll('.subj-tile'), function (t) { t.classList.toggle('done', isDone(t.dataset.k)); });
+    }
+    function grid() {
+      var g = hub.querySelector('[data-grid]'); g.textContent = ''; var s = days[di].subjects;
+      subjects().forEach(function (k) { var t = el('button', 'subj-tile'); t.type = 'button'; t.dataset.k = k; t.setAttribute('role', 'tab'); t.setAttribute('aria-selected', k === cur);
+        t.appendChild(el('b', '', s[k].label || k)); t.appendChild(el('span', '', s[k].paper || '')); var i = el('i', '', '✓'); i.setAttribute('aria-hidden', 'true'); t.appendChild(i);
+        t.addEventListener('click', function () { show(k, true); }); g.appendChild(t); });
+    }
+    function show(k, scroll) {
+      cur = k; var s = days[di].subjects[k]; if (!s) return;
+      [].forEach.call(hub.querySelectorAll('.subj-tile'), function (t) { t.setAttribute('aria-selected', t.dataset.k === k); });
+      var c = hub.querySelector('[data-card]'); c.textContent = ''; c.classList.remove('fade-swap'); void c.offsetWidth; c.classList.add('fade-swap');
+      var head = el('div', 'head'); head.appendChild(el('span', 'paper-t', (s.paper || '') + ' · ' + fmt(days[di].date)));
+      var rv = el('button', 'mini', state.r[k] ? '✓ Revised' : 'Mark as revised'); rv.type = 'button'; rv.setAttribute('aria-pressed', !!state.r[k]); rv.style.setProperty('--c', 'var(--chem)');
+      rv.addEventListener('click', function () { state.r[k] = !state.r[k]; saveState(); rv.textContent = state.r[k] ? '✓ Revised' : 'Mark as revised'; rv.setAttribute('aria-pressed', !!state.r[k]); stats(); });
+      head.appendChild(rv); c.appendChild(head);
+      c.appendChild(el('h3', '', s.topic || ''));
+      if (s.why) c.appendChild(el('p', 'why', s.why));
+      if (Array.isArray(s.news) && s.news.length) { var nw = el('div', 'desk-news'); s.news.forEach(function (n) { var u = typeof n.url === 'string' && n.url.indexOf('https://') === 0 ? n.url : null; var a = el(u ? 'a' : 'div');
+        if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } a.appendChild(el('span', '', 'In the news · ' + (n.source || ''))); a.appendChild(document.createTextNode(n.title || '')); nw.appendChild(a); }); c.appendChild(nw); }
+      var cols = el('div', 'hub-cols'), left = el('div'), right = el('div'); left.style.minWidth = right.style.minWidth = '0';
+      // Prelims MCQ
+      if (s.mcq && Array.isArray(s.mcq.options)) {
+        left.appendChild(el('h4', '', 'Prelims · try this MCQ'));
+        left.appendChild(el('p', 'mcq-q', s.mcq.q));
+        var opts = el('div', 'mcq-opts'), exp = el('div', 'mcq-exp'); exp.hidden = true;
+        function reveal(pick) {
+          [].forEach.call(opts.children, function (b, i) { b.disabled = true; if (i === s.mcq.answer) b.classList.add('right'); else if (i === pick) b.classList.add('wrong'); });
+          exp.textContent = (pick === s.mcq.answer ? '✓ Correct. ' : '✗ Not quite. The answer is (' + 'abcd'[s.mcq.answer] + '). ') + (s.mcq.explain || ''); exp.hidden = false;
+        }
+        s.mcq.options.forEach(function (o, i) { var b = el('button', 'mcq-opt'); b.type = 'button'; b.appendChild(el('em', '', '(' + 'abcd'[i] + ')')); b.appendChild(el('span', '', o));
+          b.addEventListener('click', function () { if (state.a[k] != null) return; state.a[k] = i; saveState(); reveal(i); stats(); }); opts.appendChild(b); });
+        left.appendChild(opts); left.appendChild(exp);
+        if (state.a[k] != null) reveal(state.a[k]);
+      }
+      if (Array.isArray(s.keywords) && s.keywords.length) { left.appendChild(el('h4', '', 'Keywords to use')).style.marginTop = '18px'; var kw = el('div', 'desk-kw'); s.keywords.forEach(function (w) { kw.appendChild(el('span', '', w)); }); left.appendChild(kw); }
+      // Mains with model answer
+      if (s.mains) {
+        right.appendChild(el('h4', '', k === 'essay' ? 'Essay topic' : k === 'case' ? 'Case study' : 'Mains · write, then compare'));
+        right.appendChild(el('p', 'mains-q', s.mains.q));
+        if (s.mains.words) right.appendChild(el('div', 'mains-meta', 'Word limit: ' + s.mains.words + (k === 'essay' ? ' (approx.)' : '')));
+        var ta = el('textarea', 'mains-draft'); ta.id = 'draft-' + k; ta.placeholder = 'Write your answer here (saved only in this browser)…'; ta.value = state.d[k] || '';
+        var cnt = el('span', 'label'); function wc() { var n = (ta.value.trim().match(/\S+/g) || []).length; cnt.textContent = n + ' words'; }
+        ta.addEventListener('input', function () { state.d[k] = ta.value; saveState(); wc(); }); wc();
+        var lab = el('label', 'label', 'Your answer'); lab.setAttribute('for', ta.id); right.appendChild(lab); right.appendChild(ta);
+        var row = el('div', 'draft-row'), mb = el('button', 'mini', 'Show model answer'); mb.type = 'button'; mb.style.setProperty('--c', 'var(--civil)');
+        row.appendChild(cnt); row.appendChild(mb); right.appendChild(row);
+        var model = el('div', 'model'); model.hidden = true;
+        if (s.mains.intro) { model.appendChild(el('span', 'part', k === 'essay' ? 'Opening' : 'Introduction')); model.appendChild(el('p', '', s.mains.intro)); }
+        if (Array.isArray(s.mains.body)) { model.appendChild(el('span', 'part', k === 'case' ? 'Analysis and course of action' : 'Body')); var ul = el('ul'); s.mains.body.forEach(function (b) { ul.appendChild(el('li', '', b)); }); model.appendChild(ul); }
+        if (s.mains.conclusion) { model.appendChild(el('span', 'part', 'Conclusion')); model.appendChild(el('p', '', s.mains.conclusion)); }
+        mb.addEventListener('click', function () { model.hidden = !model.hidden; mb.textContent = model.hidden ? 'Show model answer' : 'Hide model answer'; mb.setAttribute('aria-pressed', !model.hidden); });
+        right.appendChild(model);
+      }
+      cols.appendChild(left); cols.appendChild(right); c.appendChild(cols);
+      var ks = subjects(), idx = ks.indexOf(k), nav = el('div', 'hub-nav');
+      if (idx > 0) { var pv = el('button', 'mini', '← ' + (days[di].subjects[ks[idx - 1]].label || '')); pv.type = 'button'; pv.addEventListener('click', function () { show(ks[idx - 1], true); }); nav.appendChild(pv); } else nav.appendChild(el('span'));
+      if (idx < ks.length - 1) { var nx = el('button', 'mini', (days[di].subjects[ks[idx + 1]].label || '') + ' →'); nx.type = 'button'; nx.addEventListener('click', function () { show(ks[idx + 1], true); }); nav.appendChild(nx); }
+      c.appendChild(nav);
+      if (scroll) { var r = c.getBoundingClientRect(); if (r.top < 0 || r.top > innerHeight * .6) c.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
+    }
+    function selectDay(i) { di = i; loadState(); [].forEach.call(hub.querySelectorAll('[data-days] .mini'), function (b, j) { b.setAttribute('aria-pressed', j === i); }); var ks = subjects(); cur = ks.indexOf(cur) >= 0 ? cur : ks[0]; grid(); show(cur); stats(); }
+    function load(data) {
+      days = (data && Array.isArray(data.days) ? data.days : []).filter(function (d) { return d && d.subjects; }).slice(0, 2);
+      var dd = hub.querySelector('[data-days]'); dd.textContent = '';
+      if (!days.length) { hub.querySelector('[data-card]').textContent = 'No practice set yet. A new one is added every morning.'; return; }
+      days.forEach(function (d, i) { var b = el('button', 'mini', i === 0 ? 'Latest · ' + fmt(d.date) : fmt(d.date)); b.type = 'button'; b.style.setProperty('--c', 'var(--civil)'); b.addEventListener('click', function () { selectDay(i); }); dd.appendChild(b); });
+      (window.__site = window.__site || { news: {}, notes: {} }).hub = days;
+      selectDay(0);
+    }
+    function fail() { hub.querySelector('[data-card]').textContent = 'Today’s practice set can’t be loaded right now. Try again later.'; }
+    var timer = setTimeout(function () { if (!days.length) fail(); }, 10000);
+    if (!(window.claude && window.claude.use)) { fetch('practice.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) { clearTimeout(timer); load(d); }).catch(function () { clearTimeout(timer); fail(); }); return; }
+    window.claude.use('db').then(function (db) {
+      if (!db) { clearTimeout(timer); hub.querySelector('[data-card]').textContent = 'Sign in to see today’s practice set.'; return; }
+      db.doc('practice/hub').onSnapshot(function (snap) { if (!snap.metadata.fromCache) clearTimeout(timer); if (snap.exists) load(snap.data()); else if (!snap.metadata.fromCache) load(null); }, fail);
+    });
+  })();
+
   /* ---------- UPSC Daily Desk: GS I–IV and Essay, last 2 days only ---------- */
   (function () {
     var civilWrap = document.querySelector('#civil > .wrap'); if (!civilWrap) return;
@@ -1437,7 +1606,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     document.body.appendChild(owl);
 
     /* --- flight: perch on the top-right corner of whichever section you are reading --- */
-    var ids = ['home', 'philosophy', 'chemistry', 'pharma', 'civil', 'politics', 'inner-court', 'papers', 'contact'];
+    var ids = ['home', 'philosophy', 'chemistry', 'pharma', 'civil', 'practice', 'politics', 'inner-court', 'papers', 'contact'];
     var secs = ids.map(function (i) { return document.getElementById(i); }).filter(Boolean);
     var cur = -1, flyT = 0, panelOpen = false, ticking = false;
     function place() {
@@ -1483,6 +1652,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       [/dissertation|thesis|paper|research|msc|doxorubicin|polymer|scaffold|3d print|cancer/i, function () { return [PAPER + ' Press “▶ Listen” on the paper card for a spoken explainer.', 'papers']; }],
       [/book|court inside|inner court|thought|karma|dharma|moral/i, function () { return [BOOK + ' Press “▶ Listen · spoken edition” to hear it read aloud.', 'inner-court']; }],
       [/listen|audio|voice|read aloud|podcast/i, function () { return ['Both his dissertation and his book have spoken editions. Look for the “▶ Listen” buttons in Papers and in My Inner Court.', 'inner-court']; }],
+      [/practice|quiz|mcq|daily question|model answer|answer writing|case stud/i, function () { return ['The UPSC Practice Hub has 15 subjects (history, art & culture, geography, society, polity, governance, human rights, international relations, economy, environment, science & tech, internal security, ethics, case studies and essay). Every day each subject gets a news hook, a prelims MCQ you can answer, and a mains question with a model answer. Your progress is saved in your browser.', 'practice']; }],
       [/upsc|civil service|ias|exam|notes?|gs ?(i|ii|iii|iv|1|2|3|4)\b|prelims|mains|predict|essay|desk/i, function () { var t = ['philosophy', 'chemistry', 'pharma', 'civil', 'politics', 'mind'].map(function (k) { var x = noteTopic(k); return x ? '• ' + SECT[k][1] + ': ' + x : ''; }).filter(Boolean).join('\n');
         var dk = (site().desk || [])[0], dt = dk && dk.papers ? ['gs1', 'gs2', 'gs3', 'gs4', 'essay'].map(function (k) { var p = dk.papers[k]; return p ? '• ' + (p.label || k) + ': ' + p.topic : ''; }).filter(Boolean).join('\n') : '';
         return ['The Civil services section has a UPSC Daily Desk with GS I, GS II, GS III, GS IV and Essay tabs: trending news turned into notes and predicted exam questions, with answer hints. Every section also has a “Civil services note of the day”. Only the last 2 days are kept.' + (dt ? '\n\nToday’s desk:\n' + dt : (t ? '\n\nToday’s notes:\n' + t : '')), 'upsc-desk']; }],
