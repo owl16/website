@@ -1,12 +1,36 @@
 {
   "philosophy": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
       {
+        "date": "2026-12-09",
+        "title": "UN rights chief calls for binding global rules on artificial intelligence",
+        "summary": "Volker Türk urged states to agree enforceable rules on how AI is designed and used, warning that voluntary codes cannot protect human rights.",
+        "source": "The News",
+        "added": "2026-12-16",
+        "url": "https://www.thenews.com.pk/latest/1426993-un-human-rights-chief-calls-for-ai-regulation-as-security-risks-mount"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Cheryl Misak wins Canada's top social-science medal for work on pragmatism",
+        "summary": "The Toronto philosopher received SSHRC's 2026 Gold Medal, recognising decades of work reshaping how we understand the pragmatist tradition.",
+        "source": "Daily Nous",
+        "added": "2026-12-16",
+        "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"
+      },
+      {
+        "date": "",
+        "title": "Sloan Foundation funds a summer school in the philosophy of AI",
+        "summary": "Philosophers Katie Creel and John Basl received a grant to continue training graduate students to think rigorously about AI and society.",
+        "source": "Daily Nous",
+        "added": "2026-12-16",
+        "url": "https://dailynous.com/2026/12/"
+      },
+      {
+        "date": "2026-12-10",
         "title": "Human Rights Day: Vice President calls rights a shared duty of every citizen",
         "summary": "At the NHRC's Human Rights Day event in New Delhi, the Vice President argued that protecting rights is a duty of every citizen, not only the state.",
         "source": "Tripura Star News",
-        "date": "2026-12-10",
         "added": "2026-12-15",
         "url": "https://www.tripurastarnews.com/vice-president-calls-for-making-human-rights-a-shared-responsibility-of-every-citizen-at-nhrc-programme-commemorating-human-rights-day/"
       },
@@ -27,13 +51,29 @@
     ]
   },
   "chemistry": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
       {
+        "date": "",
+        "title": "Chemists complete a 30-year-old target: total synthesis of neotuberostemonine",
+        "summary": "A Meijo University team built this cough-suppressing plant alkaloid in the lab for the first time, using neostenine as a stepping stone.",
+        "source": "EurekAlert!",
+        "added": "2026-12-16",
+        "url": "https://www.eurekalert.org/news-releases/1153184"
+      },
+      {
+        "date": "",
+        "title": "New flexible form of boron conducts electricity millions of times better",
+        "summary": "Imma-B60, a porous boron framework made by removing sodium from a boride, bends without breaking and behaves as a narrow-gap semiconductor.",
+        "source": "Chemistry World",
+        "added": "2026-12-16",
+        "url": "https://www.chemistryworld.com/news/new-boron-allotrope-is-up-to-10-million-times-more-conductive-than-any-other/4024289.article"
+      },
+      {
+        "date": "2026-12-09",
         "title": "Ground-level ozone reached hazardous levels over most of India in 2026",
         "summary": "Copernicus (CAMS) data cited in reports show surface ozone in the worst band across about 70% of India this year, well above safe limits.",
         "source": "SuperKalam (citing CAMS data)",
-        "date": "2026-12-09",
         "added": "2026-12-15",
         "url": "https://superkalam.com/current-affairs/09-12-2026/surging-ground-level-ozone-pollution-exceeds-safety-standards-across-india-0183c319-fa8b-433c-8142-ee3e12048121"
       },
@@ -61,8 +101,24 @@
     ]
   },
   "pharma": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "",
+        "title": "EMA committee backs sonrotoclax for relapsed mantle cell lymphoma",
+        "summary": "At its December meeting the CHMP recommended conditional approval of Beqalzi, alongside other new medicines including cholesterol and imaging drugs.",
+        "source": "EU Agenda / EMA",
+        "added": "2026-12-16",
+        "url": "https://euagenda.eu/news/955372"
+      },
+      {
+        "date": "",
+        "title": "Ipsos survey: Indians trust their health system but cost is the top worry",
+        "summary": "India scores well on perceived quality and access, but respondents name affordability of care and medicines as the biggest barrier.",
+        "source": "Ipsos India",
+        "added": "2026-12-16",
+        "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-12/Ipsos%20India%20Health%20Services%20Report%202026.pdf"
+      },
       {
         "title": "EMA committee backs 10 new medicines, including an mRNA flu vaccine",
         "summary": "Europe's CHMP recommended Moderna's mRNA flu shot for over-50s, sonrotoclax for mantle cell lymphoma and garetosmab, the EU's first drug to prevent bone growth in FOP.",
@@ -71,113 +127,161 @@
         "url": "https://www.indianpharmapost.com/regulatory/lite/ema-recommends-10-new-drugs-for-approval-22639"
       },
       {
+        "date": "2026-11-30",
         "title": "FDA approves Welgemda, first drug for a limb-girdle muscular dystrophy",
         "summary": "BridgeBio's oral ribitol therapy was approved for LGMD2I/R9 after a Phase 3 trial showed better walking speed; it is the first approved treatment for any LGMD.",
         "source": "Healio",
-        "date": "2026-11-30",
         "added": "2026-12-15",
         "url": "https://www.healio.com/news/neurology/20261130/fda-approves-welgemda-first-therapy-for-people-with-rare-type-of-muscular-dystrophy"
       },
       {
+        "date": "2026-11-30",
         "title": "FDA decisions to watch in December 2026",
         "summary": "A preview of the closely watched US regulatory deadlines due this month for biotech drug applications.",
         "source": "RTTNews",
-        "date": "2026-11-30",
         "added": "2026-12-15",
         "url": "https://www.rttnews.com/3719122/biotech-stocks-facing-fda-decision-in-december-2026.aspx?type=dand"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
       {
+        "date": "2026-12-06",
+        "title": "Vijay Diwas: India marks 55 years since the 1971 victory",
+        "summary": "16 December recalls the surrender of Pakistan's Eastern Command in Dhaka; Eastern Command held a 142-rider tribute ride in Kolkata.",
+        "source": "Asianet Newsable",
+        "added": "2026-12-16",
+        "url": "https://newsable.asianetnews.com/india/eastern-command-holds-vijay-diwas-bike-ride-marking-1971-victory-articleshow-a9bvh2a"
+      },
+      {
+        "date": "",
+        "title": "Retail inflation rises to 6.17% in November; food inflation at 9.04%",
+        "summary": "CPI inflation stayed above the RBI's 6% upper tolerance for a second month, driven by food, with onion prices more than doubling.",
+        "source": "DD India",
+        "added": "2026-12-16",
+        "url": "https://ddindia.co.in/2026/12/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/"
+      },
+      {
+        "date": "",
+        "title": "14 states ratify the delimitation and women's quota amendment",
+        "summary": "Ratification by half the states clears the way for presidential assent to the bill that expands legislatures to implement 33% reservation for women.",
+        "source": "Swarajya",
+        "added": "2026-12-16",
+        "url": "https://swarajyamag.com/politics/14-states-ratify-constitutional-amendment-bill-enabling-delimitation-and-womens-quota-clearing-way-for-presidential-assent"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Supreme Court asks Centre and states to consider a ban on retail acid sale",
+        "summary": "The court flagged weak enforcement of its 2013 acid-sale rules and asked governments to consider ending private retail and online sale.",
+        "source": "AIR News",
+        "added": "2026-12-16",
+        "url": "https://newsonair.gov.in/supreme-court-asks-centre-states-to-consider-complete-ban-on-retail-acid-sales/"
+      },
+      {
+        "date": "2026-12-12",
         "title": "Ganga Water Treaty with Bangladesh lapses with no successor deal",
         "summary": "The 30-year 1996 treaty on sharing dry-season flows at Farakka expired on 12 December without agreement on renewal terms; talks are to continue.",
         "source": "Deccan Chronicle",
-        "date": "2026-12-12",
         "added": "2026-12-15",
         "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
       },
       {
+        "date": "2026-12-09",
         "title": "At least 150 dead in nine suspected hooch tragedies across India in 2026",
         "summary": "A PTI roundup lists illicit liquor deaths in Odisha, Maharashtra, Madhya Pradesh, Bihar, Manipur and elsewhere, with Balasore the worst hit.",
         "source": "Oneindia (PTI)",
-        "date": "2026-12-09",
         "added": "2026-12-15",
         "url": "https://www.oneindia.com/india/150-killed-in-9-suspected-hooch-tragedies-across-india-in-2026-odishas-balasore-worst-hit-8283701.html"
-      },
-      {
-        "title": "Henna traditions join UNESCO list; India's tally rises to 17",
-        "summary": "India was added to a UAE-led multinational inscription of henna rituals on UNESCO's Representative List of Intangible Cultural Heritage.",
-        "source": "News On AIR",
-        "date": "2026-12-04",
-        "added": "2026-12-15",
-        "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
       {
+        "date": "",
+        "title": "India and EU set to sign their free trade agreement in Brussels today",
+        "summary": "EU governments cleared the deal on 9 December; it still needs European Parliament consent before it can enter into force.",
+        "source": "Swarajya",
+        "added": "2026-12-16",
+        "url": "https://swarajyamag.com/news-brief/india-and-eu-set-to-sign-mother-of-all-deals-free-trade-pact-in-brussels-on-16-december"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "PM Modi attends the 21st G20 summit in Miami",
+        "summary": "India set out priorities on growth, energy and innovation at the US-hosted summit before the PM's final stop in Belgium.",
+        "source": "AIR News",
+        "added": "2026-12-16",
+        "url": "https://newsonair.gov.in/pm-modi-to-attend-21st-g20-summit-in-miami-highlight-indias-priorities-on-growth-energy-and-innovation/"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Eisenkot's fragile coalition and what it means for Gaza",
+        "summary": "Israel's new minority government is held together mainly by opposition to Netanyahu; observers expect more openness to a Gaza deal.",
+        "source": "Foreign Policy",
+        "added": "2026-12-16",
+        "url": "https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/"
+      },
+      {
+        "date": "2026-12-13",
         "title": "India and Canada conclude CEPA trade talks during Modi's Ottawa visit",
         "summary": "The two sides finished negotiating a Comprehensive Economic Partnership Agreement and announced a wider package of pacts; formal signing is expected next year.",
         "source": "Al Jazeera",
-        "date": "2026-12-13",
         "added": "2026-12-15",
         "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
       },
       {
+        "date": "2026-12-13",
         "title": "G20 leaders gather in Miami as US pushes a 'back to basics' agenda",
         "summary": "The 21st G20 summit (14–15 Dec) focuses on growth, deregulation, energy and innovation; a chair's statement rather than a full declaration was expected.",
         "source": "Al Jazeera",
-        "date": "2026-12-13",
         "added": "2026-12-15",
         "url": "https://aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
-      },
-      {
-        "title": "EU clears India–EU free trade agreement for signing on 16 December",
-        "summary": "The Council of the EU approved signature and provisional application; the pact still needs European Parliament consent before entering into force.",
-        "source": "Business Today",
-        "date": "2026-12-10",
-        "added": "2026-12-15",
-        "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
-      },
-      {
-        "title": "Gadi Eisenkot becomes Israel's prime minister after 58–50 Knesset vote",
-        "summary": "The former army chief now heads a minority government, ending Benjamin Netanyahu's latest term in office.",
-        "source": "Ynetnews",
-        "date": "2026-12-10",
-        "added": "2026-12-15",
-        "url": "https://ynetnews.com/article/sy9fswug7e"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
       {
+        "date": "",
+        "title": "National task force survey: 9% of students report suicidal thoughts",
+        "summary": "A Supreme Court-ordered survey on campuses also found about a third of students feel excluded, feeding into the task force's final report.",
+        "source": "India.com",
+        "added": "2026-12-16",
+        "url": "https://www.india.com/education/9-students-had-suicidal-thoughts-34-felt-excluded-on-campus-sc-survey-8531331/"
+      },
+      {
+        "date": "",
+        "title": "Half of young Indians cope with distress alone, survey finds",
+        "summary": "The MPower 2026 survey found only about 9% of young people with emotional distress sought professional help.",
+        "source": "The Wire / PTI",
+        "added": "2026-12-16",
+        "url": "https://m.thewire.in/article_pdf/ptiprnews/mpower-2026-survey-nearly-half-of-young-people-navigate-emotional-distress-alone-with-only-9-2-percent-seeking-professional-help"
+      },
+      {
+        "date": "2026-12-05",
         "title": "A 1629 shipwreck mutiny as an early case of 'corporate psychopathy'",
         "summary": "A historical case study reads the Batavia mutiny through the lens of psychopathic leadership inside an organisation, the Dutch East India Company.",
         "source": "PsyPost",
-        "date": "2026-12-05",
         "added": "2026-12-15",
         "url": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/"
       },
       {
+        "date": "2026-11-25",
         "title": "Most brain cells are multitaskers, not specialists, mouse study finds",
         "summary": "Recordings from 43 mouse brain regions show most neurons respond to many kinds of information, each in its own way, challenging a long-held view.",
         "source": "ScienceDaily",
-        "date": "2026-11-25",
         "added": "2026-12-15",
         "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm"
       },
       {
+        "date": "2026-12-02",
         "title": "Why an identical touch can feel different from one moment to the next",
         "summary": "A rat study in Science Advances finds an early touch area tracks raw sensation, while a frontal area blends in recent sensory history.",
         "source": "PsyPost",
-        "date": "2026-12-02",
         "added": "2026-12-15",
         "url": "https://www.psypost.org/two-identical-sensations-can-feel-different-seconds-apart-and-neuroscientists-found-a-clue-to-why/"
       }

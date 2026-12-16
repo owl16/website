@@ -1,7 +1,30 @@
 {
   "philosophy": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "2026-12-16",
+        "paper": "GS IV · Ethics in public life / technology",
+        "topic": "Ethics of artificial intelligence: rights, accountability and human oversight",
+        "summary": "The UN human rights chief has called for binding global rules on AI. For GS IV, AI raises classic questions in a new form: who is responsible when a machine decides, and how can fairness, privacy and dignity be protected when decisions are automated?",
+        "points": [
+          "Accountability gap: when an algorithm denies a benefit, responsibility must stay with an identifiable human authority (the 'human in the loop').",
+          "Bias: models trained on past data can reproduce caste, gender or regional discrimination; this engages Article 14 equality and the ethic of justice.",
+          "Transparency and explainability are conditions for natural justice: a citizen must know why a decision was taken in order to challenge it.",
+          "Privacy and consent: Puttaswamy (2017) made privacy a fundamental right; the DPDP Act 2023 sets rules for processing personal data.",
+          "Frameworks: UNESCO Recommendation on the Ethics of AI (2021), the EU AI Act's risk-based model, and the Council of Europe's AI convention (2024).",
+          "Ethical lenses: Kant (never treat persons merely as means), utilitarian cost–benefit of automation, and virtue ethics for designers and officials."
+        ],
+        "fact": "The Council of Europe Framework Convention on Artificial Intelligence, opened for signature in September 2024, is the first legally binding international treaty on AI.",
+        "question": "\"Delegating decisions to machines does not delegate responsibility.\" Discuss the ethical issues in using AI in public administration. (150 words)",
+        "keywords": [
+          "Algorithmic accountability",
+          "Human in the loop",
+          "Explainability",
+          "Privacy",
+          "Bias"
+        ]
+      },
       {
         "date": "2026-12-15",
         "paper": "GS IV · Ethics",
@@ -17,13 +40,43 @@
         ],
         "fact": "The UN General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948 in Paris; that date is observed as Human Rights Day.",
         "question": "\"Rights without duties are hollow, duties without rights are oppressive.\" Discuss with reference to the role of civil servants in upholding human dignity. (150 words)",
-        "keywords": ["Human dignity", "UDHR 1948", "Article 21", "Fundamental Duties", "NHRC", "Gandhian talisman"]
+        "keywords": [
+          "Human dignity",
+          "UDHR 1948",
+          "Article 21",
+          "Fundamental Duties",
+          "NHRC",
+          "Gandhian talisman"
+        ]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "2026-12-16",
+        "paper": "GS III · Science & Technology",
+        "topic": "Allotropes: why the same element can behave like a different material",
+        "summary": "A newly made boron allotrope, Imma-B60, is reported to be far more conductive and flexible than other forms of boron. Allotropy shows how arrangement and bonding, not just the element, decide properties — a recurring prelims theme.",
+        "points": [
+          "Allotropes are different structural forms of the same element in the same physical state (e.g. diamond and graphite).",
+          "Carbon: diamond (sp3, hardest natural substance, insulator), graphite (sp2 layers, conducts electricity), fullerenes (C60), graphene and carbon nanotubes.",
+          "Other examples: oxygen (O2 and ozone O3), phosphorus (white, red, black), sulphur (rhombic and monoclinic), boron (icosahedral B12-based forms).",
+          "Conductivity depends on electrons free to move: delocalised electrons in graphite and the new boron framework allow conduction.",
+          "Applications: boron carbide in nuclear control rods (boron-10 absorbs neutrons), graphene in sensors and batteries, diamond in cutting tools.",
+          "India's interest: advanced materials feature in the National Mission on Advanced Materials and semiconductor plans."
+        ],
+        "fact": "Graphene was first isolated in 2004 by Andre Geim and Konstantin Novoselov, who received the 2010 Nobel Prize in Physics.",
+        "question": "What are allotropes? Explain, with examples, how differences in structure lead to different properties and uses of the same element. (150 words)",
+        "keywords": [
+          "Allotropy",
+          "Graphene",
+          "Boron",
+          "Fullerene",
+          "Delocalised electrons"
+        ]
+      },
       {
         "date": "2026-12-15",
         "paper": "GS III · Environment / Science & Technology",
@@ -39,13 +92,43 @@
         ],
         "fact": "Stratospheric ozone ('good' ozone) is protected by the Montreal Protocol (1987); ground-level ozone is a greenhouse gas and a short-lived climate pollutant.",
         "question": "Ground-level ozone is emerging as a serious summer air pollutant in India. Explain how it forms and suggest measures to control it. (150 words)",
-        "keywords": ["Tropospheric ozone", "Secondary pollutant", "NOx and VOCs", "NAAQS", "NCAP", "Short-lived climate pollutant"]
+        "keywords": [
+          "Tropospheric ozone",
+          "Secondary pollutant",
+          "NOx and VOCs",
+          "NAAQS",
+          "NCAP",
+          "Short-lived climate pollutant"
+        ]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "2026-12-16",
+        "paper": "GS II · Health",
+        "topic": "Affordability of healthcare: out-of-pocket spending and India's response",
+        "summary": "A new Ipsos survey finds Indians rate their health system well but name cost as the biggest problem. Out-of-pocket expenditure (OOPE) is a key UPSC theme because it pushes households into poverty.",
+        "points": [
+          "OOPE has fallen sharply but remains high: National Health Accounts 2021-22 put it at about 39% of total health expenditure, with government spending at about 48%.",
+          "Medicines are the largest component of OOPE, especially for chronic diseases treated as outpatients.",
+          "Ayushman Bharat PM-JAY (2018) gives ₹5 lakh per family per year for hospital care; from 2024 all citizens aged 70+ are covered regardless of income.",
+          "Price control: NPPA (1997) fixes ceiling prices of scheduled drugs under the DPCO 2013, based on the National List of Essential Medicines.",
+          "Jan Aushadhi Kendras sell quality generics at much lower prices; trade margin rationalisation has reduced cancer drug prices.",
+          "Gaps: outpatient care is not covered by PM-JAY, private sector dominance, and low public spending (target of 2.5% of GDP under the National Health Policy 2017)."
+        ],
+        "fact": "The National Health Policy 2017 set a target of raising public health expenditure to 2.5% of GDP by 2025.",
+        "question": "Despite insurance schemes, out-of-pocket expenditure remains a major cause of impoverishment in India. Examine the reasons and suggest measures. (250 words)",
+        "keywords": [
+          "OOPE",
+          "PM-JAY",
+          "NPPA",
+          "Jan Aushadhi",
+          "National Health Accounts"
+        ]
+      },
       {
         "date": "2026-12-15",
         "paper": "GS III · Science & Technology / GS II · Health",
@@ -61,13 +144,43 @@
         ],
         "fact": "The 2023 Nobel Prize in Physiology or Medicine went to Katalin Karikó and Drew Weissman for nucleoside base modifications that made mRNA vaccines effective.",
         "question": "What are mRNA vaccines? Discuss their advantages over conventional vaccines and the steps India must take to become self-reliant in this technology. (250 words)",
-        "keywords": ["mRNA", "Lipid nanoparticles", "Pandemic preparedness", "GEMCOVAC", "CDSCO", "Cold chain"]
+        "keywords": [
+          "mRNA",
+          "Lipid nanoparticles",
+          "Pandemic preparedness",
+          "GEMCOVAC",
+          "CDSCO",
+          "Cold chain"
+        ]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "2026-12-16",
+        "paper": "GS II · Polity & Constitution",
+        "topic": "Delimitation and women's reservation: the constitutional framework",
+        "summary": "The Lok Sabha passed the Constitution (132nd Amendment) package on 1 December with 363 votes, and 14 states have ratified it. It links expansion of legislatures with implementing one-third reservation for women promised by the 106th Amendment (2023).",
+        "points": [
+          "Article 82 provides for readjustment of seats after each census; Article 170 does the same for state assemblies.",
+          "Freeze: the 42nd Amendment (1976) froze seat allocation on the 1971 census till 2000; the 84th Amendment (2001) extended it till the first census after 2026.",
+          "The 106th Amendment (2023) inserted Articles 330A, 332A and 334A: one-third of seats for women (including within SC/ST seats), for 15 years, after delimitation.",
+          "Article 81 currently caps the Lok Sabha at 550 elected members; the new package raises the ceiling to 850 and freezes inter-state shares until 2051, according to reports.",
+          "Delimitation orders have the force of law and cannot be challenged in court (Article 329(a)).",
+          "Debates: federal balance between high- and low-population states, the north–south divide, and whether reservation should wait for delimitation."
+        ],
+        "fact": "Delimitation Commissions have been set up four times in India: 1952, 1963, 1973 and 2002.",
+        "question": "Examine the constitutional and federal issues involved in linking women's reservation in legislatures with delimitation. (250 words)",
+        "keywords": [
+          "Article 82",
+          "106th Amendment",
+          "Delimitation Commission",
+          "Article 334A",
+          "Federalism"
+        ]
+      },
       {
         "date": "2026-12-15",
         "paper": "GS II · Polity & Governance",
@@ -83,13 +196,43 @@
         ],
         "fact": "Article 253 lets Parliament legislate on a State List subject if needed to implement an international treaty or agreement.",
         "question": "Treaty-making in India is an executive act, yet its effects are borne by citizens and States. Critically examine the need for parliamentary oversight of trade agreements. (250 words)",
-        "keywords": ["Article 253", "Article 73", "Union List Entry 14", "Berubari case", "Maganbhai case", "Parliamentary oversight"]
+        "keywords": [
+          "Article 253",
+          "Article 73",
+          "Union List Entry 14",
+          "Berubari case",
+          "Maganbhai case",
+          "Parliamentary oversight"
+        ]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "2026-12-16",
+        "paper": "GS II · International Relations / GS III · Economy",
+        "topic": "The India–EU free trade agreement: economics and geopolitics",
+        "summary": "India and the EU are due to sign their free trade agreement in Brussels on 16 December, almost two decades after talks began. Beyond tariffs, the deal is part of India's strategy to diversify partners in a fragmenting world economy.",
+        "points": [
+          "Timeline: talks on a Broad-based Trade and Investment Agreement began in 2007, stalled in 2013, relaunched in 2022 and concluded in January 2026.",
+          "Separate tracks launched in 2022: an investment protection agreement and a geographical indications agreement.",
+          "Gains for India: duty-free access for labour-intensive exports such as textiles, leather, gems and jewellery, and better services mobility.",
+          "Sensitive areas: agriculture and dairy, automobiles and wines, data and intellectual property rules, and sustainability chapters.",
+          "Irritant: the EU's Carbon Border Adjustment Mechanism (definitive phase from 2026) affects Indian steel and aluminium exports.",
+          "Strategic context: the India–EU Trade and Technology Council (2022) and IMEC connectivity link trade to technology and supply chains."
+        ],
+        "fact": "After signing, the India–EU agreement still needs the consent of the European Parliament and conclusion by the EU Council before it can enter into force.",
+        "question": "The India–EU FTA is as much about strategic autonomy as about trade. Discuss. (250 words)",
+        "keywords": [
+          "India–EU FTA",
+          "CBAM",
+          "TTC",
+          "IMEC",
+          "Strategic autonomy"
+        ]
+      },
       {
         "date": "2026-12-15",
         "paper": "GS II · International Relations",
@@ -105,13 +248,43 @@
         ],
         "fact": "The African Union became a permanent member of the G20 at the New Delhi summit in September 2023, under India's presidency.",
         "question": "Is the G20 losing its relevance as a forum for global economic governance? Discuss in the light of recent summits and India's role. (250 words)",
-        "keywords": ["G20", "Sherpa track", "African Union", "Global South", "Chair's statement", "Multilateralism"]
+        "keywords": [
+          "G20",
+          "Sherpa track",
+          "African Union",
+          "Global South",
+          "Chair's statement",
+          "Multilateralism"
+        ]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "items": [
+      {
+        "date": "2026-12-16",
+        "paper": "GS IV · Emotional intelligence / Essay",
+        "topic": "Youth mental health and the stigma of seeking help",
+        "summary": "New surveys show that many young Indians cope with distress alone and that a notable share of students report suicidal thoughts. For GS IV and Essay, this links empathy, institutional care and the culture of achievement.",
+        "points": [
+          "Help-seeking gap: stigma, cost and lack of trained counsellors keep most distressed youth from professional care.",
+          "The Mental Healthcare Act 2017 recognises a right to mental healthcare, and Section 115 presumes severe stress in a suicide attempt instead of punishment.",
+          "Tele-MANAS (2022) offers a free 24x7 helpline (14416); the National Suicide Prevention Strategy (2022) aims to cut suicide deaths by 10% by 2030.",
+          "The Supreme Court set up a National Task Force on student mental health (2025) and issued guidelines for educational institutions.",
+          "Emotional intelligence in institutions: teachers and administrators trained to notice distress, listen without judgment and refer early.",
+          "Essay angle: a society that measures worth only by marks and ranks produces anxiety; wellbeing must be part of what we call success."
+        ],
+        "fact": "Tele-MANAS, India's national tele-mental health programme, was launched on 10 October 2022, World Mental Health Day.",
+        "question": "\"Empathy is an administrative skill, not just a personal virtue.\" Discuss in the context of student mental health. (150 words)",
+        "keywords": [
+          "Stigma",
+          "Help-seeking",
+          "Tele-MANAS",
+          "Mental Healthcare Act",
+          "Empathy"
+        ]
+      },
       {
         "date": "2026-12-15",
         "paper": "GS IV · Attitude / Emotional Intelligence",
@@ -127,7 +300,14 @@
         ],
         "fact": "The 'dark triad' term was introduced by psychologists Delroy Paulhus and Kevin Williams in 2002.",
         "question": "What is meant by the 'dark triad' of personality? How can emotional intelligence help prevent toxic leadership in public organisations? (150 words)",
-        "keywords": ["Dark triad", "Psychopathy", "Machiavellianism", "Emotional intelligence", "Servant leadership", "Organisational culture"]
+        "keywords": [
+          "Dark triad",
+          "Psychopathy",
+          "Machiavellianism",
+          "Emotional intelligence",
+          "Servant leadership",
+          "Organisational culture"
+        ]
       }
     ]
   }
