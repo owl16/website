@@ -1,288 +1,195 @@
 {
   "philosophy": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-09",
-        "title": "UN rights chief calls for binding global rules on artificial intelligence",
-        "summary": "Volker Türk urged states to agree enforceable rules on how AI is designed and used, warning that voluntary codes cannot protect human rights.",
-        "source": "The News",
-        "added": "2026-12-16",
-        "url": "https://www.thenews.com.pk/latest/1426993-un-human-rights-chief-calls-for-ai-regulation-as-security-risks-mount"
+        "title": "Should medical aid in dying extend to people in prison?",
+        "summary": "An incarcerated writer argues in STAT that terminally ill prisoners facing prolonged suffering deserve access to assisted dying, raising hard questions of autonomy and coercion.",
+        "source": "STAT News",
+        "date": "2026-12-21",
+        "added": "2026-12-22",
+        "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/"
       },
       {
-        "date": "2026-12-02",
-        "title": "Cheryl Misak wins Canada's top social-science medal for work on pragmatism",
-        "summary": "The Toronto philosopher received SSHRC's 2026 Gold Medal, recognising decades of work reshaping how we understand the pragmatist tradition.",
-        "source": "Daily Nous",
-        "added": "2026-12-16",
-        "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"
+        "title": "Queensland's assisted-dying review criticised for skipping public consultation",
+        "summary": "The state health minister released his own short review of the Voluntary Assisted Dying Act; critics say it ignores the review board chair's call for consultation.",
+        "source": "ABC News (Australia)",
+        "date": "2026-12-19",
+        "added": "2026-12-22",
+        "url": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"
       },
       {
-        "date": "",
-        "title": "Sloan Foundation funds a summer school in the philosophy of AI",
-        "summary": "Philosophers Katie Creel and John Basl received a grant to continue training graduate students to think rigorously about AI and society.",
-        "source": "Daily Nous",
-        "added": "2026-12-16",
-        "url": "https://dailynous.com/2026/12/"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Human Rights Day: Vice President calls rights a shared duty of every citizen",
-        "summary": "At the NHRC's Human Rights Day event in New Delhi, the Vice President argued that protecting rights is a duty of every citizen, not only the state.",
-        "source": "Tripura Star News",
-        "added": "2026-12-15",
-        "url": "https://www.tripurastarnews.com/vice-president-calls-for-making-human-rights-a-shared-responsibility-of-every-citizen-at-nhrc-programme-commemorating-human-rights-day/"
-      },
-      {
-        "title": "Can a bot help raise children? Harvard ethicists weigh in on AI",
-        "summary": "A Harvard Gazette series asks faculty about technology ethics, including the idea of an 'ethics ecosystem' for AI from the Embedded EthiCS programme.",
-        "source": "Harvard Gazette",
-        "added": "2026-12-15",
-        "url": "https://news.harvard.edu/gazette/story/2026/12/because-really-does-a-bot-know-how-to-raise-children/"
-      },
-      {
-        "title": "Philosophy news roundup: Nussbaum wins Kluge Prize; Edgar Morin dies",
-        "summary": "Philosophy Now's latest roundup reports Martha Nussbaum as the 2026 Kluge Prize recipient and the death of French thinker Edgar Morin in May.",
-        "source": "Philosophy Now",
-        "added": "2026-12-15",
-        "url": "https://philosophynow.org/issues/176/News_October_November_2026"
+        "title": "Martha Nussbaum honoured with the Kluge Prize for the study of humanity",
+        "summary": "The Library of Congress recognised the philosopher best known for the capabilities approach, which shapes how justice and human development are measured.",
+        "source": "UChicago News",
+        "date": "2026-09-22",
+        "added": "2026-12-22",
+        "url": "https://news.uchicago.edu/story/library-congress-awards-john-w-kluge-prize-martha-c-nussbaum"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "",
-        "title": "Chemists complete a 30-year-old target: total synthesis of neotuberostemonine",
-        "summary": "A Meijo University team built this cough-suppressing plant alkaloid in the lab for the first time, using neostenine as a stepping stone.",
-        "source": "EurekAlert!",
-        "added": "2026-12-16",
-        "url": "https://www.eurekalert.org/news-releases/1153184"
+        "title": "Plastic made from captured CO2 stiffens on impact and can be recycled",
+        "summary": "RIKEN chemists report in Science a material formed when amine and guanidine compounds absorb CO2, even from air; recycling locks the carbon away as calcium carbonate.",
+        "source": "EurekAlert! (RIKEN)",
+        "date": "2026-12-17",
+        "added": "2026-12-22",
+        "url": "https://www.eurekalert.org/news-releases/1155575"
       },
       {
-        "date": "",
-        "title": "New flexible form of boron conducts electricity millions of times better",
-        "summary": "Imma-B60, a porous boron framework made by removing sodium from a boride, bends without breaking and behaves as a narrow-gap semiconductor.",
-        "source": "Chemistry World",
-        "added": "2026-12-16",
-        "url": "https://www.chemistryworld.com/news/new-boron-allotrope-is-up-to-10-million-times-more-conductive-than-any-other/4024289.article"
-      },
-      {
+        "title": "'Forever chemicals' detected in common adhesive bandages",
+        "summary": "Notre Dame researchers found fluorine in all 38 bandages screened, and PFOA in most adhesive flaps tested in detail; absorption through wounds was not measured.",
+        "source": "EurekAlert! (University of Notre Dame)",
         "date": "2026-12-09",
-        "title": "Ground-level ozone reached hazardous levels over most of India in 2026",
-        "summary": "Copernicus (CAMS) data cited in reports show surface ozone in the worst band across about 70% of India this year, well above safe limits.",
-        "source": "SuperKalam (citing CAMS data)",
-        "added": "2026-12-15",
-        "url": "https://superkalam.com/current-affairs/09-12-2026/surging-ground-level-ozone-pollution-exceeds-safety-standards-across-india-0183c319-fa8b-433c-8142-ee3e12048121"
+        "added": "2026-12-22",
+        "url": "https://www.eurekalert.org/news-releases/1155271"
       },
       {
-        "title": "Lead-free nanocrystals turn near-infrared light into visible light",
-        "summary": "HKUST chemists used vibrations inside silver bismuth sulfide nanocrystals to upconvert 980 nm light to visible light, reporting record efficiency for this kind of system.",
-        "source": "EurekAlert! (HKUST)",
-        "added": "2026-12-15",
-        "url": "https://www.eurekalert.org/news-releases/1154565"
-      },
-      {
-        "title": "Chemistry World readers pick the top chemical discoveries of 2026",
-        "summary": "The year-end list includes the first half-Möbius molecule, made by IBM Research and the University of Manchester.",
-        "source": "Chemistry World",
-        "added": "2026-12-15",
-        "url": "https://www.chemistryworld.com/news/what-were-your-top-chemical-discoveries-of-2026/4024575.article"
-      },
-      {
-        "title": "CSE: summer ozone pollution is spreading across Indian cities",
-        "summary": "A Centre for Science and Environment study of 25 cities found most crossed the national ozone standard in summer 2026, with Delhi-NCR over it every day studied.",
-        "source": "Down To Earth",
-        "added": "2026-12-15",
-        "url": "https://www.downtoearth.org.in/air/ozone-pollution-spreading-across-indian-cities-says-new-cse-anaylsis"
+        "title": "Attosecond pulses follow electrons moving through liquid water",
+        "summary": "An international team timed electron motion in water, ethanol and salt solutions with attosecond precision, offering a window on the first steps of reactions in liquids.",
+        "source": "EurekAlert!",
+        "added": "2026-12-22",
+        "url": "https://www.eurekalert.org/news-releases/1155553"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "",
-        "title": "EMA committee backs sonrotoclax for relapsed mantle cell lymphoma",
-        "summary": "At its December meeting the CHMP recommended conditional approval of Beqalzi, alongside other new medicines including cholesterol and imaging drugs.",
-        "source": "EU Agenda / EMA",
-        "added": "2026-12-16",
-        "url": "https://euagenda.eu/news/955372"
+        "title": "FDA approves Novo Nordisk's semaglutide–cagrilintide obesity injection",
+        "summary": "Glemway pairs a GLP-1 drug with an amylin-pathway agent, the first approved combination of its kind; Novo plans a US launch in early January.",
+        "source": "CNBC",
+        "date": "2026-12-17",
+        "added": "2026-12-22",
+        "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
       },
       {
-        "date": "",
-        "title": "Ipsos survey: Indians trust their health system but cost is the top worry",
-        "summary": "India scores well on perceived quality and access, but respondents name affordability of care and medicines as the biggest barrier.",
-        "source": "Ipsos India",
-        "added": "2026-12-16",
-        "url": "https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-12/Ipsos%20India%20Health%20Services%20Report%202026.pdf"
-      },
-      {
-        "title": "EMA committee backs 10 new medicines, including an mRNA flu vaccine",
-        "summary": "Europe's CHMP recommended Moderna's mRNA flu shot for over-50s, sonrotoclax for mantle cell lymphoma and garetosmab, the EU's first drug to prevent bone growth in FOP.",
-        "source": "Indian Pharma Post",
-        "added": "2026-12-15",
-        "url": "https://www.indianpharmapost.com/regulatory/lite/ema-recommends-10-new-drugs-for-approval-22639"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "FDA approves Welgemda, first drug for a limb-girdle muscular dystrophy",
-        "summary": "BridgeBio's oral ribitol therapy was approved for LGMD2I/R9 after a Phase 3 trial showed better walking speed; it is the first approved treatment for any LGMD.",
+        "title": "First targeted therapy approved for severe Sjögren's disease",
+        "summary": "Novartis's ianalumab (Khondaya), a B-cell-directed antibody given every four weeks, won FDA approval for adults with severe disease after two phase 3 trials.",
         "source": "Healio",
-        "added": "2026-12-15",
-        "url": "https://www.healio.com/news/neurology/20261130/fda-approves-welgemda-first-therapy-for-people-with-rare-type-of-muscular-dystrophy"
+        "date": "2026-12-15",
+        "added": "2026-12-22",
+        "url": "https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease"
       },
       {
-        "date": "2026-11-30",
-        "title": "FDA decisions to watch in December 2026",
-        "summary": "A preview of the closely watched US regulatory deadlines due this month for biotech drug applications.",
-        "source": "RTTNews",
-        "added": "2026-12-15",
-        "url": "https://www.rttnews.com/3719122/biotech-stocks-facing-fda-decision-in-december-2026.aspx?type=dand"
+        "title": "Risk-based drug inspections in India cross 1,400 premises",
+        "summary": "A government backgrounder says CDSCO and state regulators have inspected more than 1,400 drug-making premises since December 2022 to raise manufacturing quality.",
+        "source": "PIB",
+        "date": "2026-12-15",
+        "added": "2026-12-22",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673"
+      },
+      {
+        "title": "NPPA posts draft price sheets for new drug formulations",
+        "summary": "India's drug price regulator published several draft retail-price calculation sheets in mid-December, inviting comments before prices are fixed.",
+        "source": "NPPA",
+        "date": "2026-12-17",
+        "added": "2026-12-22",
+        "url": "https://nppa.gov.in/en"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-06",
-        "title": "Vijay Diwas: India marks 55 years since the 1971 victory",
-        "summary": "16 December recalls the surrender of Pakistan's Eastern Command in Dhaka; Eastern Command held a 142-rider tribute ride in Kolkata.",
-        "source": "Asianet Newsable",
-        "added": "2026-12-16",
-        "url": "https://newsable.asianetnews.com/india/eastern-command-holds-vijay-diwas-bike-ride-marking-1971-victory-articleshow-a9bvh2a"
+        "title": "Manipur plans firm operations after 153 KCP cadres surrender",
+        "summary": "The state DGP said forces will act against militants still engaged in violence, after 153 cadres of three KCP factions surrendered with 122 firearms.",
+        "source": "ThePrint (PTI)",
+        "date": "2026-12-22",
+        "added": "2026-12-22",
+        "url": "https://theprint.in/india/security-forces-to-launch-intense-operations-against-militants-in-manipur-dgp/3133350/"
       },
       {
-        "date": "",
-        "title": "Retail inflation rises to 6.17% in November; food inflation at 9.04%",
-        "summary": "CPI inflation stayed above the RBI's 6% upper tolerance for a second month, driven by food, with onion prices more than doubling.",
-        "source": "DD India",
-        "added": "2026-12-16",
-        "url": "https://ddindia.co.in/2026/12/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/"
+        "title": "Parliament's Winter Session opens with just seven sittings",
+        "summary": "The session runs from 21 to 30 December, the shortest winter sitting since 2004; supplementary demands for grants are on the agenda.",
+        "source": "Deccan Herald",
+        "added": "2026-12-22",
+        "url": "https://www.deccanherald.com/india/2026-will-see-the-shortest-winter-session-of-parliament-since-2004-4243884"
       },
       {
-        "date": "",
-        "title": "14 states ratify the delimitation and women's quota amendment",
-        "summary": "Ratification by half the states clears the way for presidential assent to the bill that expands legislatures to implement 33% reservation for women.",
-        "source": "Swarajya",
-        "added": "2026-12-16",
-        "url": "https://swarajyamag.com/politics/14-states-ratify-constitutional-amendment-bill-enabling-delimitation-and-womens-quota-clearing-way-for-presidential-assent"
+        "title": "Karnataka legislature holds special session on delimitation laws",
+        "summary": "A two-day sitting in Bengaluru on 21–22 December is taking up the Centre's delimitation amendment and bill; the state plans a resolution opposing them.",
+        "source": "UNI",
+        "date": "2026-12-18",
+        "added": "2026-12-22",
+        "url": "https://www.uniindia.com/south-india/politics-karnataka-special-session-delimitation/281144"
       },
       {
-        "date": "2026-11-30",
-        "title": "Supreme Court asks Centre and states to consider a ban on retail acid sale",
-        "summary": "The court flagged weak enforcement of its 2013 acid-sale rules and asked governments to consider ending private retail and online sale.",
-        "source": "AIR News",
-        "added": "2026-12-16",
-        "url": "https://newsonair.gov.in/supreme-court-asks-centre-states-to-consider-complete-ban-on-retail-acid-sales/"
+        "title": "ASI experts inspect Keeladi amid row over excavation reports",
+        "summary": "An ASI team visited the Sangam-era site in Tamil Nadu on 20 December after the Centre questioned the scientific basis of earlier excavation reports.",
+        "source": "ETV Bharat",
+        "date": "2026-12-20",
+        "added": "2026-12-22",
+        "url": "https://www.etvbharat.com/en/bharat/asi-team-conducts-inspection-of-keeladi-sites-enn26122001510"
       },
       {
-        "date": "2026-12-12",
-        "title": "Ganga Water Treaty with Bangladesh lapses with no successor deal",
-        "summary": "The 30-year 1996 treaty on sharing dry-season flows at Farakka expired on 12 December without agreement on renewal terms; talks are to continue.",
-        "source": "Deccan Chronicle",
-        "added": "2026-12-15",
-        "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "At least 150 dead in nine suspected hooch tragedies across India in 2026",
-        "summary": "A PTI roundup lists illicit liquor deaths in Odisha, Maharashtra, Madhya Pradesh, Bihar, Manipur and elsewhere, with Balasore the worst hit.",
-        "source": "Oneindia (PTI)",
-        "added": "2026-12-15",
-        "url": "https://www.oneindia.com/india/150-killed-in-9-suspected-hooch-tragedies-across-india-in-2026-odishas-balasore-worst-hit-8283701.html"
+        "title": "Methane blast at Bengal's Chinakuri colliery traps dozens of miners",
+        "summary": "An underground explosion near Asansol on 13 December killed many workers; the IAF flew in rescue teams and a methane leak is the suspected cause.",
+        "source": "Al Jazeera",
+        "date": "2026-12-14",
+        "added": "2026-12-22",
+        "url": "https://aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "",
-        "title": "India and EU set to sign their free trade agreement in Brussels today",
-        "summary": "EU governments cleared the deal on 9 December; it still needs European Parliament consent before it can enter into force.",
-        "source": "Swarajya",
-        "added": "2026-12-16",
-        "url": "https://swarajyamag.com/news-brief/india-and-eu-set-to-sign-mother-of-all-deals-free-trade-pact-in-brussels-on-16-december"
+        "title": "IMF board due to weigh $1.6 billion tranche for Ukraine",
+        "summary": "The IMF Executive Board was reported to meet on 22 December on a disbursement under Ukraine's $8.1 billion Extended Fund Facility.",
+        "source": "Kyiv Independent",
+        "added": "2026-12-22",
+        "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/"
       },
       {
-        "date": "2026-12-14",
-        "title": "PM Modi attends the 21st G20 summit in Miami",
-        "summary": "India set out priorities on growth, energy and innovation at the US-hosted summit before the PM's final stop in Belgium.",
-        "source": "AIR News",
-        "added": "2026-12-16",
-        "url": "https://newsonair.gov.in/pm-modi-to-attend-21st-g20-summit-in-miami-highlight-indias-priorities-on-growth-energy-and-innovation/"
+        "title": "India and the EU formally sign their free trade agreement",
+        "summary": "Trade chiefs signed the pact almost two decades after talks began in 2007; the two sides also upgraded their Trade and Technology Council.",
+        "source": "ThePrint",
+        "date": "2026-12-16",
+        "added": "2026-12-22",
+        "url": "https://theprint.in/diplomacy/mother-of-all-deals-signed-india-eu-seal-free-trade-agreement/3128699/"
       },
       {
-        "date": "2026-12-10",
-        "title": "Eisenkot's fragile coalition and what it means for Gaza",
-        "summary": "Israel's new minority government is held together mainly by opposition to Netanyahu; observers expect more openness to a Gaza deal.",
-        "source": "Foreign Policy",
-        "added": "2026-12-16",
-        "url": "https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/"
-      },
-      {
-        "date": "2026-12-13",
-        "title": "India and Canada conclude CEPA trade talks during Modi's Ottawa visit",
-        "summary": "The two sides finished negotiating a Comprehensive Economic Partnership Agreement and announced a wider package of pacts; formal signing is expected next year.",
+        "title": "South Sudan hunger deepens as famine risk looms in five counties",
+        "summary": "A UN-backed analysis projects a record 8.7 million people in high acute food insecurity in the 2027 lean season; a famine review is examining Nyirol County.",
         "source": "Al Jazeera",
-        "added": "2026-12-15",
-        "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
-      },
-      {
-        "date": "2026-12-13",
-        "title": "G20 leaders gather in Miami as US pushes a 'back to basics' agenda",
-        "summary": "The 21st G20 summit (14–15 Dec) focuses on growth, deregulation, energy and innovation; a chair's statement rather than a full declaration was expected.",
-        "source": "Al Jazeera",
-        "added": "2026-12-15",
-        "url": "https://aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit"
+        "date": "2026-12-15",
+        "added": "2026-12-22",
+        "url": "https://aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "",
-        "title": "National task force survey: 9% of students report suicidal thoughts",
-        "summary": "A Supreme Court-ordered survey on campuses also found about a third of students feel excluded, feeding into the task force's final report.",
-        "source": "India.com",
-        "added": "2026-12-16",
-        "url": "https://www.india.com/education/9-students-had-suicidal-thoughts-34-felt-excluded-on-campus-sc-survey-8531331/"
+        "title": "Gene therapy shows promise for a rare neurodevelopmental disorder",
+        "summary": "MIT scientists restoring the SHANK3 gene improved social behaviour and brain function in animal models of Phelan-McDermid syndrome; human testing has begun.",
+        "source": "MIT News",
+        "date": "2026-12-17",
+        "added": "2026-12-22",
+        "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217"
       },
       {
-        "date": "",
-        "title": "Half of young Indians cope with distress alone, survey finds",
-        "summary": "The MPower 2026 survey found only about 9% of young people with emotional distress sought professional help.",
-        "source": "The Wire / PTI",
-        "added": "2026-12-16",
-        "url": "https://m.thewire.in/article_pdf/ptiprnews/mpower-2026-survey-nearly-half-of-young-people-navigate-emotional-distress-alone-with-only-9-2-percent-seeking-professional-help"
+        "title": "Whole-brain map of 25,000 neurons reveals hidden wiring rules",
+        "summary": "A Nature study traced more than 25,000 individual neurons across the mouse brain, giving a detailed blueprint of how brain regions connect.",
+        "source": "NIH",
+        "date": "2026-12-16",
+        "added": "2026-12-22",
+        "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
       },
       {
-        "date": "2026-12-05",
-        "title": "A 1629 shipwreck mutiny as an early case of 'corporate psychopathy'",
-        "summary": "A historical case study reads the Batavia mutiny through the lens of psychopathic leadership inside an organisation, the Dutch East India Company.",
+        "title": "Why the same sensation can feel different seconds apart",
+        "summary": "Neurons blend what we sense now with what we just experienced, which may explain why an identical stimulus feels different moments later.",
         "source": "PsyPost",
-        "added": "2026-12-15",
-        "url": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/"
-      },
-      {
-        "date": "2026-11-25",
-        "title": "Most brain cells are multitaskers, not specialists, mouse study finds",
-        "summary": "Recordings from 43 mouse brain regions show most neurons respond to many kinds of information, each in its own way, challenging a long-held view.",
-        "source": "ScienceDaily",
-        "added": "2026-12-15",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm"
-      },
-      {
         "date": "2026-12-02",
-        "title": "Why an identical touch can feel different from one moment to the next",
-        "summary": "A rat study in Science Advances finds an early touch area tracks raw sensation, while a frontal area blends in recent sensory history.",
-        "source": "PsyPost",
-        "added": "2026-12-15",
+        "added": "2026-12-22",
         "url": "https://www.psypost.org/two-identical-sensations-can-feel-different-seconds-apart-and-neuroscientists-found-a-clue-to-why/"
       }
     ]

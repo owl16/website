@@ -1,713 +1,302 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "days": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-22",
       "papers": {
         "gs1": {
           "label": "GS I",
-          "area": "Modern & post-independence history",
-          "topic": "Vijay Diwas at 55: the 1971 war and the birth of Bangladesh",
-          "why": "India observes Vijay Diwas on 16 December, the 55th anniversary of Pakistan's surrender in Dhaka. The 1971 war is a frequent question on post-independence history, India's neighbourhood and the humanitarian roots of foreign policy.",
+          "area": "History · Art & Culture",
+          "topic": "Keeladi and the Sangam-age urban debate",
+          "why": "An ASI expert team inspected Keeladi on 20 December after the Centre questioned the scientific basis of earlier excavation reports. The site is central to the debate on when urban life began in Tamil Nadu, making it a likely Prelims and Mains theme.",
           "news": [
             {
-              "date": "2026-12-06",
-              "title": "Eastern Command holds Vijay Diwas bike ride marking 1971 victory",
-              "source": "Asianet Newsable",
-              "url": "https://newsable.asianetnews.com/india/eastern-command-holds-vijay-diwas-bike-ride-marking-1971-victory-articleshow-a9bvh2a"
+              "title": "ASI team conducts inspection of Keeladi sites amid row over excavation reports",
+              "source": "ETV Bharat",
+              "date": "2026-12-20",
+              "url": "https://www.etvbharat.com/en/bharat/asi-team-conducts-inspection-of-keeladi-sites-enn26122001510"
             }
           ],
           "points": [
-            "Background: the 1970 elections gave the Awami League a majority, but power was not transferred; the army crackdown (Operation Searchlight, 25 March 1971) followed.",
-            "Humanitarian crisis: about 10 million refugees entered India, putting heavy pressure on West Bengal, Tripura, Assam and Meghalaya.",
-            "Diplomacy: the Indo-Soviet Treaty of Peace, Friendship and Cooperation (9 August 1971) gave India strategic backing.",
-            "War: open hostilities began on 3 December 1971 after Pakistani air strikes on Indian airfields; India fought with the Mukti Bahini in the east.",
-            "Outcome: Lt Gen A.A.K. Niazi surrendered to Lt Gen J.S. Aurora in Dhaka on 16 December; about 93,000 prisoners of war were taken.",
-            "Aftermath: the Simla Agreement (2 July 1972) committed both countries to settle differences bilaterally and turned the ceasefire line in J&K into the Line of Control."
+            "Location: Keeladi lies on the Vaigai river in Sivaganga district, south-east of Madurai, the old Pandya capital.",
+            "Excavation history: the ASI dug here from 2014; the Tamil Nadu State Department of Archaeology has continued work since 2017.",
+            "Finds: brick structures, ring wells, drainage, potsherds with Tamil-Brahmi script and graffiti marks, spindle whorls and ornaments, pointing to an organised, literate urban settlement.",
+            "Dating debate: the state's 2019 report used scientific dating to place early layers around the 6th century BCE, roughly contemporary with the 'second urbanisation' of the Ganga plains; the ASI has sought revisions to the original report.",
+            "Significance: Keeladi gives material backing to the urban life described in Sangam literature and adds to evidence for early literacy in south India.",
+            "Exam lens: link to Adichanallur and Kodumanal, the role of scientific dating, and the need for transparent, peer-reviewed archaeology."
           ],
           "facts": [
-            "Navy Day (4 December) commemorates Operation Trident, the Indian Navy's missile-boat attack on Karachi harbour in 1971.",
-            "The Simla Agreement was signed by Indira Gandhi and Zulfikar Ali Bhutto."
+            "Keeladi is in Sivaganga district of Tamil Nadu, on the banks of the Vaigai river.",
+            "Tamil-Brahmi is the early script used for Tamil inscriptions found on pottery and cave beds in south India."
           ],
           "questions": [
             {
-              "q": "The 1971 war was a humanitarian intervention as much as a military victory. Critically examine.",
-              "type": "Mains · 250 words",
-              "hints": [
-                "Refugee crisis and genocide reports",
-                "Diplomatic preparation: Indo-Soviet treaty, world tour by Indira Gandhi",
-                "Military planning and Mukti Bahini",
-                "Debate: national interest vs humanitarian motive; legacy for India–Bangladesh ties"
-              ]
-            },
-            {
-              "q": "Assess the significance of the Simla Agreement (1972) for India–Pakistan relations.",
               "type": "Mains · 150 words",
+              "q": "How do recent excavations at Keeladi change our understanding of urbanisation in early south India?",
               "hints": [
-                "Bilateralism principle",
-                "Line of Control",
-                "Return of POWs and territory",
-                "Criticism: no final settlement on Kashmir"
+                "Describe the main finds: brick structures, ring wells, Tamil-Brahmi potsherds",
+                "Dating evidence and comparison with the Ganga valley's second urbanisation",
+                "Corroboration of Sangam literature",
+                "Need for transparent, peer-reviewed reporting"
               ]
             },
             {
-              "q": "Which of the following was signed before the outbreak of the 1971 India–Pakistan war? (a) Simla Agreement (b) Indo-Soviet Treaty of Peace, Friendship and Cooperation (c) Delhi Agreement on repatriation of prisoners of war (d) Lahore Declaration",
               "type": "Prelims",
+              "q": "The archaeological site of Keeladi, recently in news, is located on the banks of which river? (a) Kaveri (b) Vaigai (c) Tamirabarani (d) Palar",
               "hints": [
-                "Answer: (b)",
-                "The Indo-Soviet Treaty was signed on 9 August 1971; Simla came in 1972, the Delhi Agreement in 1973 and Lahore in 1999"
+                "Answer: (b) Vaigai — Keeladi is in Sivaganga district, south-east of Madurai, which also stands on the Vaigai."
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Discuss the importance of scientific dating methods in resolving debates in Indian archaeology, with suitable examples.",
+              "hints": [
+                "Radiocarbon/AMS dating, thermoluminescence, stratigraphy",
+                "Examples: Keeladi, Rakhigarhi DNA studies, Harappan chronology",
+                "Limits: sample contamination, single dates, interpretation",
+                "Suggest independent labs and open data"
               ]
             }
           ],
-          "keywords": [
-            "Vijay Diwas",
-            "Mukti Bahini",
-            "Indo-Soviet Treaty",
-            "Simla Agreement",
-            "Operation Trident"
-          ]
+          "keywords": ["Keeladi", "Vaigai", "Sangam age", "Tamil-Brahmi", "second urbanisation", "scientific dating"]
         },
         "gs2": {
           "label": "GS II",
-          "area": "Polity · Parliament and federalism",
-          "topic": "Delimitation and women's quota amendment: 363 votes, 14 ratifications",
-          "why": "The Lok Sabha passed the Constitution (132nd Amendment) package on 1 December, and 14 states have ratified it. It decides the size of future legislatures, the balance between states and when one-third reservation for women begins.",
+          "area": "International Relations",
+          "topic": "India–EU free trade agreement signed: a partnership beyond tariffs",
+          "why": "India and the European Union formally signed their free trade agreement on 16 December, almost two decades after talks began in 2007, and also upgraded their Trade and Technology Council and signed a maritime security framework. The deal reshapes India's trade strategy and its ties with a key strategic partner.",
           "news": [
             {
-              "date": "2026-12-01",
-              "title": "Lok Sabha passes Delimitation Bill with 363 votes",
-              "source": "The Quint",
-              "url": "https://www.thequint.com/news/breaking-news/lok-sabha-passes-delimitation-bill-expanding-seats-representation"
-            },
-            {
-              "date": "",
-              "title": "14 states ratify constitutional amendment enabling delimitation and women's quota",
-              "source": "Swarajya",
-              "url": "https://swarajyamag.com/politics/14-states-ratify-constitutional-amendment-bill-enabling-delimitation-and-womens-quota-clearing-way-for-presidential-assent"
-            }
-          ],
-          "points": [
-            "The package reportedly raises the Lok Sabha ceiling from 550 to 850 (up to 815 from states, 35 from UTs) and freezes inter-state shares until 2051.",
-            "It is linked to the 106th Amendment (2023), under which one-third of seats in the Lok Sabha, state assemblies and Delhi assembly are reserved for women after delimitation.",
-            "Special majority: an earlier version failed in April 2026; the new bill crossed the two-thirds threshold of members present and voting.",
-            "Because it affects the representation of states in Parliament, it needs ratification by at least half the state legislatures under Article 368(2).",
-            "Federal concerns: states that controlled population growth fear losing relative weight; freezing shares while expanding seats tries to address this.",
-            "Open questions: OBC sub-quota (not provided), Rajya Sabha and legislative councils not covered, rotation of reserved seats and the census timetable."
-          ],
-          "facts": [
-            "Article 81 currently caps the Lok Sabha at 550 elected members: up to 530 from states and 20 from Union Territories.",
-            "Under the 106th Amendment, women's reservation lasts 15 years from commencement, extendable by Parliament (Article 334A)."
-          ],
-          "questions": [
-            {
-              "q": "Expanding the size of legislatures is a way to reconcile population-based representation with federal balance. Critically examine in the light of the recent delimitation amendment.",
-              "type": "Mains · 250 words",
-              "hints": [
-                "One person, one vote vs federal equity",
-                "Freeze history: 42nd and 84th Amendments",
-                "Ceiling of 850 and frozen shares",
-                "Costs: larger houses, quality of debate; alternatives such as strengthening Rajya Sabha"
-              ]
-            },
-            {
-              "q": "Why does a constitutional amendment affecting the representation of states in Parliament require ratification by state legislatures? Discuss with examples.",
-              "type": "Mains · 150 words",
-              "hints": [
-                "Article 368(2) proviso and its list",
-                "Federal character as basic structure",
-                "Examples: GST (101st Amendment), NJAC (99th)",
-                "Procedure: simple-majority resolutions, no time limit"
-              ]
-            },
-            {
-              "q": "Consider the statements: 1. The 106th Amendment provides one-third reservation for women in the Rajya Sabha. 2. Reservation for women includes seats reserved for SCs and STs. Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
-              "type": "Prelims",
-              "hints": [
-                "Answer: (b)",
-                "The Rajya Sabha and legislative councils are not covered; one-third of SC/ST seats are reserved for women of those groups"
-              ]
-            }
-          ],
-          "keywords": [
-            "Delimitation",
-            "Article 368(2)",
-            "106th Amendment",
-            "Article 81",
-            "Federal balance"
-          ]
-        },
-        "gs3": {
-          "label": "GS III",
-          "area": "Economy · Inflation and monetary policy",
-          "topic": "Retail inflation at 6.17%: a food-price shock above the RBI's tolerance band",
-          "why": "CPI inflation for November 2026 rose to 6.17%, with food inflation at 9.04% and onion prices up about 118% year on year. It is above the RBI's upper tolerance limit for a second month, testing the inflation-targeting framework.",
-          "news": [
-            {
-              "date": "",
-              "title": "Press release: CPI for November 2026",
-              "source": "MoSPI",
-              "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
-            },
-            {
-              "date": "",
-              "title": "India's retail inflation rises to 6.17% in November; food inflation at 9.04%",
-              "source": "DD India",
-              "url": "https://ddindia.co.in/2026/12/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/"
-            }
-          ],
-          "points": [
-            "Numbers: headline CPI 6.17% (provisional), rural 6.74%, urban 5.46%; food (CFPI) 9.04%; the CPI series now uses 2024 as the base year.",
-            "Framework: flexible inflation targeting under the RBI Act (amended 2016) sets a 4% CPI target with a ±2% band; the six-member Monetary Policy Committee sets the repo rate.",
-            "Accountability: if inflation stays outside the band for three consecutive quarters, the RBI must explain the failure and remedial steps to the government.",
-            "Supply-side nature: vegetable and pulse prices respond to weather and storage, which interest rates cannot fix quickly.",
-            "Tools beyond monetary policy: buffer stocks, the Price Stabilisation Fund, stock limits under the Essential Commodities Act, open market sales and trade measures.",
-            "Risks: higher inflation erodes real wages, hits the poor hardest (food is a larger share of their spending) and can unanchor expectations."
-          ],
-          "facts": [
-            "The Monetary Policy Committee has six members: three from the RBI (including the Governor, who has a casting vote) and three external members appointed by the government.",
-            "Under Section 45ZA of the RBI Act, the Central Government sets the inflation target in consultation with the RBI once every five years."
-          ],
-          "questions": [
-            {
-              "q": "Food inflation in India is largely a supply-side phenomenon. Examine the limits of monetary policy in controlling it and suggest structural measures.",
-              "type": "Mains · 250 words",
-              "hints": [
-                "Weather shocks, storage losses, market fragmentation",
-                "MPC and core vs headline inflation",
-                "Cold chains, Operation Greens, crop diversification, e-NAM",
-                "Coordination between fiscal and monetary authorities"
-              ]
-            },
-            {
-              "q": "Evaluate the performance of the flexible inflation targeting framework in India since 2016.",
-              "type": "Mains · 150 words",
-              "hints": [
-                "Lower average inflation and anchored expectations",
-                "Episodes of breach (2020, 2022, now)",
-                "Criticism: growth sacrifice, food weight",
-                "Review of target and band"
-              ]
-            },
-            {
-              "q": "Under the RBI Act, the inflation target is set by: (a) the RBI Governor (b) the Monetary Policy Committee (c) the Central Government in consultation with the RBI (d) the Finance Commission",
-              "type": "Prelims",
-              "hints": [
-                "Answer: (c)",
-                "The government notifies the target once every five years in consultation with the RBI; the MPC sets the policy rate to meet it"
-              ]
-            }
-          ],
-          "keywords": [
-            "CPI",
-            "Food inflation",
-            "Monetary Policy Committee",
-            "Inflation targeting",
-            "Supply shock"
-          ]
-        },
-        "gs4": {
-          "label": "GS IV",
-          "area": "Ethics · Case study on public duty",
-          "topic": "Onion prices double: hoarding, livelihoods and fairness in market regulation",
-          "why": "Onion prices rose about 118% in a year and pushed food inflation to 9%. Controlling prices puts officials between consumers, farmers and traders, testing impartiality, courage and compassion.",
-          "news": [
-            {
-              "date": "",
-              "title": "Press release: CPI for November 2026 (onion inflation at 117.87%)",
-              "source": "MoSPI",
-              "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
-            }
-          ],
-          "points": [
-            "Stakeholders: poor consumers, small farmers who sold early at low prices, large traders with storage, commission agents, and the administration.",
-            "Values in tension: public interest vs freedom of trade, rule of law vs pressure for quick results, compassion for the poor vs fairness to honest traders.",
-            "Legal tools: stock limits under the Essential Commodities Act 1955, inspections, and action against black-marketing.",
-            "Risk of overreach: raids on small retailers create fear and shortages; action must be evidence-based and proportionate.",
-            "Positive measures: sale of buffer onions at fair prices, transparent price information, and support for farmer producer organisations with storage.",
-            "Integrity: refuse political or trader pressure to target rivals selectively; record reasons for every action."
-          ],
-          "facts": [
-            "The Price Stabilisation Fund was set up in 2014-15 to help regulate prices of perishable farm produce such as onion, potato and pulses.",
-            "Operation Greens, announced in 2018 for tomato, onion and potato (TOP), was later extended to more perishables."
-          ],
-          "questions": [
-            {
-              "q": "You are the District Collector of a major onion-growing district. Prices have doubled in a year. Intelligence suggests that a few large traders, one of them close to an influential politician, are holding stocks above the notified limits. Small retailers fear raids, farmers complain they sold cheaply months ago, and the state government wants visible results within a week. (a) Identify the ethical issues and stakeholders. (b) Evaluate your options. (c) What will you do and why?",
-              "type": "Case study · 250 words",
-              "hints": [
-                "Issues: public interest vs private gain, political pressure, fairness, proportionality, livelihoods",
-                "Options: mass raids on all traders; selective action; data-driven verification and enforcement against all violators; only market measures",
-                "Course: verify stocks transparently, act against every violator regardless of connections, release buffer stock through fair-price outlets, protect small retailers, publish daily prices",
-                "Long term: storage for FPOs, early-warning price monitoring, grievance helpline"
-              ]
-            },
-            {
-              "q": "\"Impartiality is tested not when the law is clear, but when the powerful are involved.\" Discuss with an example from economic administration.",
-              "type": "Mains · 150 words",
-              "hints": [
-                "Meaning of impartiality and non-partisanship",
-                "Example: enforcement of stock limits",
-                "Courage of conviction",
-                "Institutional safeguards: written orders, transparency"
-              ]
-            }
-          ],
-          "keywords": [
-            "Impartiality",
-            "Proportionality",
-            "Public interest",
-            "Essential Commodities Act",
-            "Courage of conviction"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "area": "Essay · themes from the week",
-          "topic": "Victory, representation, prices and storms: essay themes from the week",
-          "why": "Vijay Diwas, the delimitation and women's quota amendment, rising food prices and a rare equatorial cyclone all raise deeper questions about peace, power, measurement and nature.",
-          "news": [
-            {
-              "date": "2026-12-01",
-              "title": "Lok Sabha passes Delimitation Bill with 363 votes",
-              "source": "The Quint",
-              "url": "https://www.thequint.com/news/breaking-news/lok-sabha-passes-delimitation-bill-expanding-seats-representation"
-            },
-            {
-              "date": "",
-              "title": "Cyclone Kaani makes rare landfall in Maldives",
-              "source": "DT Next",
-              "url": "https://www.dtnext.in/news/national/cyclone-kaani-makes-rare-landfall-in-maldives-but-no-significant-damage-reported"
-            }
-          ],
-          "points": [
-            "Theme 1: \"The true measure of a victory is the peace that follows it\" — 1971, Simla, and India–Bangladesh friendship.",
-            "Theme 2: \"A seat at the table is the beginning, not the end, of equality\" — women's reservation, tokenism vs real voice.",
-            "Theme 3: \"The price of an onion can topple governments\" — how everyday economics shapes trust in the state.",
-            "Theme 4: \"Nature does not read our textbooks\" — rare events like an equatorial cyclone and the humility needed in planning.",
-            "Outline approach: personal anecdote, meaning of the statement, historical/social/economic/ethical dimensions, counter-view, synthesis.",
-            "Connect each theme to the Constitution's values: justice, equality, fraternity and dignity."
-          ],
-          "facts": [
-            "Writing tip: choose two or three strong examples and develop them, rather than listing ten names and dates.",
-            "Writing tip: state the counter-view fairly before answering it; examiners reward balance over slogans."
-          ],
-          "questions": [
-            {
-              "q": "The true measure of a victory is the peace that follows it.",
-              "type": "Essay · 1000–1200 words",
-              "hints": [
-                "Open with 16 December 1971 and the Dhaka surrender",
-                "Dimensions: military, humanitarian, diplomatic, moral",
-                "Examples: Simla, Treaty of Versailles vs Marshall Plan",
-                "Conclude on peace as a continuing duty"
-              ]
-            },
-            {
-              "q": "A seat at the table is the beginning, not the end, of equality.",
-              "type": "Essay · 1000–1200 words",
-              "hints": [
-                "Panchayat experience since the 73rd Amendment",
-                "Proxy representation vs real empowerment",
-                "Education, economic independence, safety",
-                "Society's attitudes as the final frontier"
-              ]
-            },
-            {
-              "q": "Nature does not read our textbooks.",
-              "type": "Essay · 1000–1200 words",
-              "hints": [
-                "Cyclone Kaani near the equator",
-                "Limits of models and the value of humility",
-                "Disaster preparedness and adaptive planning",
-                "Science as self-correcting, not infallible"
-              ]
-            }
-          ],
-          "keywords": [
-            "Peace",
-            "Representation",
-            "Equality",
-            "Humility",
-            "Uncertainty"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "papers": {
-        "gs1": {
-          "label": "GS I",
-          "area": "Art & Culture · Intangible heritage",
-          "topic": "Henna traditions on UNESCO's list: India's 17th intangible heritage element",
-          "why": "At the 21st session of UNESCO's Intergovernmental Committee in Xiamen, China, India joined a UAE-led multinational inscription of henna rituals and practices, taking its count of elements on the Representative List to 17. Intangible heritage, the 2003 Convention and India's list of elements are recurring Prelims topics, and living traditions feed Mains questions on culture and society.",
-          "news": [
-            {
-              "date": "2026-12-04",
-              "title": "UNESCO inscribes henna rituals and practices on Representative List",
-              "source": "News On AIR",
-              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
-            },
-            {
-              "title": "Henna inscribed on UNESCO list, India's tally reaches 17",
-              "source": "Swarajya",
-              "url": "https://swarajyamag.com/news-brief/unesco-inscribes-henna-traditions-on-intangible-heritage-list-taking-indias-global-cultural-tally-to-17"
-            }
-          ],
-          "points": [
-            "Intangible cultural heritage (ICH) means living practices, expressions, knowledge and skills that communities pass on and recognise as part of their heritage.",
-            "UNESCO's Convention for the Safeguarding of the Intangible Cultural Heritage was adopted in 2003; India ratified it in 2005.",
-            "Five domains: oral traditions; performing arts; social practices, rituals and festive events; knowledge about nature and the universe; traditional craftsmanship.",
-            "Three lists: the Representative List, the List in Need of Urgent Safeguarding, and the Register of Good Safeguarding Practices.",
-            "India's elements include Kutiyattam, Vedic chanting and Ramlila (2008), Ramman (2009), Chhau, Kalbelia and Mudiyettu (2010), Yoga and Navroz (2016), Kumbh Mela (2017), Durga Puja in Kolkata (2021), Garba (2023), Deepavali (2025) and henna (2026).",
-            "The Sangeet Natak Akademi (Ministry of Culture) is the nodal body for ICH nominations; multinational nominations and extensions, like henna and Navroz, show shared regional culture."
-          ],
-          "facts": [
-            "Henna (mehndi) comes from the plant Lawsonia inermis; its colour comes from the dye molecule lawsone.",
-            "Durga Puja in Kolkata (2021) and Garba of Gujarat (2023) were inscribed on the Representative List just before Deepavali (2025)."
-          ],
-          "questions": [
-            {
-              "q": "Which of the following elements of India are inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity? 1. Garba  2. Kumbh Mela  3. Navroz  4. Chhau. Select: (a) 1 and 2 only (b) 2, 3 and 4 only (c) 1, 3 and 4 only (d) 1, 2, 3 and 4",
-              "type": "Prelims",
-              "hints": [
-                "Answer: (d) — all four are inscribed: Garba (2023), Kumbh Mela (2017), Navroz (2016, multinational) and Chhau (2010)."
-              ]
-            },
-            {
-              "q": "With reference to the UNESCO 2003 Convention for the Safeguarding of the Intangible Cultural Heritage, consider: 1. It maintains a List in Need of Urgent Safeguarding. 2. Only one country can nominate an element. Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
-              "type": "Prelims",
-              "hints": [
-                "Answer: (a) — the Convention has an urgent-safeguarding list, and multinational nominations (e.g. henna, Navroz) are allowed."
-              ]
-            },
-            {
-              "q": "What is intangible cultural heritage? How does UNESCO recognition help safeguard India's living traditions, and what are its limits?",
-              "type": "Mains · 150 words",
-              "hints": [
-                "Define ICH and the five domains of the 2003 Convention",
-                "Benefits: visibility, documentation, pride, tourism, funding",
-                "Limits: commercialisation, freezing of living practice, community ownership",
-                "Steps: National ICH inventory, Sangeet Natak Akademi, support to practitioners"
-              ]
-            },
-            {
-              "q": "Shared cultural practices across South and West Asia reflect centuries of exchange. Discuss with examples, and explain how such heritage can support India's cultural diplomacy.",
-              "type": "Mains · 250 words",
-              "hints": [
-                "Examples: Navroz, henna, Sufi music, cuisine, textiles",
-                "Trade and migration routes (Indian Ocean, Silk Routes)",
-                "Multinational UNESCO nominations as soft power",
-                "Link to India's neighbourhood and Gulf policy"
-              ]
-            }
-          ],
-          "keywords": [
-            "Intangible cultural heritage",
-            "UNESCO 2003 Convention",
-            "Representative List",
-            "Sangeet Natak Akademi",
-            "Multinational nomination",
-            "Henna"
-          ]
-        },
-        "gs2": {
-          "label": "GS II",
-          "area": "International Relations · India and its neighbourhood",
-          "topic": "The Ganga Water Treaty lapses: India–Bangladesh water sharing at a crossroads",
-          "why": "The 30-year India–Bangladesh treaty on sharing Ganga waters at Farakka, signed in December 1996, expired on 12 December 2026 with no agreed successor. The treaty only covered the dry season, so a new arrangement is needed before January; the issue tests India's 'Neighbourhood First' policy and transboundary river diplomacy.",
-          "news": [
-            {
-              "date": "2026-12-12",
-              "title": "With no consensus, Ganga Water Treaty expires on Dec 12",
-              "source": "Deccan Chronicle",
-              "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
-            },
-            {
-              "date": "2026-12-08",
-              "title": "India-Bangladesh face fresh diplomatic challenge as water treaty set to expire",
-              "source": "The Kathmandu Post",
-              "url": "https://kathmandupost.com/world/2026/12/08/india-bangladesh-face-fresh-diplomatic-challenge-as-water-treaty-set-to-expire"
-            },
-            {
-              "title": "Ganga treaty: experts differ on terms but agree talks cannot wait",
-              "source": "Down To Earth",
-              "url": "https://www.downtoearth.org.in/amp/story/rivers/india-bangladesh-ganga-treaty-experts-differ-on-terms-but-agree-talks-cannot-wait"
-            }
-          ],
-          "points": [
-            "The Ganga Water Sharing Treaty was signed on 12 December 1996 for 30 years; it set a formula for sharing the river's lean-season flow at the Farakka Barrage from 1 January to 31 May, in 10-day periods.",
-            "The Farakka Barrage (West Bengal) was commissioned in 1975 to divert water into the Bhagirathi–Hooghly to keep Kolkata port navigable, which became the root of the dispute with Bangladesh.",
-            "The treaty has no automatic renewal; it can be renewed only by mutual consent. India has signalled it wants a fresh agreement reflecting current needs.",
-            "India and Bangladesh share 54 rivers; the Joint Rivers Commission (set up in 1972) is the main bilateral mechanism. The Teesta water-sharing deal is still pending.",
-            "Key issues: lower flows due to upstream use and climate change, salinity in Bangladesh's south-west, the Sundarbans, Kolkata port's needs, and West Bengal's role as a stakeholder State.",
-            "International principles: equitable and reasonable use and no significant harm (Helsinki Rules 1966; UN Watercourses Convention 1997, which India has not joined)."
-          ],
-          "facts": [
-            "The 1996 Ganga treaty was signed by Prime Ministers H.D. Deve Gowda and Sheikh Hasina; Farakka Barrage is in West Bengal's Murshidabad district.",
-            "The Ganga is called the Padma after it enters Bangladesh; it later joins the Brahmaputra (Jamuna) and the Meghna."
-          ],
-          "questions": [
-            {
-              "q": "The expiry of the Ganga Water Treaty is both a challenge and an opportunity for India–Bangladesh relations. Discuss the issues involved and suggest the elements of a new water-sharing framework.",
-              "type": "Mains · 250 words",
-              "hints": [
-                "Background: 1996 treaty, Farakka, lean-season sharing",
-                "Issues: reduced flows, climate change, Teesta, domestic federal politics, trust deficit",
-                "Framework: basin-wide approach, data sharing, minimum guaranteed flow, dispute-resolution clause, joint projects",
-                "Link to Neighbourhood First and Act East"
-              ]
-            },
-            {
-              "q": "What role should States play in India's transboundary water agreements? Illustrate with the Teesta and Ganga cases.",
-              "type": "Mains · 150 words",
-              "hints": [
-                "Water is a State subject (Entry 17, State List) but treaties are a Union subject",
-                "West Bengal's objections on Teesta",
-                "Cooperative federalism: consult States early",
-                "Article 253 and the federal balance"
-              ]
-            },
-            {
-              "q": "With reference to the India–Bangladesh Ganga Water Treaty of 1996, consider: 1. It governed sharing of water at the Farakka Barrage during the dry season. 2. It was renewed automatically after 30 years. Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
-              "type": "Prelims",
-              "hints": [
-                "Answer: (a) — it covered lean-season sharing (1 Jan–31 May) at Farakka; it had no automatic renewal and lapsed on 12 December 2026."
-              ]
-            }
-          ],
-          "keywords": [
-            "Ganga Water Treaty 1996",
-            "Farakka Barrage",
-            "Joint Rivers Commission",
-            "Teesta",
-            "Neighbourhood First",
-            "Transboundary rivers"
-          ]
-        },
-        "gs3": {
-          "label": "GS III",
-          "area": "Economy · External sector & trade",
-          "topic": "India's trade pact push: Canada CEPA concluded, India–EU FTA up for signing",
-          "why": "During PM Modi's tour, India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement, and the EU Council cleared the India–EU free trade agreement for signing in Brussels on 16 December. These deals mark a shift in India's trade policy after it stayed out of RCEP in 2019, and are central to questions on exports, manufacturing and the rules of global trade.",
-          "news": [
-            {
-              "date": "2026-12-13",
-              "title": "India, Canada announce trade deal: how do they each gain?",
-              "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
-            },
-            {
-              "date": "2026-12-10",
-              "title": "Brussels greenlights EU–India trade pact, sets December 16 signing",
-              "source": "Business Today",
-              "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10"
-            },
-            {
-              "date": "2026-12-13",
-              "title": "21 agreements signed in trade, investment, energy, critical minerals, defence and technology",
-              "source": "News On AIR",
-              "url": "https://newsonair.gov.in/21-agreements-signed-in-trade-investment-energy-critical-minerals-defence-and-technology/"
-            }
-          ],
-          "points": [
-            "FTA vs CEPA/CECA: an FTA mainly cuts tariffs on goods; a CEPA or CECA is broader, also covering services, investment, intellectual property and regulatory cooperation.",
-            "India's recent pacts: India–UAE CEPA and India–Australia ECTA (2022), India–EFTA TEPA (signed 2024), India–UK CETA (signed 2025), and now Canada (concluded) and the EU (signing).",
-            "India–EU talks began in 2007, stalled in 2013, restarted in 2022 and concluded in January 2026; after signing, the pact needs European Parliament consent before it takes effect.",
-            "Gains: lower tariffs for labour-intensive exports (textiles, leather, gems, marine products), services and mobility, investment and supply-chain diversification away from single-country dependence.",
-            "Concerns: rules of origin, non-tariff barriers, the EU's Carbon Border Adjustment Mechanism (CBAM) on steel and aluminium, protection of farmers and dairy, and patent rules on generic medicines.",
-            "Readiness: PLI schemes, logistics (PM Gati Shakti, National Logistics Policy 2022), quality standards and MSME support decide whether India can use these preferences."
-          ],
-          "facts": [
-            "India withdrew from the RCEP negotiations in November 2019.",
-            "The EU's CBAM is a charge on the carbon content of imports such as iron and steel, aluminium, cement, fertilisers, electricity and hydrogen."
-          ],
-          "questions": [
-            {
-              "q": "India's recent free trade agreements with developed economies mark a shift in its trade policy. Examine the opportunities and challenges they present for Indian manufacturing and MSMEs.",
-              "type": "Mains · 250 words",
-              "hints": [
-                "Shift from RCEP exit to deals with UAE, Australia, EFTA, UK, Canada, EU",
-                "Opportunities: market access, investment, services, GVCs",
-                "Challenges: CBAM, standards, rules of origin, low FTA utilisation",
-                "Way forward: competitiveness, logistics, export promotion, FTA awareness"
-              ]
-            },
-            {
-              "q": "What is the Carbon Border Adjustment Mechanism? Discuss its implications for India's exports.",
-              "type": "Mains · 150 words",
-              "hints": [
-                "Definition and covered sectors",
-                "Impact on steel and aluminium exporters",
-                "Equity: common but differentiated responsibilities",
-                "India's options: carbon market (CCTS), green steel, negotiation"
-              ]
-            },
-            {
-              "q": "Consider: 1. A Comprehensive Economic Partnership Agreement usually covers services and investment besides trade in goods. 2. India is a member of the Regional Comprehensive Economic Partnership (RCEP). Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
-              "type": "Prelims",
-              "hints": [
-                "Answer: (a) — CEPAs are broader than goods-only FTAs; India left RCEP talks in 2019 and is not a member."
-              ]
-            }
-          ],
-          "keywords": [
-            "CEPA",
-            "India–EU FTA",
-            "CBAM",
-            "Rules of origin",
-            "RCEP",
-            "Export competitiveness"
-          ]
-        },
-        "gs4": {
-          "label": "GS IV",
-          "area": "Ethics · Public administration & accountability",
-          "topic": "Hooch tragedies: duty, complicity and courage in local administration",
-          "why": "A PTI roundup counts at least 150 deaths in nine suspected illicit-liquor tragedies in India in 2026, with Odisha's Balasore the worst hit. Such tragedies keep recurring because of weak enforcement, nexus between bootleggers and local officials, and neglect of poor consumers — a classic GS IV setting on integrity, accountability and compassion.",
-          "news": [
-            {
-              "date": "2026-12-09",
-              "title": "150 killed in 9 suspected hooch tragedies across India in 2026",
-              "source": "Oneindia (PTI)",
-              "url": "https://www.oneindia.com/india/150-killed-in-9-suspected-hooch-tragedies-across-india-in-2026-odishas-balasore-worst-hit-8283701.html"
-            },
-            {
-              "title": "India and the problem of toxic liquor: 5 worst hooch tragedies in 10 years",
+              "title": "'Mother of all deals' signed: India, EU seal free trade agreement",
               "source": "ThePrint",
-              "url": "https://theprint.in/feature/india-and-the-problem-of-toxic-liquor-5-worst-hooch-tragedies-in-10-years/2945353/"
+              "date": "2026-12-16",
+              "url": "https://theprint.in/diplomacy/mother-of-all-deals-signed-india-eu-seal-free-trade-agreement/3128699/"
+            },
+            {
+              "title": "India, EU sign landmark free trade agreement after nearly 20 years of talks",
+              "source": "Onmanorama",
+              "date": "2026-12-16",
+              "url": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
             }
           ],
           "points": [
-            "Stakeholders: victims and families (mostly poor daily-wage workers), district administration, police and excise staff, bootleggers, local politicians, health workers, media.",
-            "Values at stake: integrity and incorruptibility, accountability, compassion for the weakest, courage to act against powerful networks, objectivity in inquiry.",
-            "Ethical failures: tolerance of illicit trade in return for bribes ('complicity by silence'), delayed medical response, scapegoating junior staff.",
-            "Constitutional and legal angle: Article 47 (DPSP) directs the State to work towards prohibition of intoxicating drinks injurious to health; liquor is a State subject (State List Entry 8).",
-            "Prohibition debates: total bans (e.g. Gujarat, Bihar) can push trade underground; regulation, awareness and de-addiction may protect lives better.",
-            "Public-health response: methanol poisoning needs fast diagnosis, antidotes and dialysis; prepared district hospitals save lives."
+            "Timeline: talks on a Broad-based Trade and Investment Agreement began in 2007, stalled in 2013, were relaunched in 2022, concluded politically at the January 2026 summit in New Delhi and signed in December 2026.",
+            "Gains for India: duty-free access for most Indian exports when the deal enters into force, helping labour-intensive sectors such as textiles, leather, gems and jewellery, and marine products.",
+            "Sensitive areas: agriculture and dairy, automobiles, wines and spirits, intellectual property and data, and services mobility were the hardest parts of negotiations.",
+            "Non-tariff challenges: the EU's Carbon Border Adjustment Mechanism (CBAM), deforestation rules and sustainability standards can still restrict exports of steel, aluminium and farm goods.",
+            "Strategic layer: the India–EU Strategic Partnership dates to 2004; the Trade and Technology Council (2022) covers digital, clean tech and supply chains; cooperation with EU naval force Operation ATALANTA strengthens Indian Ocean security.",
+            "Way forward: quick ratification, help for MSMEs to meet EU standards, and use of the deal to support supply-chain diversification and connectivity projects such as IMEC."
           ],
           "facts": [
-            "Methanol, often found in spurious liquor, is broken down in the body to formic acid, which can cause blindness and death.",
-            "Article 47 is a Directive Principle: it directs the State to raise nutrition and public health and to bring about prohibition of intoxicating drinks and drugs injurious to health, except for medicinal purposes."
+            "The India–EU Trade and Technology Council was launched in 2022; it is only the EU's second such council after the one with the United States.",
+            "Operation ATALANTA is the EU's naval mission against piracy off the Horn of Africa, running since 2008."
           ],
           "questions": [
             {
-              "q": "You have just joined as District Magistrate of a district where 30 people died last month after drinking spurious liquor. Inquiry papers suggest that some excise and police officials, who are close to a local legislator, were aware of the illicit units. Victims' families are angry and the media is demanding action. Some colleagues advise you to suspend a few junior constables and move on. (a) Identify the ethical issues. (b) What options do you have? (c) What course of action will you take, and why?",
-              "type": "Case study · 250 words",
+              "type": "Mains · 250 words",
+              "q": "The India–EU free trade agreement is as much about strategy as about trade. Discuss its significance and the challenges in realising its benefits.",
               "hints": [
-                "Issues: corruption and collusion, accountability vs scapegoating, political pressure, the right to life and dignity of the poor",
-                "Options: token suspensions; a full, fair inquiry; seek transfer; act only on the legal side",
-                "Course: immediate relief and treatment, an impartial time-bound inquiry, action on all culpable officials regardless of rank, crackdown on supply, community awareness",
-                "Long term: SOPs for methanol poisoning, whistle-blower channels, de-addiction centres"
+                "Market access and labour-intensive exports",
+                "Supply-chain diversification and strategic convergence",
+                "CBAM and non-tariff barriers",
+                "Ratification, MSME readiness and safeguards for farmers"
               ]
             },
             {
-              "q": "\"Corruption at the cutting edge of administration often costs lives, not just money.\" Discuss with reference to recurring hooch tragedies.",
               "type": "Mains · 150 words",
+              "q": "What is the EU's Carbon Border Adjustment Mechanism? Examine its implications for India's exports.",
               "hints": [
-                "Nexus of officials and bootleggers",
-                "Lack of accountability and fear",
-                "Integrity as a public value",
-                "Institutional fixes: rotation, vigilance, citizen charters"
+                "Carbon price on imports of steel, aluminium, cement, fertilisers etc.",
+                "Impact on Indian steel and aluminium exporters",
+                "Fairness debate: CBDR vs level playing field",
+                "Response: domestic carbon market and green steel"
               ]
             },
             {
-              "q": "Should the State impose total prohibition to protect public health? Examine the ethical arguments on both sides.",
-              "type": "Mains · 150 words",
+              "type": "Prelims",
+              "q": "Operation ATALANTA, sometimes seen in news in the context of India–EU ties, refers to: (a) an EU counter-piracy naval mission off the Horn of Africa (b) a NATO air policing mission (c) a UN peacekeeping mission in Mali (d) an EU space surveillance programme",
               "hints": [
-                "Paternalism vs individual liberty (Mill's harm principle)",
-                "Article 47 and Gandhian view",
-                "Consequences: illicit trade, loss of revenue, enforcement burden",
-                "Middle path: regulation, awareness, treatment"
+                "Answer: (a) — EU NAVFOR Operation ATALANTA has fought piracy off Somalia and the western Indian Ocean since 2008."
               ]
             }
           ],
-          "keywords": [
-            "Integrity",
-            "Accountability",
-            "Article 47",
-            "Collusive corruption",
-            "Compassion",
-            "Paternalism vs liberty"
-          ]
+          "keywords": ["India–EU FTA", "Trade and Technology Council", "CBAM", "Operation ATALANTA", "strategic partnership", "supply chains"]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Disaster Management · Economy (mining)",
+          "topic": "The Chinakuri colliery blast and the safety of India's coal miners",
+          "why": "An underground explosion at the Chinakuri colliery near Asansol on 13 December killed many miners and left dozens trapped, with methane suspected as the cause. With coal still India's main energy source, the disaster raises questions about mine safety, regulation and disaster response.",
+          "news": [
+            {
+              "title": "India's latest coal tragedy: Why do its miners keep getting trapped?",
+              "source": "Al Jazeera",
+              "date": "2026-12-14",
+              "url": "https://aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped"
+            },
+            {
+              "title": "West Bengal mine blast: rescue operations continue",
+              "source": "All India Radio News",
+              "date": "2026-12-15",
+              "url": "https://newsonair.gov.in/west-bengal-mine-blast-rescue-operations-continue-57-workers-remain-missing/"
+            }
+          ],
+          "points": [
+            "Context: Chinakuri lies in the Raniganj coalfield of the Damodar valley, one of India's oldest coal-mining belts formed in Gondwana rocks.",
+            "Hazard science: methane ('firedamp') is explosive at about 5–15% concentration in air; coal dust can turn a small gas ignition into a much larger explosion.",
+            "Legal framework: the Mines Act, 1952 and Coal Mines Regulations, 2017, now being folded into the Occupational Safety, Health and Working Conditions Code, 2020; the Directorate General of Mines Safety (DGMS) enforces safety.",
+            "Gaps: shortage of inspectors, outsourced and contract labour with weaker training, ageing underground mines, gas-monitoring lapses and weak accountability after accidents.",
+            "Disaster response: the NDMA guidelines on chemical and industrial disasters, mine rescue stations, and the IAF airlift of rescue teams show the need for faster, better-equipped response.",
+            "Reforms: real-time gas sensors, proximity warning and tracking of miners, refuge chambers, regular audits, stronger penalties and a just transition plan for coal regions."
+          ],
+          "facts": [
+            "The Directorate General of Mines Safety (DGMS) works under the Union Ministry of Labour and Employment and is headquartered in Dhanbad.",
+            "The 1975 Chasnala disaster near Dhanbad, caused by flooding after an explosion, is one of India's worst mining accidents."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "Despite technological advances, mining accidents continue to claim lives in India. Analyse the causes and suggest measures to strengthen mine safety.",
+              "hints": [
+                "Methane, coal dust, flooding, roof falls",
+                "Regulatory capacity of DGMS and contractual labour",
+                "OSH Code 2020 and technology (sensors, tracking)",
+                "Accountability and compensation"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Discuss the role of a 'just transition' in India's coal-dependent regions.",
+              "hints": [
+                "Dependence of Jharkhand, Odisha, Chhattisgarh, West Bengal",
+                "Livelihoods, district mineral funds, reskilling",
+                "Repurposing mines and land for renewables",
+                "Net zero 2070 and energy security balance"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Consider the following statements: 1. Methane is explosive in air at concentrations of roughly 5–15%. 2. The Directorate General of Mines Safety works under the Ministry of Coal. Which of the statements given above is/are correct? (a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2",
+              "hints": [
+                "Answer: (a) — DGMS functions under the Ministry of Labour and Employment, not the Ministry of Coal."
+              ]
+            }
+          ],
+          "keywords": ["mine safety", "DGMS", "methane", "Raniganj coalfield", "OSH Code 2020", "just transition"]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics in Public Administration",
+          "topic": "Drug quality and the regulator's duty: when public health meets local jobs",
+          "why": "India's drug regulators say they have inspected over 1,400 premises under a risk-based drive since 2022, and draft rules propose faster action against medicines found 'not of standard quality'. Such enforcement often forces officials to choose between public health, livelihoods and political pressure.",
+          "news": [
+            {
+              "title": "PIB backgrounder on drug regulation and risk-based inspections",
+              "source": "PIB",
+              "date": "2026-12-15",
+              "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673"
+            }
+          ],
+          "points": [
+            "Values at stake: integrity, accountability, courage of conviction, and the duty to protect the right to health (Article 21).",
+            "Lesson from the past: cough syrups contaminated with diethylene glycol were linked to child deaths in The Gambia and Uzbekistan in 2022, damaging trust in Indian medicines.",
+            "Stakeholders: patients (often children and the poor), workers and owners of small units, honest manufacturers, the regulator and India's 'pharmacy of the world' reputation.",
+            "Ethical tools: Kant's duty ethics (people must never be used merely as means), utilitarian weighing of harm, and the Gandhian talisman of the poorest person.",
+            "Institutional fixes: revised Schedule M (good manufacturing practices), transparent recall systems, testing labs and protection for officials who act in good faith.",
+            "Balance: firm enforcement on safety, with support such as time-bound upgrades and credit for units that can comply."
+          ],
+          "facts": [
+            "The Drugs and Cosmetics Act, 1940 is the main law regulating the manufacture, sale and import of drugs in India; CDSCO is headed by the Drugs Controller General of India (DCGI).",
+            "Schedule M of the Drugs Rules sets out good manufacturing practices; a revised Schedule M was notified in December 2023."
+          ],
+          "questions": [
+            {
+              "type": "Case study · 250 words",
+              "q": "You are a state Drug Controller. Tests show that a batch of paediatric syrup from a mid-sized local unit, which employs 600 people, is 'not of standard quality' and may contain a toxic contaminant. The unit's owner is well connected; a local leader warns that closing it will cost jobs before an election, and a senior official suggests a quiet recall without public notice. Some of the batch has already reached pharmacies. What are your options? Which course will you choose, and why?",
+              "hints": [
+                "Identify stakeholders and the ethical issues (public health vs livelihoods, transparency vs reputation)",
+                "Options: quiet recall; full public recall with suspension of licence; recall plus time-bound corrective plan",
+                "Chosen course: immediate public alert and recall, suspend production, inform CDSCO, then support corrective action and protect workers' dues",
+                "Values: integrity, courage, accountability, compassion for workers"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "'Regulatory capture is an ethical failure before it becomes an institutional one.' Discuss.",
+              "hints": [
+                "Define regulatory capture",
+                "Personal integrity and conflict of interest",
+                "Examples from drug, financial or environmental regulation",
+                "Safeguards: transparency, rotation, codes of conduct"
+              ]
+            }
+          ],
+          "keywords": ["integrity", "public health", "regulatory capture", "Schedule M", "transparency", "courage of conviction"]
         },
         "essay": {
           "label": "Essay",
-          "area": "Essay · Themes from this week's news",
-          "topic": "Rivers, trade, heritage and duty: essay themes from the week",
-          "why": "This week's news — the lapse of the Ganga Water Treaty, India's new trade pacts with Canada and the EU, henna joining UNESCO's heritage list, Human Rights Day and recurring hooch tragedies — raises deeper questions about cooperation, trust, identity and responsibility. These map well onto UPSC's philosophical essay style.",
+          "area": "Themes from the week",
+          "topic": "Dignity, safety, heritage and trust: essay themes from the week",
+          "why": "This week's news spans assisted dying debates abroad, a deadly coal-mine blast in Bengal, the Keeladi excavation row and the signing of the India–EU trade deal. Together they point to essays on dignity, the worth of labour, how we read our past and how nations build trust.",
           "news": [
             {
-              "date": "2026-12-12",
-              "title": "With no consensus, Ganga Water Treaty expires on Dec 12",
-              "source": "Deccan Chronicle",
-              "url": "https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665"
+              "title": "Incarcerated people deserve the option of assisted dying",
+              "source": "STAT News",
+              "date": "2026-12-21",
+              "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/"
             },
             {
-              "date": "2026-12-13",
-              "title": "India, Canada announce trade deal: how do they each gain?",
+              "title": "Two killed, dozens trapped after Indian coal mine explosion",
               "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain"
-            },
-            {
-              "date": "2026-12-10",
-              "title": "Vice President calls human rights a shared responsibility of every citizen",
-              "source": "Tripura Star News",
-              "url": "https://www.tripurastarnews.com/vice-president-calls-for-making-human-rights-a-shared-responsibility-of-every-citizen-at-nhrc-programme-commemorating-human-rights-day/"
+              "date": "2026-12-14",
+              "url": "https://aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion"
             }
           ],
           "points": [
-            "Theme 1 — 'Rivers do not know borders, but people must learn to share them': water as a common good; upstream–downstream ethics; from conflict to cooperation (Indus, Ganga, Mekong).",
-            "Theme 2 — 'Trade is built on tariffs, but it lasts on trust': trade as peace-building; interdependence vs dependence; fairness for small producers.",
-            "Theme 3 — 'Culture travels further than armies': shared heritage like henna and Navroz as bridges between peoples; identity that is open, not closed.",
-            "Theme 4 — 'Rights are guarded best by citizens who know their duties': link to Human Rights Day and Fundamental Duties.",
-            "Suggested outline: hook (a short story or image) → meaning of the theme → historical and philosophical view → Indian context with examples → counter-view → balanced way forward → reflective conclusion.",
-            "Use multiple dimensions: social, economic, political, ethical, environmental and global."
+            "Theme 1 — 'A good death is the last act of a good life': autonomy, compassion and the limits of law.",
+            "Theme 2 — 'The light we enjoy is mined in the dark': the invisible workers behind growth and the ethics of energy.",
+            "Theme 3 — 'The past is not a possession but a conversation': archaeology, identity and evidence.",
+            "Theme 4 — 'Trade follows trust': why lasting economic partnerships rest on shared values and patience.",
+            "Suggested outline for any theme: open with a vivid scene, define the idea, then move through individual, social, economic, political and global dimensions, give a counter-view, and close with a balanced, hopeful synthesis.",
+            "Link ideas across themes: dignity of the individual is the thread that joins the dying patient, the miner, the scholar and the trader."
           ],
           "facts": [
-            "Writing tip: open with a concrete image (for example, a Farakka fisherman in the dry season) before moving to the abstract idea; it makes the essay memorable.",
-            "Writing tip: give each paragraph one idea and one example, and always include a fair counter-argument before your conclusion."
+            "Writing tip: use one concrete Indian example per dimension (for example, Common Cause 2018 for dignity, the Chasnala disaster for labour safety).",
+            "Writing tip: keep the counter-argument honest, then show why your view still holds; examiners reward balance over slogans."
           ],
           "questions": [
             {
-              "q": "Rivers unite what borders divide.",
               "type": "Essay · 1000–1200 words",
+              "q": "The light we enjoy is mined in the dark.",
               "hints": [
-                "Rivers as civilisational cradles",
-                "Treaty successes and failures (Indus Waters Treaty, Ganga, Teesta)",
-                "Climate change as a stress test for sharing",
-                "Ethics of the upstream: power and responsibility"
+                "Invisible labour: miners, sanitation workers, gig workers",
+                "Economic growth vs human cost",
+                "State, market and consumer responsibility",
+                "Towards a just and dignified transition"
               ]
             },
             {
-              "q": "Trade is the continuation of trust by other means.",
               "type": "Essay · 1000–1200 words",
+              "q": "The past is not a possession but a conversation.",
               "hints": [
-                "Historic trade routes and cultural exchange",
-                "Modern FTAs and interdependence",
-                "When trade becomes a weapon: sanctions, tariffs",
-                "Trust, fairness and inclusion as foundations"
+                "History as evidence, not ownership",
+                "Archaeology, identity and politics",
+                "Plural heritage and shared memory",
+                "Scientific temper as a constitutional duty"
               ]
             },
             {
-              "q": "A right is only as strong as the conscience that guards it.",
               "type": "Essay · 1000–1200 words",
+              "q": "A good death is the last act of a good life.",
               "hints": [
-                "Legal rights vs moral culture",
-                "Role of citizens, institutions and civil servants",
-                "Examples: dignity of the poor, hooch victims, marginalised groups",
-                "Duties as the other face of rights"
+                "Philosophical views on mortality",
+                "Autonomy vs sanctity of life",
+                "Palliative care and family",
+                "Law, compassion and safeguards"
               ]
             }
           ],
-          "keywords": [
-            "Shared resources",
-            "Interdependence",
-            "Trust",
-            "Cultural identity",
-            "Rights and duties",
-            "Conscience"
-          ]
+          "keywords": ["dignity", "invisible labour", "heritage", "trust", "autonomy", "balance"]
         }
       }
     }

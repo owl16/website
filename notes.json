@@ -1,313 +1,133 @@
 {
   "philosophy": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-16",
-        "paper": "GS IV · Ethics in public life / technology",
-        "topic": "Ethics of artificial intelligence: rights, accountability and human oversight",
-        "summary": "The UN human rights chief has called for binding global rules on AI. For GS IV, AI raises classic questions in a new form: who is responsible when a machine decides, and how can fairness, privacy and dignity be protected when decisions are automated?",
-        "points": [
-          "Accountability gap: when an algorithm denies a benefit, responsibility must stay with an identifiable human authority (the 'human in the loop').",
-          "Bias: models trained on past data can reproduce caste, gender or regional discrimination; this engages Article 14 equality and the ethic of justice.",
-          "Transparency and explainability are conditions for natural justice: a citizen must know why a decision was taken in order to challenge it.",
-          "Privacy and consent: Puttaswamy (2017) made privacy a fundamental right; the DPDP Act 2023 sets rules for processing personal data.",
-          "Frameworks: UNESCO Recommendation on the Ethics of AI (2021), the EU AI Act's risk-based model, and the Council of Europe's AI convention (2024).",
-          "Ethical lenses: Kant (never treat persons merely as means), utilitarian cost–benefit of automation, and virtue ethics for designers and officials."
-        ],
-        "fact": "The Council of Europe Framework Convention on Artificial Intelligence, opened for signature in September 2024, is the first legally binding international treaty on AI.",
-        "question": "\"Delegating decisions to machines does not delegate responsibility.\" Discuss the ethical issues in using AI in public administration. (150 words)",
-        "keywords": [
-          "Algorithmic accountability",
-          "Human in the loop",
-          "Explainability",
-          "Privacy",
-          "Bias"
-        ]
-      },
-      {
-        "date": "2026-12-15",
+        "date": "2026-12-22",
         "paper": "GS IV · Ethics",
-        "topic": "Human dignity as the foundation of human rights and public service",
-        "summary": "Human Rights Day (10 December) marks the adoption of the Universal Declaration of Human Rights in 1948. For a civil servant, dignity is not only a legal right but an ethical value that should shape every interaction with citizens. The Vice President's call to treat rights as a shared duty links rights to civic virtue.",
+        "topic": "Euthanasia and the right to die with dignity: the ethical arguments",
+        "summary": "Debates abroad this week, from assisted dying for prisoners to a contested review in Queensland, show that end-of-life choice is a live ethical question. For GS IV, the issue tests how we weigh autonomy against the sanctity of life, and compassion against the risk of coercion.",
         "points": [
-          "Dignity means every person has intrinsic worth and must never be treated merely as a means; rights are its legal expression.",
-          "Indian sources: the Preamble assures 'the dignity of the individual'; the Supreme Court has read a right to live with dignity into Article 21 (e.g. Francis Coralie Mullin, 1981).",
-          "Gandhi's 'talisman' (recall the face of the poorest person) and Ambedkar's stress on social dignity give a home-grown ethical basis for rights.",
-          "Rights and duties go together: Article 51A lists Fundamental Duties, and Gandhi held that rights flow from duties well performed.",
-          "In administration, dignity shows in courtesy at the counter, privacy of records, humane policing and accessible services for persons with disabilities.",
-          "Institutional checks: the Protection of Human Rights Act, 1993 created the NHRC and State Human Rights Commissions."
+          "Types: active vs passive euthanasia, and voluntary vs non-voluntary; physician-assisted dying is distinct from euthanasia because the patient performs the final act.",
+          "Case for: autonomy and self-determination (Kant's respect for persons, Mill's harm principle), relief of unbearable suffering, and dignity as control over one's own life story.",
+          "Case against: sanctity of life traditions, the 'slippery slope' worry, possible pressure on the poor, elderly and disabled, and the danger that it substitutes for good palliative care.",
+          "Indian law: Aruna Shanbaug (2011) allowed passive euthanasia under court supervision; Common Cause v Union of India (2018) read the right to die with dignity into Article 21 and upheld living wills; the procedure was simplified in 2023.",
+          "Active euthanasia remains illegal in India; Gian Kaur (1996) held that the right to life does not include a right to end it by suicide.",
+          "Ethical middle path: strong palliative care, informed consent, independent medical boards and safeguards for vulnerable groups."
         ],
-        "fact": "The UN General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948 in Paris; that date is observed as Human Rights Day.",
-        "question": "\"Rights without duties are hollow, duties without rights are oppressive.\" Discuss with reference to the role of civil servants in upholding human dignity. (150 words)",
-        "keywords": [
-          "Human dignity",
-          "UDHR 1948",
-          "Article 21",
-          "Fundamental Duties",
-          "NHRC",
-          "Gandhian talisman"
-        ]
+        "fact": "The Netherlands (2002) was the first country to legalise euthanasia by statute; in India, Common Cause (2018) was decided by a five-judge Constitution Bench.",
+        "question": "'Dignity in dying is as much a part of the right to life as dignity in living.' Critically examine in the Indian context. (150 words)",
+        "keywords": ["euthanasia", "Common Cause 2018", "living will", "autonomy", "sanctity of life", "palliative care"]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-16",
-        "paper": "GS III · Science & Technology",
-        "topic": "Allotropes: why the same element can behave like a different material",
-        "summary": "A newly made boron allotrope, Imma-B60, is reported to be far more conductive and flexible than other forms of boron. Allotropy shows how arrangement and bonding, not just the element, decide properties — a recurring prelims theme.",
+        "date": "2026-12-22",
+        "paper": "GS III · Science & Technology / Environment",
+        "topic": "Carbon capture, utilisation and storage (CCUS): turning CO2 into products",
+        "summary": "RIKEN scientists have made a recyclable plastic that forms when amine and guanidine compounds absorb carbon dioxide, even from ordinary air. Such carbon-utilisation chemistry is central to India's plan to cut emissions from hard-to-abate sectors on the road to net zero by 2070.",
         "points": [
-          "Allotropes are different structural forms of the same element in the same physical state (e.g. diamond and graphite).",
-          "Carbon: diamond (sp3, hardest natural substance, insulator), graphite (sp2 layers, conducts electricity), fullerenes (C60), graphene and carbon nanotubes.",
-          "Other examples: oxygen (O2 and ozone O3), phosphorus (white, red, black), sulphur (rhombic and monoclinic), boron (icosahedral B12-based forms).",
-          "Conductivity depends on electrons free to move: delocalised electrons in graphite and the new boron framework allow conduction.",
-          "Applications: boron carbide in nuclear control rods (boron-10 absorbs neutrons), graphene in sensors and batteries, diamond in cutting tools.",
-          "India's interest: advanced materials feature in the National Mission on Advanced Materials and semiconductor plans."
+          "CCUS = capturing CO2 from flue gas or air, then using it (urea, chemicals, building materials, fuels, polymers) or storing it permanently in deep geological formations.",
+          "Capture routes: post-combustion (amine scrubbing), pre-combustion, oxy-fuel combustion and direct air capture; amines bind CO2 chemically, which is why the RIKEN material can draw CO2 from air.",
+          "Utilisation already exists in India: urea is made from ammonia and CO2; enhanced oil recovery injects CO2 into ageing oil fields.",
+          "NITI Aayog's 2022 report on a CCUS policy framework flags steel, cement, refineries and fertilisers as priority sectors.",
+          "Limits: high energy cost of capture, storage-site mapping and monitoring, and 'carbon lock-in' if CCUS delays the shift away from fossil fuels.",
+          "Way forward: carbon market under the Carbon Credit Trading Scheme, 2023, viability-gap funding, CO2 transport hubs and research on cheaper sorbents."
         ],
-        "fact": "Graphene was first isolated in 2004 by Andre Geim and Konstantin Novoselov, who received the 2010 Nobel Prize in Physics.",
-        "question": "What are allotropes? Explain, with examples, how differences in structure lead to different properties and uses of the same element. (150 words)",
-        "keywords": [
-          "Allotropy",
-          "Graphene",
-          "Boron",
-          "Fullerene",
-          "Delocalised electrons"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "paper": "GS III · Environment / Science & Technology",
-        "topic": "Ground-level (tropospheric) ozone: the 'invisible' summer pollutant",
-        "summary": "Reports based on Copernicus (CAMS) data say surface ozone reached hazardous levels over most of India in 2026, and a CSE study found most of 25 big cities breached the national standard in summer. Unlike stratospheric ozone, which shields us from UV radiation, ground-level ozone is a harmful secondary pollutant.",
-        "points": [
-          "Ozone (O3) near the ground is not emitted directly; it forms when nitrogen oxides (NOx) and volatile organic compounds (VOCs) react in sunlight — hence a secondary pollutant.",
-          "Main precursor sources: vehicle exhaust, power plants, industry, solvents, and biomass and crop-residue burning.",
-          "It peaks on hot, sunny afternoons and in the pre-monsoon season, and can be higher downwind of cities than in their centres.",
-          "Health effects: airway inflammation and worse asthma and COPD; crop effects: it damages leaves and lowers yields of wheat and rice.",
-          "It is one of the pollutants in India's National Ambient Air Quality Standards (2009) and in the National Air Quality Index; the 8-hour standard is 100 µg/m³.",
-          "Control needs cutting both NOx and VOCs; NCAP has focused mainly on particulate matter (PM10/PM2.5), so ozone needs separate attention."
-        ],
-        "fact": "Stratospheric ozone ('good' ozone) is protected by the Montreal Protocol (1987); ground-level ozone is a greenhouse gas and a short-lived climate pollutant.",
-        "question": "Ground-level ozone is emerging as a serious summer air pollutant in India. Explain how it forms and suggest measures to control it. (150 words)",
-        "keywords": [
-          "Tropospheric ozone",
-          "Secondary pollutant",
-          "NOx and VOCs",
-          "NAAQS",
-          "NCAP",
-          "Short-lived climate pollutant"
-        ]
+        "fact": "Urea, CO(NH2)2, is industrially produced by reacting ammonia with carbon dioxide, making fertiliser plants one of the oldest users of captured CO2.",
+        "question": "What is carbon capture, utilisation and storage? Discuss its potential and limitations for decarbonising India's hard-to-abate sectors. (250 words)",
+        "keywords": ["CCUS", "direct air capture", "amine scrubbing", "net zero 2070", "hard-to-abate sectors", "carbon market"]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-16",
-        "paper": "GS II · Health",
-        "topic": "Affordability of healthcare: out-of-pocket spending and India's response",
-        "summary": "A new Ipsos survey finds Indians rate their health system well but name cost as the biggest problem. Out-of-pocket expenditure (OOPE) is a key UPSC theme because it pushes households into poverty.",
+        "date": "2026-12-22",
+        "paper": "GS II · Health / GS III · Science & Technology",
+        "topic": "New-generation obesity drugs and India's non-communicable disease challenge",
+        "summary": "The US FDA has approved Glemway, which combines semaglutide (a GLP-1 drug) with cagrilintide (an amylin-pathway agent) for weight loss. For India, with rising obesity and diabetes, such drugs raise questions of access, price, safety and whether medicines can replace prevention.",
         "points": [
-          "OOPE has fallen sharply but remains high: National Health Accounts 2021-22 put it at about 39% of total health expenditure, with government spending at about 48%.",
-          "Medicines are the largest component of OOPE, especially for chronic diseases treated as outpatients.",
-          "Ayushman Bharat PM-JAY (2018) gives ₹5 lakh per family per year for hospital care; from 2024 all citizens aged 70+ are covered regardless of income.",
-          "Price control: NPPA (1997) fixes ceiling prices of scheduled drugs under the DPCO 2013, based on the National List of Essential Medicines.",
-          "Jan Aushadhi Kendras sell quality generics at much lower prices; trade margin rationalisation has reduced cancer drug prices.",
-          "Gaps: outpatient care is not covered by PM-JAY, private sector dominance, and low public spending (target of 2.5% of GDP under the National Health Policy 2017)."
+          "GLP-1 is a gut hormone that boosts insulin release after meals, slows stomach emptying and reduces appetite; amylin is co-secreted with insulin by pancreatic beta cells and adds to fullness.",
+          "Burden: NFHS-5 (2019–21) found 24% of women and 22.9% of men aged 15–49 overweight or obese; ICMR-INDIAB (2023) estimated about 101 million people with diabetes.",
+          "Policy response: National Programme for Prevention and Control of NCDs (NP-NCD), Eat Right India (FSSAI), Fit India Movement and population-based screening at Ayushman Arogya Mandirs.",
+          "Concerns: high price, lifelong use, side effects such as nausea and muscle loss, unsupervised cosmetic use and counterfeit products sold online.",
+          "Regulation: new drugs need CDSCO approval under the New Drugs and Clinical Trials Rules, 2019; pharmacovigilance is run through the PvPI.",
+          "Balance: drugs can help high-risk patients, but diet, activity, urban design and front-of-pack labelling remain the main levers."
         ],
-        "fact": "The National Health Policy 2017 set a target of raising public health expenditure to 2.5% of GDP by 2025.",
-        "question": "Despite insurance schemes, out-of-pocket expenditure remains a major cause of impoverishment in India. Examine the reasons and suggest measures. (250 words)",
-        "keywords": [
-          "OOPE",
-          "PM-JAY",
-          "NPPA",
-          "Jan Aushadhi",
-          "National Health Accounts"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "paper": "GS III · Science & Technology / GS II · Health",
-        "topic": "mRNA vaccines beyond COVID-19: how they work and what they mean for India",
-        "summary": "The EMA's expert committee has recommended Moderna's mRNA influenza vaccine for adults aged 50 and above, showing the platform's spread beyond COVID-19. mRNA vaccines can be redesigned quickly for new strains, which matters for pandemic preparedness in India.",
-        "points": [
-          "mRNA vaccines deliver genetic instructions (wrapped in lipid nanoparticles) that make our cells produce a harmless viral protein, prompting an immune response.",
-          "The mRNA does not enter the cell nucleus or change DNA, and it breaks down within days.",
-          "Advantages: fast design and scale-up, easy updating for new strains (useful for seasonal flu), no live virus needed.",
-          "Limits: many need cold-chain storage, production is costly, and they need strong regulatory and pharmacovigilance systems.",
-          "India: Gennova's GEMCOVAC became India's first mRNA COVID-19 vaccine to get emergency use authorisation (2022); CDSCO is the national drug regulator.",
-          "Wider uses under research: cancer vaccines, rare diseases and vaccines for diseases such as RSV."
-        ],
-        "fact": "The 2023 Nobel Prize in Physiology or Medicine went to Katalin Karikó and Drew Weissman for nucleoside base modifications that made mRNA vaccines effective.",
-        "question": "What are mRNA vaccines? Discuss their advantages over conventional vaccines and the steps India must take to become self-reliant in this technology. (250 words)",
-        "keywords": [
-          "mRNA",
-          "Lipid nanoparticles",
-          "Pandemic preparedness",
-          "GEMCOVAC",
-          "CDSCO",
-          "Cold chain"
-        ]
+        "fact": "Amylin is a peptide hormone secreted along with insulin by the beta cells of the pancreas.",
+        "question": "Obesity is emerging as a major public health challenge in India. Can pharmaceutical solutions substitute for preventive strategies? Discuss. (150 words)",
+        "keywords": ["GLP-1", "amylin", "NFHS-5", "NP-NCD", "Eat Right India", "pharmacovigilance"]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-16",
-        "paper": "GS II · Polity & Constitution",
-        "topic": "Delimitation and women's reservation: the constitutional framework",
-        "summary": "The Lok Sabha passed the Constitution (132nd Amendment) package on 1 December with 363 votes, and 14 states have ratified it. It links expansion of legislatures with implementing one-third reservation for women promised by the 106th Amendment (2023).",
+        "date": "2026-12-22",
+        "paper": "GS I · Art & Culture / GS II · Governance",
+        "topic": "Protecting India's heritage: the ASI and the legal framework for monuments",
+        "summary": "An ASI expert team inspected Keeladi in Tamil Nadu amid a dispute over its excavation reports, while figures given to Parliament show about a third of ASI posts lying vacant. Both put the institutions and laws that protect India's past in the spotlight.",
         "points": [
-          "Article 82 provides for readjustment of seats after each census; Article 170 does the same for state assemblies.",
-          "Freeze: the 42nd Amendment (1976) froze seat allocation on the 1971 census till 2000; the 84th Amendment (2001) extended it till the first census after 2026.",
-          "The 106th Amendment (2023) inserted Articles 330A, 332A and 334A: one-third of seats for women (including within SC/ST seats), for 15 years, after delimitation.",
-          "Article 81 currently caps the Lok Sabha at 550 elected members; the new package raises the ceiling to 850 and freezes inter-state shares until 2051, according to reports.",
-          "Delimitation orders have the force of law and cannot be challenged in court (Article 329(a)).",
-          "Debates: federal balance between high- and low-population states, the north–south divide, and whether reservation should wait for delimitation."
+          "ASI was founded in 1861 with Alexander Cunningham as its first Director-General; it now works under the Ministry of Culture and looks after about 3,691 centrally protected monuments and sites.",
+          "Constitution: Article 49 (DPSP) asks the state to protect monuments of national importance; Article 51A(f) makes valuing our composite culture a fundamental duty.",
+          "Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958: its 2010 amendment created a 100 m prohibited area and a further 200 m regulated area, and set up the National Monuments Authority.",
+          "Antiquities and Art Treasures Act, 1972 regulates the trade and export of antiquities; repatriation of stolen idols has picked up in recent years.",
+          "Challenges: staff vacancies, encroachment, unscientific restoration, slow publication of excavation reports and Centre–state friction over interpreting findings.",
+          "Reforms: faster peer-reviewed publication, scientific dating labs, public–private 'Adopt a Heritage' partnerships and community involvement."
         ],
-        "fact": "Delimitation Commissions have been set up four times in India: 1952, 1963, 1973 and 2002.",
-        "question": "Examine the constitutional and federal issues involved in linking women's reservation in legislatures with delimitation. (250 words)",
-        "keywords": [
-          "Article 82",
-          "106th Amendment",
-          "Delimitation Commission",
-          "Article 334A",
-          "Federalism"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "paper": "GS II · Polity & Governance",
-        "topic": "Treaty-making power under the Constitution: the case of India's new trade pacts",
-        "summary": "India has concluded CEPA talks with Canada and is set to sign a free trade agreement with the EU. Such pacts are signed by the Union executive, not ratified by Parliament, which raises questions about legislative scrutiny and the role of States.",
-        "points": [
-          "Entry 14 of the Union List covers entering into treaties and agreements with foreign countries; Entry 10 covers foreign affairs.",
-          "Article 73: the Union's executive power extends to matters on which Parliament can legislate, so the executive can sign treaties.",
-          "Article 253: Parliament can make laws for any part of India to implement treaties, even on State List subjects.",
-          "Maganbhai Ishwarbhai Patel v Union of India (1969): a treaty that does not touch citizens' rights or require ceding territory needs no law; Berubari (1960): ceding territory needs a constitutional amendment.",
-          "Article 51(c), a Directive Principle, asks the State to foster respect for international law and treaty obligations.",
-          "Debate: no formal parliamentary approval is required for trade deals, though they affect farmers, MSMEs and State revenues; experts suggest committee scrutiny and consultation with States."
-        ],
-        "fact": "Article 253 lets Parliament legislate on a State List subject if needed to implement an international treaty or agreement.",
-        "question": "Treaty-making in India is an executive act, yet its effects are borne by citizens and States. Critically examine the need for parliamentary oversight of trade agreements. (250 words)",
-        "keywords": [
-          "Article 253",
-          "Article 73",
-          "Union List Entry 14",
-          "Berubari case",
-          "Maganbhai case",
-          "Parliamentary oversight"
-        ]
+        "fact": "Under the AMASR Act as amended in 2010, the 'prohibited area' extends 100 metres from a protected monument, and the 'regulated area' a further 200 metres beyond it.",
+        "question": "Examine the role of the Archaeological Survey of India in heritage conservation. What institutional reforms are needed to make it more effective? (150 words)",
+        "keywords": ["ASI", "AMASR Act 1958", "Article 49", "National Monuments Authority", "Keeladi", "heritage conservation"]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-16",
+        "date": "2026-12-22",
         "paper": "GS II · International Relations / GS III · Economy",
-        "topic": "The India–EU free trade agreement: economics and geopolitics",
-        "summary": "India and the EU are due to sign their free trade agreement in Brussels on 16 December, almost two decades after talks began. Beyond tariffs, the deal is part of India's strategy to diversify partners in a fragmenting world economy.",
+        "topic": "IMF lending and conditionality: how the Extended Fund Facility works",
+        "summary": "The IMF board was due to consider a $1.6 billion tranche for Ukraine under its $8.1 billion Extended Fund Facility. The case shows how IMF loans are tied to reviews and reforms, a theme that links to India's own 1991 crisis.",
         "points": [
-          "Timeline: talks on a Broad-based Trade and Investment Agreement began in 2007, stalled in 2013, relaunched in 2022 and concluded in January 2026.",
-          "Separate tracks launched in 2022: an investment protection agreement and a geographical indications agreement.",
-          "Gains for India: duty-free access for labour-intensive exports such as textiles, leather, gems and jewellery, and better services mobility.",
-          "Sensitive areas: agriculture and dairy, automobiles and wines, data and intellectual property rules, and sustainability chapters.",
-          "Irritant: the EU's Carbon Border Adjustment Mechanism (definitive phase from 2026) affects Indian steel and aluminium exports.",
-          "Strategic context: the India–EU Trade and Technology Council (2022) and IMEC connectivity link trade to technology and supply chains."
+          "The IMF was created at Bretton Woods (1944) to support exchange-rate stability and help countries facing balance-of-payments (BoP) problems.",
+          "Stand-By Arrangement: short-term BoP support; Extended Fund Facility (EFF, 1974): medium-term support for structural problems, with longer repayment.",
+          "Money is released in tranches after periodic reviews that check whether agreed targets and reforms ('conditionality') have been met.",
+          "The SDR (Special Drawing Right) is valued against a basket of five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+          "India drew on IMF support in 1981 and in 1991; the 1991 crisis triggered liberalisation, privatisation and globalisation reforms.",
+          "Critiques: austerity-heavy conditions, under-representation of emerging economies in quotas and voting, and delayed quota reform."
         ],
-        "fact": "After signing, the India–EU agreement still needs the consent of the European Parliament and conclusion by the EU Council before it can enter into force.",
-        "question": "The India–EU FTA is as much about strategic autonomy as about trade. Discuss. (250 words)",
-        "keywords": [
-          "India–EU FTA",
-          "CBAM",
-          "TTC",
-          "IMEC",
-          "Strategic autonomy"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "paper": "GS II · International Relations",
-        "topic": "The G20: origin, working and relevance after the Miami summit",
-        "summary": "The 21st G20 Leaders' Summit is being held in Miami on 14–15 December under the US presidency, with a narrow agenda and doubts over a joint declaration. The forum's ability to reach consensus is tested by war, trade tensions and selective invitations.",
-        "points": [
-          "Origin: set up in 1999 as a forum of finance ministers and central bank governors after the Asian financial crisis; raised to leaders' level in 2008 after the global financial crisis.",
-          "Members: 19 countries, the European Union and (since 2023) the African Union; it has no permanent secretariat and works through a rotating presidency.",
-          "Two tracks: the Finance Track and the Sherpa Track; India's Sherpa leads its negotiations.",
-          "India's 2023 presidency (New Delhi) adopted a consensus declaration and admitted the African Union as a permanent member.",
-          "Challenges: falling consensus (chair's statements instead of declarations), geopolitics overshadowing economics, and questions of representation.",
-          "India's interests: voice of the Global South, debt relief, climate finance, digital public infrastructure and reform of multilateral development banks."
-        ],
-        "fact": "The African Union became a permanent member of the G20 at the New Delhi summit in September 2023, under India's presidency.",
-        "question": "Is the G20 losing its relevance as a forum for global economic governance? Discuss in the light of recent summits and India's role. (250 words)",
-        "keywords": [
-          "G20",
-          "Sherpa track",
-          "African Union",
-          "Global South",
-          "Chair's statement",
-          "Multilateralism"
-        ]
+        "fact": "The value of the SDR is based on a basket of five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
+        "question": "Critically evaluate the role of IMF conditionality in resolving balance-of-payments crises. What lessons does India's 1991 experience offer? (250 words)",
+        "keywords": ["IMF", "Extended Fund Facility", "conditionality", "SDR", "balance of payments", "1991 crisis"]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-22",
     "items": [
       {
-        "date": "2026-12-16",
-        "paper": "GS IV · Emotional intelligence / Essay",
-        "topic": "Youth mental health and the stigma of seeking help",
-        "summary": "New surveys show that many young Indians cope with distress alone and that a notable share of students report suicidal thoughts. For GS IV and Essay, this links empathy, institutional care and the culture of achievement.",
+        "date": "2026-12-22",
+        "paper": "GS IV · Attitude & Aptitude",
+        "topic": "Context, perception and cognitive bias in decision-making",
+        "summary": "Neuroscientists report that the brain blends what we sense now with what we experienced moments earlier, so the same stimulus can feel different. For civil servants, this is a reminder that judgment is shaped by context, and that objectivity needs deliberate safeguards.",
         "points": [
-          "Help-seeking gap: stigma, cost and lack of trained counsellors keep most distressed youth from professional care.",
-          "The Mental Healthcare Act 2017 recognises a right to mental healthcare, and Section 115 presumes severe stress in a suicide attempt instead of punishment.",
-          "Tele-MANAS (2022) offers a free 24x7 helpline (14416); the National Suicide Prevention Strategy (2022) aims to cut suicide deaths by 10% by 2030.",
-          "The Supreme Court set up a National Task Force on student mental health (2025) and issued guidelines for educational institutions.",
-          "Emotional intelligence in institutions: teachers and administrators trained to notice distress, listen without judgment and refer early.",
-          "Essay angle: a society that measures worth only by marks and ranks produces anxiety; wellbeing must be part of what we call success."
+          "Perception is constructive: the brain uses recent experience as a prior, which aids speed but can distort judgment.",
+          "Common biases: anchoring, framing, confirmation bias, the halo effect and availability (Kahneman and Tversky's work on heuristics).",
+          "Administrative risks: a file judged after a string of rejections may be treated more harshly; first impressions in interviews can colour the whole assessment.",
+          "Safeguards: checklists, written criteria, blind evaluation, devil's advocate reviews, rotation and cooling-off periods before big decisions.",
+          "Link to GS IV values: objectivity, impartiality and non-partisanship depend on knowing one's own biases, which is a core part of emotional intelligence.",
+          "Essay angle: 'We see the world not as it is, but as we are' — the limits of perception and the case for humility."
         ],
-        "fact": "Tele-MANAS, India's national tele-mental health programme, was launched on 10 October 2022, World Mental Health Day.",
-        "question": "\"Empathy is an administrative skill, not just a personal virtue.\" Discuss in the context of student mental health. (150 words)",
-        "keywords": [
-          "Stigma",
-          "Help-seeking",
-          "Tele-MANAS",
-          "Mental Healthcare Act",
-          "Empathy"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "paper": "GS IV · Attitude / Emotional Intelligence",
-        "topic": "The 'dark triad' and ethical leadership in organisations",
-        "summary": "A new case study reads the 1629 Batavia shipwreck mutiny as an early example of 'corporate psychopathy'. It is a reminder that toxic personality traits in leaders can damage whole organisations, a key GS IV theme.",
-        "points": [
-          "The dark triad (Paulhus and Williams, 2002): narcissism (grandiosity), Machiavellianism (manipulation) and psychopathy (low empathy, impulsivity).",
-          "Such traits may help people rise quickly but often lead to bullying, fraud, poor morale and unethical decisions.",
-          "Emotional intelligence (Goleman: self-awareness, self-regulation, motivation, empathy, social skills) is the counterweight in good leaders.",
-          "Safeguards in government: merit-based selection, 360-degree appraisal, codes of conduct and whistle-blower protection.",
-          "Servant leadership and Gandhian trusteeship stress service over power, the opposite of dark-triad leadership.",
-          "Example for answers: an officer who takes credit for subordinates' work and hides failures erodes trust and the culture of an entire office."
-        ],
-        "fact": "The 'dark triad' term was introduced by psychologists Delroy Paulhus and Kevin Williams in 2002.",
-        "question": "What is meant by the 'dark triad' of personality? How can emotional intelligence help prevent toxic leadership in public organisations? (150 words)",
-        "keywords": [
-          "Dark triad",
-          "Psychopathy",
-          "Machiavellianism",
-          "Emotional intelligence",
-          "Servant leadership",
-          "Organisational culture"
-        ]
+        "fact": "Anchoring bias, the tendency to rely heavily on the first piece of information encountered, was described by Amos Tversky and Daniel Kahneman in 1974.",
+        "question": "'Objectivity in administration is less a natural trait than a disciplined practice.' Discuss with reference to cognitive biases. (150 words)",
+        "keywords": ["cognitive bias", "anchoring", "framing", "objectivity", "impartiality", "emotional intelligence"]
       }
     ]
   }
