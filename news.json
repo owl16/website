@@ -1,7 +1,39 @@
 {
   "philosophy": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "title": "Alvin Plantinga, leading philosopher of religion, dies at 94",
+        "summary": "The Notre Dame emeritus professor shaped modern epistemology and philosophy of religion, known for the free-will defence and his account of warrant.",
+        "source": "Daily Nous",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"
+      },
+      {
+        "title": "Faith-based coalition opposes granting legal personhood to AI",
+        "summary": "A multi-faith statement argues that rights and duties of persons should not be extended to AI systems, adding to the debate on moral status.",
+        "source": "National Catholic Bioethics Center",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://www.ncbcenter.org/public-policy-cms/261222"
+      },
+      {
+        "title": "Germany's Bundestag backs an opt-out organ donation system from 2030",
+        "summary": "Under the law, adults would be presumed donors unless they register an objection, reviving the debate on consent and bodily autonomy.",
+        "source": "National Catholic Bioethics Center",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://www.ncbcenter.org/public-policy-cms/261222"
+      },
+      {
+        "title": "Biologists split over AI-generated scientific conjectures",
+        "summary": "A release of hundreds of AI-produced hypotheses has divided researchers over credit, rigour and what counts as a scientific contribution.",
+        "source": "MIT Technology Review",
+        "date": "2026-12-21",
+        "added": "2026-12-23",
+        "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+      },
       {
         "title": "Should medical aid in dying extend to people in prison?",
         "summary": "An incarcerated writer argues in STAT that terminally ill prisoners facing prolonged suffering deserve access to assisted dying, raising hard questions of autonomy and coercion.",
@@ -17,20 +49,44 @@
         "date": "2026-12-19",
         "added": "2026-12-22",
         "url": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"
-      },
-      {
-        "title": "Martha Nussbaum honoured with the Kluge Prize for the study of humanity",
-        "summary": "The Library of Congress recognised the philosopher best known for the capabilities approach, which shapes how justice and human development are measured.",
-        "source": "UChicago News",
-        "date": "2026-09-22",
-        "added": "2026-12-22",
-        "url": "https://news.uchicago.edu/story/library-congress-awards-john-w-kluge-prize-martha-c-nussbaum"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "title": "Ball milling cuts amide synthesis from up to two days to an hour",
+        "summary": "Hokkaido researchers used mechanochemistry to speed up a boron-catalysed amide reaction while using far less solvent.",
+        "source": "Phys.org",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html"
+      },
+      {
+        "title": "Framework catalyst turns nitrate pollution into ammonia",
+        "summary": "A covalent organic framework with single copper sites converted nitrate to ammonia electrochemically with about 92% Faradaic efficiency.",
+        "source": "Phys.org",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html"
+      },
+      {
+        "title": "Surplus sulfur turned into polymers at room temperature in water",
+        "summary": "An Osaka team polymerised waste sulfur from oil refining without a catalyst, pointing to greener uses for an industrial by-product.",
+        "source": "Phys.org",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html"
+      },
+      {
+        "title": "Laser light permanently tunes quantum defects in diamond",
+        "summary": "Basel researchers oxidised diamond surfaces with lasers to switch the charge state of silicon-vacancy centres used in quantum sensing.",
+        "source": "Phys.org",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html"
+      },
       {
         "title": "Plastic made from captured CO2 stiffens on impact and can be recycled",
         "summary": "RIKEN chemists report in Science a material formed when amine and guanidine compounds absorb CO2, even from air; recycling locks the carbon away as calcium carbonate.",
@@ -46,19 +102,36 @@
         "date": "2026-12-09",
         "added": "2026-12-22",
         "url": "https://www.eurekalert.org/news-releases/1155271"
-      },
-      {
-        "title": "Attosecond pulses follow electrons moving through liquid water",
-        "summary": "An international team timed electron motion in water, ethanol and salt solutions with attosecond precision, offering a window on the first steps of reactions in liquids.",
-        "source": "EurekAlert!",
-        "added": "2026-12-22",
-        "url": "https://www.eurekalert.org/news-releases/1155553"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "title": "FDA grants accelerated approval to a new BCMA CAR-T for myeloma",
+        "summary": "Gilead/Kite's anito-cel (Zenddmya) is cleared for relapsed or refractory multiple myeloma, with a confirmatory trial still required.",
+        "source": "PharmExec",
+        "date": "2026-12-21",
+        "added": "2026-12-23",
+        "url": "https://www.pharmexec.com/view/roundup-fda-approves-entyvio-zenddmya"
+      },
+      {
+        "title": "IV vedolizumab approved for children with Crohn's and colitis",
+        "summary": "The FDA extended Takeda's Entyvio infusion to patients aged two and above with ulcerative colitis or Crohn's disease.",
+        "source": "PharmExec",
+        "date": "2026-12-21",
+        "added": "2026-12-23",
+        "url": "https://www.pharmexec.com/view/roundup-fda-approves-entyvio-zenddmya"
+      },
+      {
+        "title": "CDSCO asks pharmacies to display narcotics helpline 1933",
+        "summary": "India's drug regulator advised chemists to put up bilingual notices on the helpline to curb drug abuse and diversion of medicines.",
+        "source": "Medical Dialogues",
+        "date": "2026-12-14",
+        "added": "2026-12-23",
+        "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-nationwide-display-of-national-narcotics-helpline-1933-at-pharmacies-185470"
+      },
       {
         "title": "FDA approves Novo Nordisk's semaglutide–cagrilintide obesity injection",
         "summary": "Glemway pairs a GLP-1 drug with an amylin-pathway agent, the first approved combination of its kind; Novo plans a US launch in early January.",
@@ -82,20 +155,52 @@
         "date": "2026-12-15",
         "added": "2026-12-22",
         "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673"
-      },
-      {
-        "title": "NPPA posts draft price sheets for new drug formulations",
-        "summary": "India's drug price regulator published several draft retail-price calculation sheets in mid-December, inviting comments before prices are fixed.",
-        "source": "NPPA",
-        "date": "2026-12-17",
-        "added": "2026-12-22",
-        "url": "https://nppa.gov.in/en"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "title": "₹92.5 crore siphoned from Bank of Maharashtra in cyber fraud",
+        "summary": "Hackers made 1,113 unauthorised transfers from two institutional accounts; police say most of the money has been restored.",
+        "source": "All India Radio",
+        "date": "2026-12-20",
+        "added": "2026-12-23",
+        "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
+      },
+      {
+        "title": "IAF sets formal induction of indigenous HTT-40 'Ankur' trainer",
+        "summary": "The HAL-built basic trainer was scheduled for induction at Air Force Station Tambaram on December 22, under a 70-aircraft contract.",
+        "source": "All India Radio",
+        "date": "2026-12-20",
+        "added": "2026-12-23",
+        "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
+      },
+      {
+        "title": "Jaishankar briefs Parliament on PM's tour and three trade deals",
+        "summary": "The External Affairs Minister cited the India–EU FTA, concluded India–Canada CEPA talks and a near-final interim deal with the US.",
+        "source": "India TV",
+        "date": "2026-12-21",
+        "added": "2026-12-23",
+        "url": "https://www.indiatvnews.com/news/india/jaishankar-briefs-lok-sabha-on-pm-modi-four-nation-visit-says-india-is-turning-global-challenges-into-opportunities-2026-12-21-1062459"
+      },
+      {
+        "title": "Centre clears plan for 5,000 more postgraduate medical seats",
+        "summary": "The scheme to expand PG seats in government medical colleges runs to 2028-29, aiming to ease the specialist shortage.",
+        "source": "NewsBytes",
+        "date": "2026-12-23",
+        "added": "2026-12-23",
+        "url": "https://www.newsbytesapp.com/news/india/union-cabinet-approves-5000-more-postgraduate-medical-seats-nationwide/tldr"
+      },
+      {
+        "title": "ASI finds Brahmi and early Telugu rock inscriptions in Hyderabad",
+        "summary": "Two inscriptions dated broadly to the 3rd–7th century CE were found at Chaitanyapuri; one refers to a Buddhist vihara.",
+        "source": "Deccan Chronicle",
+        "date": "2026-12-18",
+        "added": "2026-12-23",
+        "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asi-discovers-two-ancient-inscriptions-on-rocks-in-hyderabad-2015333"
+      },
       {
         "title": "Manipur plans firm operations after 153 KCP cadres surrender",
         "summary": "The state DGP said forces will act against militants still engaged in violence, after 153 cadres of three KCP factions surrendered with 122 firearms.",
@@ -103,43 +208,36 @@
         "date": "2026-12-22",
         "added": "2026-12-22",
         "url": "https://theprint.in/india/security-forces-to-launch-intense-operations-against-militants-in-manipur-dgp/3133350/"
-      },
-      {
-        "title": "Parliament's Winter Session opens with just seven sittings",
-        "summary": "The session runs from 21 to 30 December, the shortest winter sitting since 2004; supplementary demands for grants are on the agenda.",
-        "source": "Deccan Herald",
-        "added": "2026-12-22",
-        "url": "https://www.deccanherald.com/india/2026-will-see-the-shortest-winter-session-of-parliament-since-2004-4243884"
-      },
-      {
-        "title": "Karnataka legislature holds special session on delimitation laws",
-        "summary": "A two-day sitting in Bengaluru on 21–22 December is taking up the Centre's delimitation amendment and bill; the state plans a resolution opposing them.",
-        "source": "UNI",
-        "date": "2026-12-18",
-        "added": "2026-12-22",
-        "url": "https://www.uniindia.com/south-india/politics-karnataka-special-session-delimitation/281144"
-      },
-      {
-        "title": "ASI experts inspect Keeladi amid row over excavation reports",
-        "summary": "An ASI team visited the Sangam-era site in Tamil Nadu on 20 December after the Centre questioned the scientific basis of earlier excavation reports.",
-        "source": "ETV Bharat",
-        "date": "2026-12-20",
-        "added": "2026-12-22",
-        "url": "https://www.etvbharat.com/en/bharat/asi-team-conducts-inspection-of-keeladi-sites-enn26122001510"
-      },
-      {
-        "title": "Methane blast at Bengal's Chinakuri colliery traps dozens of miners",
-        "summary": "An underground explosion near Asansol on 13 December killed many workers; the IAF flew in rescue teams and a methane leak is the suspected cause.",
-        "source": "Al Jazeera",
-        "date": "2026-12-14",
-        "added": "2026-12-22",
-        "url": "https://aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "title": "Trump and Israel's new PM Gadi Eisenkot hold first talks in Florida",
+        "summary": "The Mar-a-Lago meeting on December 22 was set to cover Iran, Gaza, Syria and Lebanon after Eisenkot succeeded Netanyahu.",
+        "source": "Al Jazeera",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+      },
+      {
+        "title": "EU to send Ukraine €9.85 billion before the end of 2026",
+        "summary": "Zelensky said most of the money will go to defence, drawn from the EU's €90 billion loan agreed earlier in the year.",
+        "source": "Kyiv Independent",
+        "date": "2026-12-20",
+        "added": "2026-12-23",
+        "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+      },
+      {
+        "title": "Death toll from Peruvian Andes mudslide rises to 21",
+        "summary": "Heavy rain triggered the slide in Huancavelica; Peru remains under a nationwide emergency linked to El Niño conditions.",
+        "source": "Al Jazeera",
+        "date": "2026-12-19",
+        "added": "2026-12-23",
+        "url": "https://aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+      },
       {
         "title": "IMF board due to weigh $1.6 billion tranche for Ukraine",
         "summary": "The IMF Executive Board was reported to meet on 22 December on a disbursement under Ukraine's $8.1 billion Extended Fund Facility.",
@@ -166,8 +264,32 @@
     ]
   },
   "mind": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "title": "The brain tracks how uncertain its own hearing is, MIT study finds",
+        "summary": "Researchers show the brain estimates the reliability of its perceptions when sounds are hard to make out (Nature Human Behaviour).",
+        "source": "MIT News",
+        "date": "2026-12-21",
+        "added": "2026-12-23",
+        "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
+      },
+      {
+        "title": "Prefrontal cortex uses compressed 'summaries' for executive control",
+        "summary": "Picower Institute work suggests the brain stores many items in a highly compressed form, which may help it regulate its own activity.",
+        "source": "News-Medical",
+        "date": "2026-12-22",
+        "added": "2026-12-23",
+        "url": "https://news-medical.net/news/20261222/Study-reveals-how-the-brain-simplifies-information-for-executive-control.aspx"
+      },
+      {
+        "title": "Frequent 'what if' thoughts linked to more severe PTSD symptoms",
+        "summary": "In survivors of sexual assault, vivid counterfactual thinking was tied to symptom severity, though not to the pace of recovery.",
+        "source": "PsyPost",
+        "date": "2026-12-19",
+        "added": "2026-12-23",
+        "url": "https://www.psypost.org/vivid-what-if-thoughts-may-contribute-to-posttraumatic-stress-reactions-study-finds/"
+      },
       {
         "title": "Gene therapy shows promise for a rare neurodevelopmental disorder",
         "summary": "MIT scientists restoring the SHANK3 gene improved social behaviour and brain function in animal models of Phelan-McDermid syndrome; human testing has begun.",

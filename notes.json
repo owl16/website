@@ -1,7 +1,29 @@
 {
   "philosophy": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "date": "2026-12-23",
+        "paper": "GS IV · Ethics",
+        "topic": "Moral and legal personhood: can AI systems be bearers of rights and duties?",
+        "summary": "A multi-faith coalition's statement against legal personhood for AI revives an old question: what makes an entity a 'person' in ethics and law? The answer shapes accountability for harms caused by autonomous systems.",
+        "points": [
+          "Moral agency (capacity to act for reasons and be held responsible) differs from moral patiency (capacity to be wronged, usually tied to sentience).",
+          "Legal personhood is a functional fiction: companies, trusts and, in India, idols are juristic persons that can own property and sue.",
+          "Granting AI personhood risks an 'accountability gap' where developers and deployers shift blame onto the machine.",
+          "Kantian ethics ties personhood to rational autonomy; utilitarians focus on the capacity to suffer (Bentham) — current AI shows neither convincingly.",
+          "Better route: risk-based regulation (e.g., EU AI Act) with clear human liability, transparency and audit duties."
+        ],
+        "fact": "In March 2017 the Uttarakhand High Court declared the Ganga and Yamuna 'living entities'; the Supreme Court stayed the order in July 2017.",
+        "question": "\"Extending personhood to machines may dilute human responsibility rather than enhance it.\" Critically examine. (150 words)",
+        "keywords": [
+          "moral agency",
+          "legal personhood",
+          "accountability gap",
+          "juristic person",
+          "AI governance"
+        ]
+      },
       {
         "date": "2026-12-22",
         "paper": "GS IV · Ethics",
@@ -17,13 +39,42 @@
         ],
         "fact": "The Netherlands (2002) was the first country to legalise euthanasia by statute; in India, Common Cause (2018) was decided by a five-judge Constitution Bench.",
         "question": "'Dignity in dying is as much a part of the right to life as dignity in living.' Critically examine in the Indian context. (150 words)",
-        "keywords": ["euthanasia", "Common Cause 2018", "living will", "autonomy", "sanctity of life", "palliative care"]
+        "keywords": [
+          "euthanasia",
+          "Common Cause 2018",
+          "living will",
+          "autonomy",
+          "sanctity of life",
+          "palliative care"
+        ]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "date": "2026-12-23",
+        "paper": "GS III · Science & Technology",
+        "topic": "Green chemistry: cleaner reactions, less solvent and waste-to-value",
+        "summary": "This week's advances — ball-mill amide synthesis, nitrate-to-ammonia catalysis and room-temperature sulfur polymers — illustrate green chemistry in action. For India, a large chemicals and pharma exporter, cleaner processes cut pollution and costs.",
+        "points": [
+          "The 12 Principles of Green Chemistry (Anastas and Warner, 1998) stress waste prevention, atom economy, safer solvents and energy efficiency.",
+          "Mechanochemistry uses mechanical force (ball mills) to drive reactions with little or no solvent — useful for drug manufacturing.",
+          "Electrochemical nitrate reduction can turn farm-runoff pollution into ammonia, a fertiliser, offering a low-temperature alternative route.",
+          "Refining leaves large surpluses of sulfur; converting it into polymers creates value from waste (circular economy).",
+          "India link: solvent-heavy API manufacturing and effluent issues in pharma clusters make green chemistry an industrial-policy priority."
+        ],
+        "fact": "The Haber–Bosch process makes ammonia from nitrogen and hydrogen over an iron-based catalyst at high temperature and pressure.",
+        "question": "What is green chemistry? Discuss how its adoption can help India's chemical and pharmaceutical industries reconcile growth with environmental protection. (150 words)",
+        "keywords": [
+          "green chemistry",
+          "atom economy",
+          "mechanochemistry",
+          "nitrate reduction",
+          "circular economy"
+        ]
+      },
       {
         "date": "2026-12-22",
         "paper": "GS III · Science & Technology / Environment",
@@ -39,13 +90,42 @@
         ],
         "fact": "Urea, CO(NH2)2, is industrially produced by reacting ammonia with carbon dioxide, making fertiliser plants one of the oldest users of captured CO2.",
         "question": "What is carbon capture, utilisation and storage? Discuss its potential and limitations for decarbonising India's hard-to-abate sectors. (250 words)",
-        "keywords": ["CCUS", "direct air capture", "amine scrubbing", "net zero 2070", "hard-to-abate sectors", "carbon market"]
+        "keywords": [
+          "CCUS",
+          "direct air capture",
+          "amine scrubbing",
+          "net zero 2070",
+          "hard-to-abate sectors",
+          "carbon market"
+        ]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "date": "2026-12-23",
+        "paper": "GS II · Health / GS III · Biotechnology",
+        "topic": "CAR-T cell therapy: frontier cancer treatment and the affordability question",
+        "summary": "The US FDA's accelerated approval of another BCMA-targeted CAR-T for multiple myeloma shows how fast cell therapy is moving. India's own low-cost CAR-T shows a path to wider access.",
+        "points": [
+          "CAR-T: a patient's T-cells are genetically engineered to carry a chimeric antigen receptor that recognises a tumour antigen (e.g., CD19, BCMA), then re-infused.",
+          "Main risks: cytokine release syndrome and neurotoxicity; treatment needs specialised centres.",
+          "Accelerated approval relies on surrogate endpoints (like response rates) and requires confirmatory trials.",
+          "Western list prices run into hundreds of thousands of dollars; Indian development has sharply cut costs.",
+          "Regulation in India: New Drugs and Clinical Trials Rules, 2019 and CDSCO; gene therapy also guided by ICMR guidelines."
+        ],
+        "fact": "NexCAR19, India's first indigenously developed CAR-T therapy (ImmunoACT, incubated at IIT Bombay, with Tata Memorial Centre), was approved by CDSCO in October 2023.",
+        "question": "Explain CAR-T cell therapy. How can India make advanced cell and gene therapies affordable and accessible? (150 words)",
+        "keywords": [
+          "CAR-T",
+          "NexCAR19",
+          "BCMA",
+          "accelerated approval",
+          "cell therapy"
+        ]
+      },
       {
         "date": "2026-12-22",
         "paper": "GS II · Health / GS III · Science & Technology",
@@ -61,13 +141,42 @@
         ],
         "fact": "Amylin is a peptide hormone secreted along with insulin by the beta cells of the pancreas.",
         "question": "Obesity is emerging as a major public health challenge in India. Can pharmaceutical solutions substitute for preventive strategies? Discuss. (150 words)",
-        "keywords": ["GLP-1", "amylin", "NFHS-5", "NP-NCD", "Eat Right India", "pharmacovigilance"]
+        "keywords": [
+          "GLP-1",
+          "amylin",
+          "NFHS-5",
+          "NP-NCD",
+          "Eat Right India",
+          "pharmacovigilance"
+        ]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "date": "2026-12-23",
+        "paper": "GS II · Polity & Governance",
+        "topic": "Parliament and foreign policy: treaty-making powers and legislative oversight",
+        "summary": "The External Affairs Minister's statements in both Houses on new trade agreements highlight how India's treaty-making is an executive function, with Parliament's role mostly after the fact. This raises questions about oversight of deals with wide economic impact.",
+        "points": [
+          "Treaty-making flows from the Union's executive power (Article 73) read with Union List entries on foreign affairs and treaties (Entries 10 and 14).",
+          "Article 253 lets Parliament make laws to implement treaties even on State List subjects.",
+          "No constitutional requirement of parliamentary ratification, unlike the US Senate's role.",
+          "Oversight tools: ministerial statements, questions, debates and the Standing Committee on External Affairs.",
+          "Reform ideas: consultation with states on trade deals affecting agriculture and MSMEs; tabling FTA impact assessments."
+        ],
+        "fact": "Article 253 of the Constitution empowers Parliament to legislate for any part of India to implement international treaties, agreements or conventions.",
+        "question": "Treaty-making in India is an executive prerogative. Should Parliament have a greater role in approving trade agreements? Discuss. (250 words)",
+        "keywords": [
+          "Article 253",
+          "Article 73",
+          "treaty-making",
+          "parliamentary oversight",
+          "FTA"
+        ]
+      },
       {
         "date": "2026-12-22",
         "paper": "GS I · Art & Culture / GS II · Governance",
@@ -83,13 +192,42 @@
         ],
         "fact": "Under the AMASR Act as amended in 2010, the 'prohibited area' extends 100 metres from a protected monument, and the 'regulated area' a further 200 metres beyond it.",
         "question": "Examine the role of the Archaeological Survey of India in heritage conservation. What institutional reforms are needed to make it more effective? (150 words)",
-        "keywords": ["ASI", "AMASR Act 1958", "Article 49", "National Monuments Authority", "Keeladi", "heritage conservation"]
+        "keywords": [
+          "ASI",
+          "AMASR Act 1958",
+          "Article 49",
+          "National Monuments Authority",
+          "Keeladi",
+          "heritage conservation"
+        ]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "date": "2026-12-23",
+        "paper": "GS II · International Relations",
+        "topic": "India's new-generation trade deals and strategic autonomy",
+        "summary": "Briefing Parliament, the External Affairs Minister presented the EU FTA, Canada CEPA talks and an interim US deal as proof India can deepen ties without choosing sides. The episode is a live example of multi-alignment in trade diplomacy.",
+        "points": [
+          "Strategic autonomy: freedom to pursue national interest across partners rather than joining blocs.",
+          "Trade pivot: after leaving RCEP talks in 2019, India signed deals with UAE (CEPA, 2022), Australia (ECTA, 2022) and EFTA (TEPA, 2024).",
+          "New-generation FTAs go beyond tariffs: services, mobility, investment, IPR, sustainability and digital trade.",
+          "Risks: carbon border taxes, standards-based barriers, and pressure on sensitive sectors like dairy and agriculture.",
+          "Gains: supply-chain diversification, market access for labour-intensive exports, and leverage in a fragmented trade order."
+        ],
+        "fact": "India and the four-nation EFTA bloc (Switzerland, Norway, Iceland, Liechtenstein) signed the Trade and Economic Partnership Agreement in March 2024.",
+        "question": "\"India's recent trade agreements reflect multi-alignment rather than alignment.\" Analyse in the context of a fragmenting global trade order. (250 words)",
+        "keywords": [
+          "strategic autonomy",
+          "multi-alignment",
+          "FTA",
+          "CEPA",
+          "supply chains"
+        ]
+      },
       {
         "date": "2026-12-22",
         "paper": "GS II · International Relations / GS III · Economy",
@@ -105,13 +243,42 @@
         ],
         "fact": "The value of the SDR is based on a basket of five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
         "question": "Critically evaluate the role of IMF conditionality in resolving balance-of-payments crises. What lessons does India's 1991 experience offer? (250 words)",
-        "keywords": ["IMF", "Extended Fund Facility", "conditionality", "SDR", "balance of payments", "1991 crisis"]
+        "keywords": [
+          "IMF",
+          "Extended Fund Facility",
+          "conditionality",
+          "SDR",
+          "balance of payments",
+          "1991 crisis"
+        ]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "items": [
+      {
+        "date": "2026-12-23",
+        "paper": "GS IV · Emotional Intelligence",
+        "topic": "Counterfactual thinking, rumination and emotional resilience",
+        "summary": "A new study links vivid 'what if' thoughts to the severity of trauma symptoms. For administrators who face crises and losses, managing such thinking is a core part of emotional intelligence.",
+        "points": [
+          "Counterfactual thinking imagines alternatives to past events; 'upward' counterfactuals (how it could have been better) can fuel regret and self-blame.",
+          "Used constructively, counterfactuals aid learning (after-action reviews); used repetitively, they become rumination.",
+          "Emotional intelligence components (Goleman): self-awareness, self-regulation, motivation, empathy, social skills.",
+          "Civil servants exposed to disasters and violence face secondary trauma; peer support and counselling build resilience.",
+          "Ethical link: compassion towards victims means avoiding blame-shifting language that worsens self-blame."
+        ],
+        "fact": "The term 'emotional intelligence' was formalised by Peter Salovey and John Mayer in 1990 and popularised by Daniel Goleman's 1995 book.",
+        "question": "How can emotional intelligence help a civil servant cope with stress and trauma in crisis situations? Illustrate with examples. (150 words)",
+        "keywords": [
+          "counterfactual thinking",
+          "rumination",
+          "resilience",
+          "emotional intelligence",
+          "secondary trauma"
+        ]
+      },
       {
         "date": "2026-12-22",
         "paper": "GS IV · Attitude & Aptitude",
@@ -127,7 +294,14 @@
         ],
         "fact": "Anchoring bias, the tendency to rely heavily on the first piece of information encountered, was described by Amos Tversky and Daniel Kahneman in 1974.",
         "question": "'Objectivity in administration is less a natural trait than a disciplined practice.' Discuss with reference to cognitive biases. (150 words)",
-        "keywords": ["cognitive bias", "anchoring", "framing", "objectivity", "impartiality", "emotional intelligence"]
+        "keywords": [
+          "cognitive bias",
+          "anchoring",
+          "framing",
+          "objectivity",
+          "impartiality",
+          "emotional intelligence"
+        ]
       }
     ]
   }

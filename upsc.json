@@ -1,6 +1,327 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "days": [
+    {
+      "date": "2026-12-23",
+      "papers": {
+        "gs1": {
+          "label": "GS I",
+          "area": "Art & Culture / Ancient History",
+          "topic": "Brahmi to early Telugu: what new rock inscriptions reveal about the early Deccan",
+          "why": "The ASI has found two rock inscriptions in Hyderabad, one in Brahmi naming a Buddhist vihara and one in early Telugu. Epigraphy is the backbone of ancient Indian history and a frequent prelims theme.",
+          "news": [
+            {
+              "title": "ASI discovers two ancient inscriptions on rocks in Hyderabad",
+              "source": "Deccan Chronicle",
+              "date": "2026-12-18",
+              "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asi-discovers-two-ancient-inscriptions-on-rocks-in-hyderabad-2015333"
+            }
+          ],
+          "points": [
+            "Inscriptions are primary sources: they give dates, dynasties, donations, land grants and the spread of religions and languages.",
+            "Brahmi is the parent of most South and Southeast Asian scripts; James Prinsep deciphered it in 1837 using Ashokan inscriptions.",
+            "The Krishna–Godavari region was a major Buddhist zone under the Satavahanas and Ikshvakus (Amaravati, Nagarjunakonda, Phanigiri).",
+            "Buddhist viharas often relied on royal and mercantile patronage, linking religion with trade routes.",
+            "The shift from Prakrit/Brahmi records to regional-language inscriptions marks the rise of vernacular literary cultures in the early medieval period.",
+            "ASI's Epigraphy Branch (Mysuru) documents and publishes inscriptions; much material remains unread, a key heritage gap."
+          ],
+          "facts": [
+            "Telugu was granted classical language status in 2008, along with Kannada.",
+            "Ashoka's inscriptions were mostly in Prakrit using Brahmi, but Kharosthi was used in the north-west and Greek/Aramaic in Afghanistan."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "\"Inscriptions are the most reliable source for reconstructing early Indian history.\" Discuss with examples from the Deccan.",
+              "hints": [
+                "Ashokan edicts, Nasik and Hathigumpha inscriptions",
+                "Dating, dynasties, land grants, guilds",
+                "Limits: royal bias, fragmentary record",
+                "Need for digitisation and decipherment"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Who first deciphered the Brahmi script? (a) Alexander Cunningham (b) James Prinsep (c) William Jones (d) John Marshall",
+              "hints": [
+                "Answer: (b) James Prinsep, in 1837, using Ashokan inscriptions."
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Trace the spread of Buddhism in the Andhra region and evaluate its contribution to Indian art and architecture.",
+              "hints": [
+                "Satavahana and Ikshvaku patronage",
+                "Amaravati school of art",
+                "Nagarjunakonda and Acharya Nagarjuna",
+                "Trade links with Southeast Asia"
+              ]
+            }
+          ],
+          "keywords": [
+            "epigraphy",
+            "Brahmi",
+            "Satavahanas",
+            "Amaravati school",
+            "classical language"
+          ]
+        },
+        "gs2": {
+          "label": "GS II",
+          "area": "Governance / Health & Human Resources",
+          "topic": "Expanding postgraduate medical seats: fixing India's specialist shortage",
+          "why": "The Centre has cleared a further phase of its scheme to add 5,000 postgraduate medical seats in government colleges. The specialist gap in district hospitals is central to questions on health governance and federalism.",
+          "news": [
+            {
+              "title": "Union Cabinet approves 5,000 more postgraduate medical seats nationwide",
+              "source": "NewsBytes",
+              "date": "2026-12-23",
+              "url": "https://www.newsbytesapp.com/news/india/union-cabinet-approves-5000-more-postgraduate-medical-seats-nationwide/tldr"
+            }
+          ],
+          "points": [
+            "Bottleneck: MBBS seats have grown faster than PG seats, leaving many graduates competing for scarce specialist training.",
+            "Specialist shortfall is acute at Community Health Centres in rural areas, as Rural Health Statistics reports repeatedly show.",
+            "The National Medical Commission (NMC Act, 2019) replaced the Medical Council of India to regulate medical education.",
+            "Centrally sponsored schemes upgrade district hospitals into medical colleges, with higher central share for NE and hill states.",
+            "Concerns: faculty shortages, uneven regional spread, quality of training and retention of doctors in rural service.",
+            "Complementary steps: DNB courses in district hospitals, bonds for rural service, and better pay and housing for rural postings."
+          ],
+          "facts": [
+            "The National Medical Commission Act, 2019 replaced the Indian Medical Council Act, 1956.",
+            "Health is a State List subject (Entry 6), while medical education falls under the Concurrent List (Entry 25)."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "Expanding medical seats alone will not fix India's rural health gap. Discuss the structural reforms needed to ensure specialists serve where they are most needed.",
+              "hints": [
+                "Distribution vs number problem",
+                "Faculty and infrastructure",
+                "Incentives, bonds, career paths",
+                "Role of states and NMC"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Evaluate the role of the National Medical Commission in improving the quality and accessibility of medical education in India.",
+              "hints": [
+                "Why MCI was replaced",
+                "NEXT, ratings and assessment",
+                "Fee regulation in private colleges",
+                "Concerns over centralisation"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Under the Seventh Schedule, 'Education, including medical education' falls in which list? (a) Union (b) State (c) Concurrent (d) Residuary",
+              "hints": [
+                "Answer: (c) Concurrent List, Entry 25, moved there by the 42nd Amendment, 1976."
+              ]
+            }
+          ],
+          "keywords": [
+            "NMC",
+            "PG medical seats",
+            "specialist shortage",
+            "district hospitals",
+            "cooperative federalism"
+          ]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Internal Security / Economy",
+          "topic": "The ₹92.5 crore Bank of Maharashtra cyber fraud and cyber resilience in banking",
+          "why": "Attackers reportedly broke into a public sector bank's corporate payment system and moved about ₹92.5 crore in 1,113 transfers, mostly from a state government scheme account. It shows cyber threats to critical financial infrastructure, a core GS III topic.",
+          "news": [
+            {
+              "title": "Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud",
+              "source": "All India Radio",
+              "date": "2026-12-20",
+              "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
+            },
+            {
+              "title": "Pune cyber fraud: how hackers bypassed banking safeguards",
+              "source": "Deccan Herald",
+              "date": "2026-12-20",
+              "url": "https://www.deccanherald.com/india/maharashtra/pune-cyber-fraud-how-hackers-bypassed-banking-safeguards-to-siphon-off-rs-9254-crore-4262601"
+            }
+          ],
+          "points": [
+            "Attack pattern: compromised admin access and bypassed 'maker-checker' controls, so the same actor could start and approve payments.",
+            "Money is quickly split across many 'mule' accounts in other banks, so rapid freezing via coordinated systems is vital.",
+            "Framework: CERT-In under Section 70B of the IT Act, 2000; RBI's Cyber Security Framework for banks (2016); NCIIPC for critical infrastructure.",
+            "Indian Cyber Crime Coordination Centre (I4C, MHA) runs the 1930 helpline and the national cybercrime reporting portal.",
+            "Governance gaps: legacy systems, outsourced vendors, weak board-level IT oversight and poor privileged-access management.",
+            "Way forward: zero-trust design, regular red-team audits, real-time anomaly detection, and accountability of boards and IT heads."
+          ],
+          "facts": [
+            "CERT-In's April 2022 directions require organisations to report specified cyber incidents within 6 hours of noticing them.",
+            "The Digital Personal Data Protection Act, 2023 requires data fiduciaries to take reasonable security safeguards against breaches."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "Cyber attacks on banks are now a threat to financial stability. Analyse the vulnerabilities of India's banking system and suggest measures to build cyber resilience.",
+              "hints": [
+                "Digital payments growth and attack surface",
+                "Insider/privileged access risks",
+                "CERT-In, RBI, NCIIPC, I4C roles",
+                "Zero trust, audits, board accountability"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Discuss the role of the Indian Cyber Crime Coordination Centre (I4C) in tackling financial cyber fraud.",
+              "hints": [
+                "1930 helpline and reporting portal",
+                "Fund freezing via Citizen Financial Cyber Fraud Reporting system",
+                "Mule account tracking",
+                "Centre–state coordination"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "CERT-In derives its statutory role from which law? (a) Indian Telegraph Act (b) IT Act, 2000 (c) DPDP Act, 2023 (d) Banking Regulation Act",
+              "hints": [
+                "Answer: (b) Section 70B of the Information Technology Act, 2000 designates CERT-In as the national agency for incident response."
+              ]
+            }
+          ],
+          "keywords": [
+            "cyber resilience",
+            "CERT-In",
+            "I4C",
+            "maker-checker",
+            "critical information infrastructure"
+          ]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics in public institutions",
+          "topic": "Disclose now or recover first? Transparency after a cyber breach",
+          "why": "When a public sector bank is hacked, officials face pressure to delay or downplay disclosure while funds are traced. The tension between transparency, institutional reputation and investigation needs is a classic ethics question.",
+          "news": [
+            {
+              "title": "₹92 crore siphoned off from Bank of Maharashtra by cybercriminals",
+              "source": "Outlook Business",
+              "date": "2026-12-20",
+              "url": "https://www.outlookbusiness.com/corporate/92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals-bcci-state-scheme-accounts-hit"
+            }
+          ],
+          "points": [
+            "Values in conflict: transparency and accountability vs institutional reputation and investigation secrecy.",
+            "Duty of candour to customers, regulators and investors is also a legal duty (CERT-In reporting, stock exchange disclosure).",
+            "Delay can let attackers move money further and erodes public trust when the breach later comes out.",
+            "Kantian view: hiding facts treats depositors as means; utilitarian view: early disclosure limits wider harm.",
+            "Best practice: immediate reporting to regulators, measured public disclosure that does not compromise investigation, and clear ownership of failures."
+          ],
+          "facts": [
+            "Probity in governance (GS IV syllabus) covers information sharing, transparency, codes of conduct and citizen's charters.",
+            "The Nolan Committee's seven principles of public life include openness, accountability and honesty."
+          ],
+          "questions": [
+            {
+              "type": "Case study · 250 words",
+              "q": "You are the Chief Information Security Officer of a public sector bank. Your team detects that ₹90 crore has been transferred out of a state government account through unauthorised access. The Executive Director asks you to delay reporting to CERT-In and the regulator for two days so the bank can recover funds quietly and avoid bad press before its results. Some of your staff may have been negligent. What will you do? Identify the ethical issues, options and your course of action.",
+              "hints": [
+                "Stakeholders: depositors, state government, regulator, shareholders, staff",
+                "Options: comply with ED; report immediately; partial disclosure",
+                "Chosen: report within mandated time, coordinate with police and I4C to freeze funds, internal inquiry with fair hearing",
+                "Values: integrity, accountability, courage of conviction, fairness to staff"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "\"Transparency is not merely a legal obligation but an ethical commitment.\" Discuss in the context of public institutions handling crises.",
+              "hints": [
+                "Trust as social capital",
+                "Legal floor vs ethical ceiling",
+                "Examples: disaster updates, data breaches",
+                "RTI and proactive disclosure"
+              ]
+            }
+          ],
+          "keywords": [
+            "transparency",
+            "probity",
+            "duty of candour",
+            "institutional integrity",
+            "accountability"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "area": "Philosophical themes from the week's news",
+          "topic": "Trust, memory, humility and partnership: essay themes from this week",
+          "why": "This week's stories — a major bank cyber fraud, newly found ancient inscriptions, research on how the brain judges its own uncertainty, and India's balancing act in trade deals — suggest rich philosophical essay themes.",
+          "news": [
+            {
+              "title": "Study finds the brain knows when its sensory perceptions may be off",
+              "source": "MIT News",
+              "date": "2026-12-21",
+              "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
+            },
+            {
+              "title": "Jaishankar briefs Lok Sabha on PM Modi's four-nation visit",
+              "source": "India TV",
+              "date": "2026-12-21",
+              "url": "https://www.indiatvnews.com/news/india/jaishankar-briefs-lok-sabha-on-pm-modi-four-nation-visit-says-india-is-turning-global-challenges-into-opportunities-2026-12-21-1062459"
+            }
+          ],
+          "points": [
+            "Theme 1 — \"Trust is the invisible infrastructure of a digital society\": technology, institutions, citizens; what breaks trust and how it is rebuilt.",
+            "Theme 2 — \"Stones remember what societies forget\": heritage, identity, the ethics of reading the past without bending it to present politics.",
+            "Theme 3 — \"Friendship with all, dependence on none\": strategic autonomy as a principle for nations and for individuals.",
+            "Theme 4 — \"Doubt is not the opposite of knowledge but its guardian\": uncertainty in science, policy and personal life.",
+            "Outline approach: personal anecdote → concept → historical, social, economic, political, ethical dimensions → counter-view → synthesis."
+          ],
+          "facts": [
+            "Writing tip: open each body section with a claim, support it with one concrete Indian example and one global example, then link back to the title.",
+            "Writing tip: reserve a full paragraph for the strongest counter-argument; examiners reward balance over one-sided praise."
+          ],
+          "questions": [
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Trust is the invisible infrastructure of a digital society.",
+              "hints": [
+                "UPI and digital public infrastructure",
+                "Cyber frauds and data breaches",
+                "Institutions, regulation and citizen literacy",
+                "Trust as moral and economic capital"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Friendship with all, dependence on none.",
+              "hints": [
+                "Non-alignment to multi-alignment",
+                "Economic self-reliance vs autarky",
+                "Individual autonomy and relationships",
+                "Limits: interdependence in a globalised world"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Doubt is not the opposite of knowledge but its guardian.",
+              "hints": [
+                "Scientific method and falsifiability",
+                "Policy humility and pilots",
+                "Buddhist and Socratic traditions",
+                "Danger: doubt turned into cynicism or denial"
+              ]
+            }
+          ],
+          "keywords": [
+            "trust",
+            "heritage",
+            "strategic autonomy",
+            "epistemic humility",
+            "digital society"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "papers": {
@@ -58,7 +379,14 @@
               ]
             }
           ],
-          "keywords": ["Keeladi", "Vaigai", "Sangam age", "Tamil-Brahmi", "second urbanisation", "scientific dating"]
+          "keywords": [
+            "Keeladi",
+            "Vaigai",
+            "Sangam age",
+            "Tamil-Brahmi",
+            "second urbanisation",
+            "scientific dating"
+          ]
         },
         "gs2": {
           "label": "GS II",
@@ -120,7 +448,14 @@
               ]
             }
           ],
-          "keywords": ["India–EU FTA", "Trade and Technology Council", "CBAM", "Operation ATALANTA", "strategic partnership", "supply chains"]
+          "keywords": [
+            "India–EU FTA",
+            "Trade and Technology Council",
+            "CBAM",
+            "Operation ATALANTA",
+            "strategic partnership",
+            "supply chains"
+          ]
         },
         "gs3": {
           "label": "GS III",
@@ -182,7 +517,14 @@
               ]
             }
           ],
-          "keywords": ["mine safety", "DGMS", "methane", "Raniganj coalfield", "OSH Code 2020", "just transition"]
+          "keywords": [
+            "mine safety",
+            "DGMS",
+            "methane",
+            "Raniganj coalfield",
+            "OSH Code 2020",
+            "just transition"
+          ]
         },
         "gs4": {
           "label": "GS IV",
@@ -231,7 +573,14 @@
               ]
             }
           ],
-          "keywords": ["integrity", "public health", "regulatory capture", "Schedule M", "transparency", "courage of conviction"]
+          "keywords": [
+            "integrity",
+            "public health",
+            "regulatory capture",
+            "Schedule M",
+            "transparency",
+            "courage of conviction"
+          ]
         },
         "essay": {
           "label": "Essay",
@@ -296,7 +645,14 @@
               ]
             }
           ],
-          "keywords": ["dignity", "invisible labour", "heritage", "trust", "autonomy", "balance"]
+          "keywords": [
+            "dignity",
+            "invisible labour",
+            "heritage",
+            "trust",
+            "autonomy",
+            "balance"
+          ]
         }
       }
     }
