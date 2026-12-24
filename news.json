@@ -1,7 +1,31 @@
 {
   "philosophy": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "title": "Jason Stanley reflects on his career and the state of philosophy",
+        "summary": "In an interview for the 'What Is It Like to Be a Philosopher?' series, Toronto's Jason Stanley discusses his education, his work and where the discipline is heading.",
+        "source": "Daily Nous",
+        "date": "2026-12-21",
+        "added": "2026-12-24",
+        "url": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/"
+      },
+      {
+        "title": "APA announces its Fall 2026 prizes and fellowships",
+        "summary": "The American Philosophical Association named winners of its autumn prizes, including the Baumgardt Memorial Fellowship and the John Dewey Lectures.",
+        "source": "Daily Nous",
+        "date": "2026-12-17",
+        "added": "2026-12-24",
+        "url": "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/"
+      },
+      {
+        "title": "Will AI change the demand for university teachers?",
+        "summary": "A piece on whether AI tools will reduce the need for professors, prompted by a Rutgers dispute over whether courses must be taught by humans.",
+        "source": "Daily Nous",
+        "date": "2026-12-15",
+        "added": "2026-12-24",
+        "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"
+      },
       {
         "title": "Alvin Plantinga, leading philosopher of religion, dies at 94",
         "summary": "The Notre Dame emeritus professor shaped modern epistemology and philosophy of religion, known for the free-will defence and his account of warrant.",
@@ -19,42 +43,48 @@
         "url": "https://www.ncbcenter.org/public-policy-cms/261222"
       },
       {
-        "title": "Germany's Bundestag backs an opt-out organ donation system from 2030",
-        "summary": "Under the law, adults would be presumed donors unless they register an objection, reviving the debate on consent and bodily autonomy.",
-        "source": "National Catholic Bioethics Center",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://www.ncbcenter.org/public-policy-cms/261222"
-      },
-      {
         "title": "Biologists split over AI-generated scientific conjectures",
         "summary": "A release of hundreds of AI-produced hypotheses has divided researchers over credit, rigour and what counts as a scientific contribution.",
         "source": "MIT Technology Review",
         "date": "2026-12-21",
         "added": "2026-12-23",
         "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
-      },
-      {
-        "title": "Should medical aid in dying extend to people in prison?",
-        "summary": "An incarcerated writer argues in STAT that terminally ill prisoners facing prolonged suffering deserve access to assisted dying, raising hard questions of autonomy and coercion.",
-        "source": "STAT News",
-        "date": "2026-12-21",
-        "added": "2026-12-22",
-        "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/"
-      },
-      {
-        "title": "Queensland's assisted-dying review criticised for skipping public consultation",
-        "summary": "The state health minister released his own short review of the Voluntary Assisted Dying Act; critics say it ignores the review board chair's call for consultation.",
-        "source": "ABC News (Australia)",
-        "date": "2026-12-19",
-        "added": "2026-12-22",
-        "url": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "title": "One extra electron makes a copper framework a water-stable catalyst",
+        "summary": "A DGIST team added a single electron to some copper ions in a metal-organic framework, making the porous material stable and reusable as a catalyst even in water.",
+        "source": "Phys.org",
+        "added": "2026-12-24",
+        "url": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html"
+      },
+      {
+        "title": "Aluminium catalyst builds long chains in recyclable sulfur plastics",
+        "summary": "Researchers led by Prof. Plajer report an aluminium catalyst that grows unusually long polymer chains in sulfur-containing, recyclable plastics (Angewandte Chemie).",
+        "source": "Phys.org",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html"
+      },
+      {
+        "title": "64-alloy platinum library screened for selective hydrogenation",
+        "summary": "A JACS study built a library of 64 platinum-based multi-element alloys to find catalysts that hydrogenate one chemical group while leaving others intact.",
+        "source": "PubMed / JACS",
+        "date": "2026-12-23",
+        "added": "2026-12-24",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228753"
+      },
+      {
+        "title": "New strategy opens access to hard-to-make chiral 3D drug molecules",
+        "summary": "Scripps Research chemists report a catalytic method for building chiral three-dimensional molecules that are prized but difficult to make in drug discovery.",
+        "source": "Scripps Research",
+        "added": "2026-12-24",
+        "url": "https://www.scripps.edu/news-events/news/chiral-3d-molecules-for-drug-discovery/"
+      },
       {
         "title": "Ball milling cuts amide synthesis from up to two days to an hour",
         "summary": "Hokkaido researchers used mechanochemistry to speed up a boron-catalysed amide reaction while using far less solvent.",
@@ -70,55 +100,47 @@
         "date": "2026-12-22",
         "added": "2026-12-23",
         "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html"
-      },
-      {
-        "title": "Surplus sulfur turned into polymers at room temperature in water",
-        "summary": "An Osaka team polymerised waste sulfur from oil refining without a catalyst, pointing to greener uses for an industrial by-product.",
-        "source": "Phys.org",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html"
-      },
-      {
-        "title": "Laser light permanently tunes quantum defects in diamond",
-        "summary": "Basel researchers oxidised diamond surfaces with lasers to switch the charge state of silicon-vacancy centres used in quantum sensing.",
-        "source": "Phys.org",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html"
-      },
-      {
-        "title": "Plastic made from captured CO2 stiffens on impact and can be recycled",
-        "summary": "RIKEN chemists report in Science a material formed when amine and guanidine compounds absorb CO2, even from air; recycling locks the carbon away as calcium carbonate.",
-        "source": "EurekAlert! (RIKEN)",
-        "date": "2026-12-17",
-        "added": "2026-12-22",
-        "url": "https://www.eurekalert.org/news-releases/1155575"
-      },
-      {
-        "title": "'Forever chemicals' detected in common adhesive bandages",
-        "summary": "Notre Dame researchers found fluorine in all 38 bandages screened, and PFOA in most adhesive flaps tested in detail; absorption through wounds was not measured.",
-        "source": "EurekAlert! (University of Notre Dame)",
-        "date": "2026-12-09",
-        "added": "2026-12-22",
-        "url": "https://www.eurekalert.org/news-releases/1155271"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "title": "CDSCO tells ethics committees to clear trial protocols in 30 days",
+        "summary": "India's drug regulator asked registered ethics committees to review clinical trial and BA/BE protocols within 30 working days and to set up quality systems.",
+        "source": "Medical Dialogues",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols-185906"
+      },
+      {
+        "title": "Rare disease policy widened from 63 to 68 conditions",
+        "summary": "The Health Ministry added five conditions to the National Policy for Rare Diseases, 2021; eligible patients can get up to ₹50 lakh for treatment at Centres of Excellence.",
+        "source": "Digital Health News",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://www.digitalhealthnews.com/centre-adds-five-rare-diseases-to-national-policy-extends-financial-aid-of-up-to-inr-50-lakh"
+      },
+      {
+        "title": "Study reports deaths from infectious diseases are falling",
+        "summary": "STAT's health roundup highlights new research finding that deaths caused by infectious diseases continue to decline.",
+        "source": "STAT",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports"
+      },
+      {
+        "title": "AstraZeneca gets CDSCO nod for Datverzo in triple-negative breast cancer",
+        "summary": "AstraZeneca Pharma India received approval to import and sell datopotamab deruxtecan for some patients with advanced triple-negative breast cancer.",
+        "source": "BioSpectrum India",
+        "date": "2026-12-07",
+        "added": "2026-12-24",
+        "url": "https://www.biospectrumindia.com/news/16/28960/astrazeneca-pharma-india-receives-cdsco-approval-for-datopotamab-deruxtecan.html"
+      },
       {
         "title": "FDA grants accelerated approval to a new BCMA CAR-T for myeloma",
         "summary": "Gilead/Kite's anito-cel (Zenddmya) is cleared for relapsed or refractory multiple myeloma, with a confirmatory trial still required.",
-        "source": "PharmExec",
-        "date": "2026-12-21",
-        "added": "2026-12-23",
-        "url": "https://www.pharmexec.com/view/roundup-fda-approves-entyvio-zenddmya"
-      },
-      {
-        "title": "IV vedolizumab approved for children with Crohn's and colitis",
-        "summary": "The FDA extended Takeda's Entyvio infusion to patients aged two and above with ulcerative colitis or Crohn's disease.",
         "source": "PharmExec",
         "date": "2026-12-21",
         "added": "2026-12-23",
@@ -131,36 +153,43 @@
         "date": "2026-12-14",
         "added": "2026-12-23",
         "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-nationwide-display-of-national-narcotics-helpline-1933-at-pharmacies-185470"
-      },
-      {
-        "title": "FDA approves Novo Nordisk's semaglutide–cagrilintide obesity injection",
-        "summary": "Glemway pairs a GLP-1 drug with an amylin-pathway agent, the first approved combination of its kind; Novo plans a US launch in early January.",
-        "source": "CNBC",
-        "date": "2026-12-17",
-        "added": "2026-12-22",
-        "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html"
-      },
-      {
-        "title": "First targeted therapy approved for severe Sjögren's disease",
-        "summary": "Novartis's ianalumab (Khondaya), a B-cell-directed antibody given every four weeks, won FDA approval for adults with severe disease after two phase 3 trials.",
-        "source": "Healio",
-        "date": "2026-12-15",
-        "added": "2026-12-22",
-        "url": "https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease"
-      },
-      {
-        "title": "Risk-based drug inspections in India cross 1,400 premises",
-        "summary": "A government backgrounder says CDSCO and state regulators have inspected more than 1,400 drug-making premises since December 2022 to raise manufacturing quality.",
-        "source": "PIB",
-        "date": "2026-12-15",
-        "added": "2026-12-22",
-        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "title": "Gauhati HC quashes Foreigners Tribunal order over manufactured evidence",
+        "summary": "The High Court set aside an opinion declaring an Assam woman a foreigner, finding the tribunal recorded false statements, and sent the case back for a fresh hearing.",
+        "source": "LiveLaw",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-pulls-up-foreigners-tribunal-for-manufacturing-evidence-to-declare-woman-foreigner-563573"
+      },
+      {
+        "title": "SEBI eases FPI disclosures and halves SME IPO minimum application",
+        "summary": "SEBI's board withdrew the 2023 extra-disclosure rules for some foreign investors and cut the minimum SME IPO application from ₹2 lakh to ₹1 lakh.",
+        "source": "News On AIR",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/"
+      },
+      {
+        "title": "PM launches Charan Singh's 125th birth anniversary celebrations",
+        "summary": "On Kisan Diwas at Hapur, the Prime Minister began the celebrations and assured farmers of steady supplies of fertilisers and essentials despite the Gulf conflict.",
+        "source": "News On AIR",
+        "date": "2026-12-23",
+        "added": "2026-12-24",
+        "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
+      },
+      {
+        "title": "Foundation ceremony set for India's first Telecom Manufacturing Zone",
+        "summary": "The bhoomi poojan for the Gwalior zone, backed by ₹493 crore of central support for Phase-I, was scheduled for 24 December.",
+        "source": "Indian Masterminds",
+        "added": "2026-12-24",
+        "url": "https://indianmasterminds.com/news/gwalior-telecom-manufacturing-zone-bhoomipujan-2026-256685/"
+      },
       {
         "title": "₹92.5 crore siphoned from Bank of Maharashtra in cyber fraud",
         "summary": "Hackers made 1,113 unauthorised transfers from two institutional accounts; police say most of the money has been restored.",
@@ -176,44 +205,42 @@
         "date": "2026-12-20",
         "added": "2026-12-23",
         "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
-      },
-      {
-        "title": "Jaishankar briefs Parliament on PM's tour and three trade deals",
-        "summary": "The External Affairs Minister cited the India–EU FTA, concluded India–Canada CEPA talks and a near-final interim deal with the US.",
-        "source": "India TV",
-        "date": "2026-12-21",
-        "added": "2026-12-23",
-        "url": "https://www.indiatvnews.com/news/india/jaishankar-briefs-lok-sabha-on-pm-modi-four-nation-visit-says-india-is-turning-global-challenges-into-opportunities-2026-12-21-1062459"
-      },
-      {
-        "title": "Centre clears plan for 5,000 more postgraduate medical seats",
-        "summary": "The scheme to expand PG seats in government medical colleges runs to 2028-29, aiming to ease the specialist shortage.",
-        "source": "NewsBytes",
-        "date": "2026-12-23",
-        "added": "2026-12-23",
-        "url": "https://www.newsbytesapp.com/news/india/union-cabinet-approves-5000-more-postgraduate-medical-seats-nationwide/tldr"
-      },
-      {
-        "title": "ASI finds Brahmi and early Telugu rock inscriptions in Hyderabad",
-        "summary": "Two inscriptions dated broadly to the 3rd–7th century CE were found at Chaitanyapuri; one refers to a Buddhist vihara.",
-        "source": "Deccan Chronicle",
-        "date": "2026-12-18",
-        "added": "2026-12-23",
-        "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asi-discovers-two-ancient-inscriptions-on-rocks-in-hyderabad-2015333"
-      },
-      {
-        "title": "Manipur plans firm operations after 153 KCP cadres surrender",
-        "summary": "The state DGP said forces will act against militants still engaged in violence, after 153 cadres of three KCP factions surrendered with 122 firearms.",
-        "source": "ThePrint (PTI)",
-        "date": "2026-12-22",
-        "added": "2026-12-22",
-        "url": "https://theprint.in/india/security-forces-to-launch-intense-operations-against-militants-in-manipur-dgp/3133350/"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "title": "Israel's new government weighs four-month deadline for Hamas to disarm",
+        "summary": "Reports say PM Gadi Eisenkot's government is considering a four-month window for Hamas to give up weapons, with renewed military action if it refuses.",
+        "source": "Al Jazeera",
+        "date": "2026-12-20",
+        "added": "2026-12-24",
+        "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+      },
+      {
+        "title": "Russia confirms ceasefire over Christmas and New Year",
+        "summary": "Moscow's defence ministry confirmed holiday ceasefires in the war with Ukraine; earlier truces have repeatedly broken down on the front lines.",
+        "source": "Kyiv Independent (via Yahoo News)",
+        "added": "2026-12-24",
+        "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-russia-confirms-185411633.html"
+      },
+      {
+        "title": "Zelensky holds first call with Israeli PM Eisenkot",
+        "summary": "Ukraine's president described a good first conversation with Israel's new prime minister and invited him to visit Ukraine.",
+        "source": "Kyiv Independent",
+        "added": "2026-12-24",
+        "url": "https://kyivindependent.com/zelensky-holds-first-talk-with-israels-new-pm-invites-him-to-ukraine/"
+      },
+      {
+        "title": "Indo-German Summit in Gurugram looks to the India–EU trade deal",
+        "summary": "Speakers focused on how the India–EU FTA could open doors in education, healthcare, skills and investment, including job pathways in Germany.",
+        "source": "Devdiscourse (ANI)",
+        "date": "2026-12-22",
+        "added": "2026-12-24",
+        "url": "https://www.devdiscourse.com/article/international/4024694-indo-german-summit-2026-india-europe-fta-opens-new-doors-for-education-healthcare-and-investment"
+      },
       {
         "title": "Trump and Israel's new PM Gadi Eisenkot hold first talks in Florida",
         "summary": "The Mar-a-Lago meeting on December 22 was set to cover Iran, Gaza, Syria and Lebanon after Eisenkot succeeded Netanyahu.",
@@ -229,43 +256,36 @@
         "date": "2026-12-20",
         "added": "2026-12-23",
         "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
-      },
-      {
-        "title": "Death toll from Peruvian Andes mudslide rises to 21",
-        "summary": "Heavy rain triggered the slide in Huancavelica; Peru remains under a nationwide emergency linked to El Niño conditions.",
-        "source": "Al Jazeera",
-        "date": "2026-12-19",
-        "added": "2026-12-23",
-        "url": "https://aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
-      },
-      {
-        "title": "IMF board due to weigh $1.6 billion tranche for Ukraine",
-        "summary": "The IMF Executive Board was reported to meet on 22 December on a disbursement under Ukraine's $8.1 billion Extended Fund Facility.",
-        "source": "Kyiv Independent",
-        "added": "2026-12-22",
-        "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/"
-      },
-      {
-        "title": "India and the EU formally sign their free trade agreement",
-        "summary": "Trade chiefs signed the pact almost two decades after talks began in 2007; the two sides also upgraded their Trade and Technology Council.",
-        "source": "ThePrint",
-        "date": "2026-12-16",
-        "added": "2026-12-22",
-        "url": "https://theprint.in/diplomacy/mother-of-all-deals-signed-india-eu-seal-free-trade-agreement/3128699/"
-      },
-      {
-        "title": "South Sudan hunger deepens as famine risk looms in five counties",
-        "summary": "A UN-backed analysis projects a record 8.7 million people in high acute food insecurity in the 2027 lean season; a famine review is examining Nyirol County.",
-        "source": "Al Jazeera",
-        "date": "2026-12-15",
-        "added": "2026-12-22",
-        "url": "https://aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "title": "MIT study may explain how adult brains learn new things quickly",
+        "summary": "MIT scientists report a rapid form of synaptic plasticity in the adult neocortex, published in Nature, that could underlie fast learning in adults.",
+        "source": "MIT News",
+        "date": "2026-12-23",
+        "added": "2026-12-24",
+        "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+      },
+      {
+        "title": "Depression appears to speed up brain ageing",
+        "summary": "An imaging study of nearly 1,300 people across 11 sites links depression to signs of accelerated brain ageing.",
+        "source": "U.S. News / HealthDay",
+        "date": "2026-12-21",
+        "added": "2026-12-24",
+        "url": "https://www.usnews.com/news/health-news/articles/2026-12-21/depression-appears-to-speed-up-brain-aging-study-finds"
+      },
+      {
+        "title": "Boosting one protein helps the brain clear Alzheimer's plaques",
+        "summary": "Researchers report that raising levels of a single protein helped the brain's own cells clear amyloid plaques linked to Alzheimer's disease.",
+        "source": "ScienceDaily",
+        "date": "2026-12-21",
+        "added": "2026-12-24",
+        "url": "https://sciencedaily.com/releases/2026/12/261221073127.htm"
+      },
       {
         "title": "The brain tracks how uncertain its own hearing is, MIT study finds",
         "summary": "Researchers show the brain estimates the reliability of its perceptions when sounds are hard to make out (Nature Human Behaviour).",
@@ -289,30 +309,6 @@
         "date": "2026-12-19",
         "added": "2026-12-23",
         "url": "https://www.psypost.org/vivid-what-if-thoughts-may-contribute-to-posttraumatic-stress-reactions-study-finds/"
-      },
-      {
-        "title": "Gene therapy shows promise for a rare neurodevelopmental disorder",
-        "summary": "MIT scientists restoring the SHANK3 gene improved social behaviour and brain function in animal models of Phelan-McDermid syndrome; human testing has begun.",
-        "source": "MIT News",
-        "date": "2026-12-17",
-        "added": "2026-12-22",
-        "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217"
-      },
-      {
-        "title": "Whole-brain map of 25,000 neurons reveals hidden wiring rules",
-        "summary": "A Nature study traced more than 25,000 individual neurons across the mouse brain, giving a detailed blueprint of how brain regions connect.",
-        "source": "NIH",
-        "date": "2026-12-16",
-        "added": "2026-12-22",
-        "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
-      },
-      {
-        "title": "Why the same sensation can feel different seconds apart",
-        "summary": "Neurons blend what we sense now with what we just experienced, which may explain why an identical stimulus feels different moments later.",
-        "source": "PsyPost",
-        "date": "2026-12-02",
-        "added": "2026-12-22",
-        "url": "https://www.psypost.org/two-identical-sensations-can-feel-different-seconds-apart-and-neuroscientists-found-a-clue-to-why/"
       }
     ]
   }

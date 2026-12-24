@@ -1,6 +1,726 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "subjects": {
+        "history": {
+          "label": "History",
+          "paper": "GS I · History",
+          "topic": "Chaudhary Charan Singh and land reforms in post-independence India",
+          "why": "On Kisan Diwas (23 December), the Prime Minister launched the 125th birth anniversary celebrations of former PM Chaudhary Charan Singh at Hapur, Uttar Pradesh. His role in abolishing zamindari and shaping peasant politics is core post-independence history.",
+          "news": [
+            {
+              "title": "PM inaugurates 125th birth anniversary celebrations of Chaudhary Charan Singh in Hapur",
+              "source": "News On AIR",
+              "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
+            },
+            {
+              "title": "PM to mark National Farmers' Day at Hapur",
+              "source": "UNI",
+              "url": "https://www.uniindia.com/north-india/pm-modi-national-farmers-day/286436"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Chaudhary Charan Singh, consider the following statements:\n1. National Farmers' Day is observed on his birth anniversary, 23 December.\n2. He was a key architect of the Uttar Pradesh Zamindari Abolition and Land Reforms Act, 1950.\n3. He headed the first non-Congress government at the Centre.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Kisan Diwas is marked on Charan Singh's birth anniversary, and as UP's revenue minister he drove the 1950 zamindari abolition law. The first non-Congress government at the Centre was led by Morarji Desai (1977); Charan Singh was PM later, in 1979–80, so statement 3 is wrong."
+          },
+          "mains": {
+            "q": "Evaluate the achievements and limitations of land reforms in India after independence.",
+            "words": 250,
+            "intro": "Land reforms aimed to end exploitative intermediaries, give tenants security and spread land ownership; they succeeded in some areas and fell short in others.",
+            "body": [
+              "Zamindari abolition (e.g., UP Zamindari Abolition and Land Reforms Act, 1950) largely ended intermediaries across states by the late 1950s and brought cultivators into direct contact with the State.",
+              "Tenancy reform gave security of tenure and fair rent in some states, notably Operation Barga in West Bengal (1978) and reforms in Kerala, but oral and concealed tenancy continued elsewhere.",
+              "Ceiling laws produced little surplus land because of benami transfers, exemptions and delays; much declared surplus land was never distributed.",
+              "Consolidation of holdings worked well in Punjab, Haryana and western UP (UP Consolidation of Holdings Act, 1953) and helped the Green Revolution.",
+              "The First Amendment (1951) created the Ninth Schedule to protect land laws from court challenges; in I.R. Coelho (2007) the Supreme Court held that laws added after 24 April 1973 can be tested against the basic structure.",
+              "Current agenda: digitised land records (DILRMP), SVAMITVA property cards (2020) and NITI Aayog's Model Agricultural Land Leasing Act (2016)."
+            ],
+            "conclusion": "Land reform is unfinished business: clear titles, legal tenancy and women's land rights can make the farmer-centred vision of leaders like Charan Singh a reality."
+          },
+          "keywords": [
+            "Charan Singh",
+            "zamindari abolition",
+            "land ceiling",
+            "tenancy reform",
+            "Ninth Schedule"
+          ]
+        },
+        "culture": {
+          "label": "Art & Culture",
+          "paper": "GS I · Art & Culture",
+          "topic": "Carnatic music and the Music Academy's centenary season",
+          "why": "The Music Academy, Madras is holding its 100th annual conference and concerts this December–January, and veena exponent Jayanthi Kumaresh has been chosen for the 2026 Sangita Kalanidhi. Chennai's December season is a living example of how institutions sustain classical traditions.",
+          "news": [
+            {
+              "title": "100th Annual Concerts 2026",
+              "source": "The Music Academy, Madras",
+              "url": "https://musicacademymadras.in/?p=5864"
+            },
+            {
+              "title": "Veena player Jayanthi Kumaresh to receive Music Academy's Sangita Kalanidhi award",
+              "source": "ThePrint",
+              "url": "https://theprint.in/india/veena-player-jayanthi-kumaresh-to-receive-music-academys-sangita-kalanidhi-award/2879705"
+            }
+          ],
+          "mcq": {
+            "q": "Which of the following composers are counted among the 'Trinity' of Carnatic music?\n1. Tyagaraja\n2. Purandara Dasa\n3. Muthuswami Dikshitar\n4. Syama Sastri\nSelect the correct answer:",
+            "options": [
+              "1 and 2 only",
+              "1, 2 and 3 only",
+              "1, 3 and 4 only",
+              "1, 2, 3 and 4"
+            ],
+            "answer": 2,
+            "explain": "The Trinity — Tyagaraja, Muthuswami Dikshitar and Syama Sastri — lived in the 18th–19th centuries. Purandara Dasa (16th century) is revered as the 'Pitamaha' (grandfather) of Carnatic music, not a member of the Trinity."
+          },
+          "mains": {
+            "q": "Hindustani and Carnatic music share common roots but evolved differently. Discuss.",
+            "words": 150,
+            "intro": "Both systems grow from the same ancient base of raga and tala, but from about the 13th–14th centuries they took separate paths.",
+            "body": [
+              "Shared roots: Bharata's Natya Shastra and Sarngadeva's Sangita Ratnakara (13th century) describe the common theory of raga, tala and instruments.",
+              "Hindustani music absorbed Persian and court influences; Bhatkhande's ten-thaat system classifies ragas, and gharanas preserve styles of dhrupad, khayal and thumri.",
+              "Carnatic music organises ragas in the 72-melakarta scheme associated with Venkatamakhin's Chaturdandi Prakashika (17th century) and centres on composed kritis.",
+              "Instruments differ: sitar, sarod, sarangi and tabla in the north; veena, mridangam, ghatam and violin in the south.",
+              "Institutions such as the Music Academy (founded 1928) and Chennai's December season keep patronage, scholarship and audiences alive."
+            ],
+            "conclusion": "Their differences enrich a single heritage; supporting gurus, archives and young audiences will keep both traditions vibrant."
+          },
+          "keywords": [
+            "Carnatic music",
+            "Trinity",
+            "Sangita Kalanidhi",
+            "melakarta",
+            "Music Academy"
+          ]
+        },
+        "geography": {
+          "label": "Geography",
+          "paper": "GS I · Geography & disasters",
+          "topic": "Maritime chokepoints and India's energy and fertiliser security",
+          "why": "On 23 December the Prime Minister assured farmers that fertilisers and essential commodities would stay available despite the Gulf conflict. India's reliance on crude oil, LNG and fertilisers shipped from the Gulf makes chokepoints such as the Strait of Hormuz an important geography topic.",
+          "news": [
+            {
+              "title": "PM inaugurates 125th birth anniversary celebrations of Chaudhary Charan Singh in Hapur",
+              "source": "News On AIR",
+              "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
+            },
+            {
+              "title": "West Asia conflict raises concerns over urea supply in India",
+              "source": "Mongabay India",
+              "url": "https://india.mongabay.com/2026/03/west-asia-conflict-raises-concerns-over-urea-supply-in-india/"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following pairs:\nStrait — Water bodies it connects\n1. Strait of Hormuz — Persian Gulf and Gulf of Oman\n2. Bab-el-Mandeb — Red Sea and Gulf of Aden\n3. Strait of Malacca — Andaman Sea and South China Sea\nHow many of the pairs given above are correctly matched?",
+            "options": [
+              "All three",
+              "Only two",
+              "Only one",
+              "None"
+            ],
+            "answer": 0,
+            "explain": "Hormuz links the Persian Gulf to the Gulf of Oman, Bab-el-Mandeb links the Red Sea to the Gulf of Aden, and Malacca links the Andaman Sea (Indian Ocean) to the South China Sea. All three pairs are correct."
+          },
+          "mains": {
+            "q": "What are maritime chokepoints? Discuss their significance for India's energy and food security in the light of recent disruptions in West Asia.",
+            "words": 250,
+            "intro": "Chokepoints are narrow sea passages through which a large share of world trade must pass; any disruption there quickly raises prices and threatens supplies.",
+            "body": [
+              "The Strait of Hormuz, between Iran and Oman's Musandam peninsula, carries about a fifth of global oil consumption and much of the Gulf's LNG.",
+              "India imports most of its crude oil and a large share of its LNG, urea and DAP from the Gulf, so disruption affects fuel prices, fertiliser output and sowing.",
+              "Other chokepoints for India: Bab-el-Mandeb and the Suez Canal (Europe trade) and Malacca (East Asia trade and energy).",
+              "Buffers: strategic petroleum reserves at Visakhapatnam, Mangaluru and Padur; diversified crude sources; long-term fertiliser contracts and nano-fertilisers.",
+              "Security: the Indian Navy's Operation Sankalp (since 2019) escorts Indian-flagged ships in the Gulf region.",
+              "Alternative routes: International North–South Transport Corridor, Chabahar port and the proposed India–Middle East–Europe Economic Corridor (IMEC)."
+            ],
+            "conclusion": "Geography cannot be changed, but dependence can be reduced through diversification, reserves, domestic production and a strong maritime presence."
+          },
+          "keywords": [
+            "Strait of Hormuz",
+            "chokepoints",
+            "energy security",
+            "fertiliser imports",
+            "strategic petroleum reserves"
+          ]
+        },
+        "society": {
+          "label": "Indian Society",
+          "paper": "GS I · Indian Society",
+          "topic": "Women's sport and changing gender norms in India",
+          "why": "India's women completed a 3–0 ODI series sweep over South Africa on 23 December, with Smriti Mandhana equalling Meg Lanning's record for the most women's ODI centuries; the women's hockey team won a record fourth Asian Champions Trophy in November. Women's sporting success reflects and drives social change.",
+          "news": [
+            {
+              "title": "India beat South Africa by 154 runs to sweep ODI series 3-0",
+              "source": "News On AIR",
+              "url": "https://newsonair.gov.in/india-wins-3-match-odi-series-against-south-africa-3-0/"
+            },
+            {
+              "title": "India clinch record fourth Women's Asian Champions Trophy crown",
+              "source": "Outlook India",
+              "url": "https://www.outlookindia.com/sports/hockey/india-vs-china-womens-asian-champions-trophy-2026-final-match-report"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to sport in India, consider the following statements:\n1. 'Sports' is an entry in the State List of the Seventh Schedule.\n2. The Target Olympic Podium Scheme (TOPS) is run by the Ministry of Youth Affairs and Sports.\n3. Khelo India is a central sector scheme of the Ministry of Youth Affairs and Sports.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "Sports falls under Entry 33 of the State List. TOPS (launched 2014) and Khelo India are both schemes of the Ministry of Youth Affairs and Sports, so all three statements are correct."
+          },
+          "mains": {
+            "q": "Women's achievements in sport are both a product and a driver of social change in India. Discuss.",
+            "words": 150,
+            "intro": "From cricket grounds to hockey pitches, Indian women's sporting success shows changing family attitudes and, in turn, inspires girls to break stereotypes.",
+            "body": [
+              "Product of change: rising female education, family support and role models such as Mary Kom, Mithali Raj and P.V. Sindhu.",
+              "Policy support: Khelo India, TOPS, the Women's Premier League (from 2023) and BCCI's 2022 decision on equal match fees for centrally contracted women players.",
+              "Driver of change: India's 2025 Women's ODI World Cup win and recent series wins have drawn huge audiences, sponsors and girls into academies.",
+              "Barriers remain: early dropout at puberty, safety and harassment concerns in some federations, poor rural facilities and unequal media coverage.",
+              "Way forward: POSH Act compliance in federations, more women coaches and administrators, and school-level sport for girls."
+            ],
+            "conclusion": "When girls play freely, society learns that ability has no gender; sustained investment can turn medals into lasting norm change."
+          },
+          "keywords": [
+            "women in sport",
+            "gender norms",
+            "Khelo India",
+            "TOPS",
+            "role models"
+          ]
+        },
+        "polity": {
+          "label": "Polity",
+          "paper": "GS II · Polity & Constitution",
+          "topic": "Article 18, abolition of titles and national civilian awards",
+          "why": "The 125th birth anniversary celebrations of Chaudhary Charan Singh, who was posthumously awarded the Bharat Ratna in 2024, bring national awards into focus. How the Constitution abolishes titles yet allows awards is a classic polity question.",
+          "news": [
+            {
+              "title": "PM inaugurates 125th birth anniversary celebrations of Chaudhary Charan Singh in Hapur",
+              "source": "News On AIR",
+              "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
+            },
+            {
+              "title": "Bharat Ratna",
+              "source": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bharat_Ratna"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements:\n1. Article 18 abolishes all titles except military and academic distinctions.\n2. In Balaji Raghavan v. Union of India (1995), the Supreme Court held that the Bharat Ratna and Padma awards are not 'titles' under Article 18.\n3. Recipients may use these awards as a prefix or suffix to their names.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 2 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "Article 18(1) bars the State from conferring titles other than military or academic distinctions, and the Supreme Court in Balaji Raghavan upheld national awards as not being titles. The same judgment said the awards must not be used as prefixes or suffixes, so statement 3 is wrong."
+          },
+          "mains": {
+            "q": "How does Article 18 reconcile equality with the recognition of merit? Examine with reference to national civilian awards.",
+            "words": 150,
+            "intro": "Article 18 abolishes hereditary and honorific titles to protect equality, but the State may still honour outstanding service.",
+            "body": [
+              "Article 18 bars titles (except military and academic distinctions), bars citizens from accepting foreign titles, and regulates foreign gifts and offices for those holding public office.",
+              "It supports Article 14 by preventing a new aristocracy of titled persons, a reaction to colonial titles such as 'Rai Bahadur'.",
+              "National awards were discontinued in 1977 and restored in 1980; Balaji Raghavan (1995) upheld them but warned against misuse and urged a fair selection process.",
+              "Bharat Ratna awards are usually limited to three a year; in 2024 five were announced, including Charan Singh and M.S. Swaminathan.",
+              "Openness: Padma awards have accepted online nominations from the public since 2016 to make selection more broad-based."
+            ],
+            "conclusion": "Awards that honour merit without creating privilege keep faith with the Constitution's promise of equality."
+          },
+          "keywords": [
+            "Article 18",
+            "titles",
+            "Bharat Ratna",
+            "Balaji Raghavan",
+            "Padma awards"
+          ]
+        },
+        "governance": {
+          "label": "Governance",
+          "paper": "GS II · Governance & institutions",
+          "topic": "Good Governance Week and citizen-centric administration",
+          "why": "Good Governance Week (Sushasan Saptah) runs from 18 to 25 December 2026, ending on Good Governance Day, the birth anniversary of former PM Atal Bihari Vajpayee. The week focuses on grievance redress and taking administration to citizens' doorsteps.",
+          "news": [
+            {
+              "title": "Good Governance Day",
+              "source": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Good_Governance_Day"
+            }
+          ],
+          "mcq": {
+            "q": "Which of the following are associated with the Department of Administrative Reforms and Public Grievances (DARPG)?\n1. CPGRAMS\n2. Good Governance Index\n3. Sevottam model\n4. e-Courts project\nSelect the correct answer:",
+            "options": [
+              "1 and 2 only",
+              "1, 2 and 3 only",
+              "3 and 4 only",
+              "1, 2, 3 and 4"
+            ],
+            "answer": 1,
+            "explain": "DARPG runs the CPGRAMS grievance portal, prepares the Good Governance Index and promotes the Sevottam service-quality model. The e-Courts project is driven by the Supreme Court's e-Committee and the Department of Justice, not DARPG."
+          },
+          "mains": {
+            "q": "‘Citizen-centric administration is the essence of good governance.’ Discuss with reference to recent initiatives in India.",
+            "words": 250,
+            "intro": "Good governance means services that are accessible, timely, transparent and accountable to citizens, not to procedures.",
+            "body": [
+              "The Second ARC's 12th Report, 'Citizen Centric Administration' (2008), called for citizens' charters, grievance redress and the Sevottam model.",
+              "Grievance redress: CPGRAMS allows online complaints to any ministry, with tracking and feedback.",
+              "Right to Services Acts, beginning with Madhya Pradesh (2010), give legal time limits for services and penalties for delay.",
+              "Doorstep delivery: the 'Prashasan Gaon Ki Ore' campaign during Good Governance Week takes grievance camps to villages.",
+              "Capacity and technology: Mission Karmayogi (2020) for civil-service training; DBT and JAM for leak-proof transfers.",
+              "Gaps: digital divide, weak follow-up on grievances, charters without penalties and low citizen awareness."
+            ],
+            "conclusion": "Citizen-centric governance must move from campaigns to habits: measurable service standards, feedback and accountability for every office."
+          },
+          "keywords": [
+            "Good Governance Day",
+            "Sevottam",
+            "CPGRAMS",
+            "Right to Services",
+            "citizen's charter"
+          ]
+        },
+        "rights": {
+          "label": "Human Rights & Social Justice",
+          "paper": "GS II · Human Rights & Social Justice",
+          "topic": "Due process and the right against statelessness in Foreigners Tribunal cases",
+          "why": "On 22 December the Gauhati High Court set aside two Foreigners Tribunal opinions, finding manufactured evidence in one case and a 'farcical' procedure in another. A person declared a foreigner can face detention and loss of all citizenship rights, so fair process is a human-rights issue.",
+          "news": [
+            {
+              "title": "Gauhati High Court pulls up Foreigners Tribunal for manufacturing evidence",
+              "source": "LiveLaw",
+              "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-pulls-up-foreigners-tribunal-for-manufacturing-evidence-to-declare-woman-foreigner-563573"
+            },
+            {
+              "title": "'Farcical exercise': Gauhati High Court flags lack of uniform procedure",
+              "source": "LiveLaw",
+              "url": "https://www.livelaw.in/high-court/gauhati-high-court/farcical-exercise-gauhati-high-court-flags-lack-of-uniform-procedure-in-assam-foreigners-tribunals-seeks-corrective-steps-563596"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Foreigners Tribunals in India, consider the following statements:\n1. They are quasi-judicial bodies.\n2. The burden of proving that a person is not a foreigner lies on that person.\n3. Their opinions can be challenged before the High Court.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "Foreigners Tribunals are quasi-judicial bodies, and the law places the burden of proof on the person whose nationality is questioned. Their opinions are regularly challenged in High Courts under writ jurisdiction, as the Gauhati High Court cases show."
+          },
+          "mains": {
+            "q": "Citizenship determination must balance national security with the guarantees of Article 21. Examine with reference to Foreigners Tribunals in Assam.",
+            "words": 250,
+            "intro": "Detecting irregular migrants is a legitimate state duty, but a wrong decision can make a citizen stateless, so the process must be fair.",
+            "body": [
+              "Tribunals were set up under the Foreigners (Tribunals) Order, 1964; the Immigration and Foreigners Act, 2025 has replaced the Foreigners Act, 1946, under which they began.",
+              "Sarbananda Sonowal (2005) struck down the IMDT Act as ineffective; in 2024 the Supreme Court upheld Section 6A of the Citizenship Act and its 1971 cut-off.",
+              "The final Assam NRC (August 2019) left out about 19 lakh people, many of whom must prove citizenship before tribunals.",
+              "Problems: ex parte opinions, notices not properly served, rejection over minor spelling differences and poor legal aid; in July 2026 the Supreme Court set aside opinions in 27 cases.",
+              "Rights at stake: Article 21 (fair procedure, Maneka Gandhi), Article 14, dignity and the risk of statelessness and long detention.",
+              "Reforms: uniform procedure, trained members, free legal aid through legal services authorities, digitised records and time-bound appeals."
+            ],
+            "conclusion": "A firm but fair process protects both national security and the dignity of genuine citizens; courts are rightly insisting on both."
+          },
+          "keywords": [
+            "Foreigners Tribunals",
+            "statelessness",
+            "Article 21",
+            "NRC",
+            "burden of proof"
+          ]
+        },
+        "ir": {
+          "label": "International Relations",
+          "paper": "GS II · International Relations",
+          "topic": "India–Germany relations: from trade to technology and talent",
+          "why": "An Indo-German Summit in Gurugram on 22 December discussed how the India–EU free trade agreement could open doors in education, healthcare, skills and investment. The two countries mark 75 years of diplomatic relations in 2026, and their leaders agreed at the G20 in Miami to deepen defence co-development.",
+          "news": [
+            {
+              "title": "Indo-German Summit 2026: India–Europe FTA opens new doors for education, healthcare and investment",
+              "source": "Devdiscourse (ANI)",
+              "url": "https://www.devdiscourse.com/article/international/4024694-indo-german-summit-2026-india-europe-fta-opens-new-doors-for-education-healthcare-and-investment"
+            },
+            {
+              "title": "PM meets Chancellor of Germany on the sidelines of G20 Summit, Miami",
+              "source": "PMIndia",
+              "url": "https://www.pmindia.gov.in/en/news_updates/pm-meets-chancellor-of-germany-on-the-sidelines-of-g20-summit-miami/"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements about India–Germany relations:\n1. The two countries hold Intergovernmental Consultations at the level of heads of government, which began in 2011.\n2. They signed a Migration and Mobility Partnership Agreement in 2022.\n3. Germany is a member of the Quad.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "India and Germany started Intergovernmental Consultations in 2011 and signed a Migration and Mobility Partnership Agreement in December 2022. The Quad consists of India, the US, Japan and Australia, so statement 3 is wrong."
+          },
+          "mains": {
+            "q": "India–Germany relations are moving beyond trade towards technology and talent. Discuss in the light of the India–EU free trade agreement.",
+            "words": 250,
+            "intro": "Strategic partners since 2000, India and Germany are building a relationship that combines markets, green technology, skilled migration and defence.",
+            "body": [
+              "Germany is among India's largest trading partners in the EU, and the India–EU FTA could raise trade and investment further.",
+              "Green and Sustainable Development Partnership (2022): Germany committed €10 billion in development cooperation up to 2030 for climate and energy projects.",
+              "Talent: the Migration and Mobility Partnership Agreement (2022) and Germany's 'Focus on India' strategy (2024) expand skilled-worker visas, especially for nurses, engineers and IT staff.",
+              "Defence and technology: talks on co-development and co-production, including Germany's TKMS partnering Mazagon Dock for the Project-75(I) submarine programme.",
+              "Challenges: differing views on Russia, EU carbon border tax (CBAM), slow ratification and regulatory barriers."
+            ],
+            "conclusion": "With trust built over 75 years, India and Germany can turn the FTA into a partnership for clean technology, skills and resilient supply chains."
+          },
+          "keywords": [
+            "India–Germany",
+            "India–EU FTA",
+            "mobility partnership",
+            "green partnership",
+            "defence co-production"
+          ]
+        },
+        "economy": {
+          "label": "Economy",
+          "paper": "GS III · Economy",
+          "topic": "Imported inflation and monetary tightening: the RBI's response to an oil shock",
+          "why": "CPI inflation rose to 6.17% in November 2026, above the RBI's upper tolerance limit, as high crude prices fed into fuel and other costs. The RBI raised the repo rate by 50 basis points to 6% on 4 December, after a 25 bps hike in October, while raising its growth forecast to 7.5%.",
+          "news": [
+            {
+              "title": "2026 in Review: Economy This Year",
+              "source": "Moneylife",
+              "url": "https://www.moneylife.in/article/2026-in-review-economy-this-year/82527.html"
+            },
+            {
+              "title": "RBI raises FY27 GDP growth forecast to 7.5%, cites strong domestic demand",
+              "source": "IBEF",
+              "url": "https://www.ibef.org/news/rbi-raises-fy27-gdp-growth-forecast-to-7-5-cites-strong-domestic-demand"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the Monetary Policy Committee (MPC) of the RBI, consider the following statements:\n1. It has six members, three of whom are from the RBI.\n2. The RBI Governor has a casting vote in case of a tie.\n3. If average inflation stays outside the tolerance band for three consecutive quarters, the RBI must report the reasons and remedial steps to the Central Government.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "1, 2 and 3",
+              "2 and 3 only"
+            ],
+            "answer": 2,
+            "explain": "The MPC has three RBI members (including the Governor) and three external members, and the Governor has a casting vote. Under the RBI Act, failing to meet the target for three consecutive quarters requires a report to the government, so all three are correct."
+          },
+          "mains": {
+            "q": "Distinguish between demand-pull and cost-push inflation. Is monetary tightening an effective response to an oil-price shock? Discuss.",
+            "words": 250,
+            "intro": "Demand-pull inflation comes from too much spending chasing limited goods; cost-push inflation comes from rising input costs such as fuel, as in 2026.",
+            "body": [
+              "India's flexible inflation targeting, set in the RBI Act in 2016 (Section 45ZA), aims for 4% CPI inflation with a band of 2% to 6%.",
+              "An oil shock raises fuel, freight and fertiliser costs, spreading to food and core prices; this is cost-push and imported inflation.",
+              "Rate hikes cannot lower oil prices, but they anchor expectations and prevent second-round effects such as wage-price spirals.",
+              "Costs of tightening: slower credit and investment growth, especially hurting MSMEs and rural demand; transmission works through external benchmark-linked loans.",
+              "Fiscal and supply tools complement monetary policy: excise cuts on fuel, release of food stocks, import diversification and strategic reserves."
+            ],
+            "conclusion": "A supply shock needs a coordinated response — firm monetary policy to anchor expectations and targeted fiscal and supply measures to ease the shock itself."
+          },
+          "keywords": [
+            "inflation targeting",
+            "MPC",
+            "repo rate",
+            "cost-push inflation",
+            "oil shock"
+          ]
+        },
+        "environment": {
+          "label": "Environment",
+          "paper": "GS III · Environment & Ecology",
+          "topic": "Tiger Conservation Plans and corridors: the legal framework for tiger reserves",
+          "why": "Maharashtra's Chief Wildlife Warden withdrew Tiger Conservation Plans for the Sahyadri, Melghat, Pench and Bor reserves that were pending with the NTCA, saying they had been sent without state approval. A separate state directive limiting wildlife scrutiny to NTCA-identified corridors is being challenged in the Bombay High Court.",
+          "news": [
+            {
+              "title": "Maharashtra withdraws plans for four tiger reserves",
+              "source": "GKToday",
+              "url": "https://www.gktoday.in/maharashtra-withdraws-plans-for-four-tiger-reserves/"
+            },
+            {
+              "title": "Gadchiroli's tiger corridors: Maharashtra narrows the scope of wildlife scrutiny",
+              "source": "Down To Earth",
+              "url": "https://www.downtoearth.org.in/wildlife-biodiversity/gadchirolis-tiger-corridors-maharashtra-narrows-the-scope-of-wildlife-scrutiny"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements:\n1. The National Tiger Conservation Authority is a statutory body under the Wild Life (Protection) Act, 1972.\n2. The State Government must prepare a Tiger Conservation Plan for every tiger reserve.\n3. The boundaries of a tiger reserve can be altered only on the NTCA's recommendation and with the approval of the National Board for Wild Life.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1, 2 and 3",
+              "2 and 3 only",
+              "1 and 2 only"
+            ],
+            "answer": 1,
+            "explain": "The NTCA was created by the 2006 amendment to the Wild Life (Protection) Act. Section 38V requires a Tiger Conservation Plan for each reserve, and Section 38W allows boundary changes only on NTCA's recommendation with NBWL approval, so all three are correct."
+          },
+          "mains": {
+            "q": "‘Tigers need landscapes, not islands.’ Discuss the role of Tiger Conservation Plans and corridors in tiger conservation.",
+            "words": 150,
+            "intro": "India holds most of the world's wild tigers, but reserves alone cannot sustain them unless they are connected and well managed.",
+            "body": [
+              "Project Tiger began in 1973; the 2006 amendment created the NTCA and gave tiger reserves a legal basis with core (critical tiger habitat) and buffer zones.",
+              "Section 38V requires a Tiger Conservation Plan covering protection, habitat, staff and the livelihoods of local people, usually for ten years.",
+              "Corridors allow tigers to disperse and keep gene flow between populations; the NTCA has identified major tiger corridors across landscapes.",
+              "Status of Tigers 2022 estimated an average of 3,682 tigers in India, many living outside reserves, which raises human–wildlife conflict.",
+              "Threats: mining, roads and railways cutting corridors; the CAG has flagged delays in preparing conservation plans."
+            ],
+            "conclusion": "Timely plans, protected corridors and wildlife-friendly infrastructure will decide whether India's tiger success lasts."
+          },
+          "keywords": [
+            "NTCA",
+            "Tiger Conservation Plan",
+            "Section 38V",
+            "tiger corridors",
+            "Project Tiger"
+          ]
+        },
+        "scitech": {
+          "label": "Science & Tech",
+          "paper": "GS III · Science & Tech",
+          "topic": "NavIC: India's own satellite navigation system",
+          "why": "The NVS-03 satellite was declared operational on 3 December 2026, helping restore NavIC services after earlier satellite problems. An independent navigation system matters for defence, disaster management, transport and the digital economy.",
+          "news": [
+            {
+              "title": "India's 2026 space review: satellite navigation restored, first private rocket reaches orbit",
+              "source": "The Policy Edge",
+              "url": "https://www.policyedge.in/p/indias-2026-space-review-satellite-navigation-restored-first-private-rocket-reaches-orbit"
+            },
+            {
+              "title": "Department of Space year-end review 2026",
+              "source": "DD India",
+              "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements about NavIC:\n1. It is a regional system covering India and an area extending about 1,500 km around it.\n2. Second-generation NVS satellites carry an indigenously developed atomic clock.\n3. NVS satellites added the L1 frequency band to improve use in civilian devices.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "NavIC is a regional system covering India and roughly 1,500 km beyond. The NVS series, starting with NVS-01 in 2023, carries an indigenous rubidium atomic clock and adds the L1 band widely used by consumer devices, so all three are correct."
+          },
+          "mains": {
+            "q": "Why does India need its own satellite navigation system? Discuss the challenges NavIC faces.",
+            "words": 150,
+            "intro": "Dependence on foreign navigation systems can be risky in a crisis, so India built NavIC as a sovereign positioning service.",
+            "body": [
+              "Strategic autonomy: assured positioning for the armed forces and critical infrastructure, independent of foreign control.",
+              "Civilian uses: vehicle tracking, alerts to fishermen, disaster management, surveying, power-grid and telecom timing.",
+              "Setbacks: atomic clock failures on early IRNSS satellites, the IRNSS-1H launch failure (2017) and NVS-02's failure to reach its planned orbit (2025).",
+              "Adoption gap: limited support in smartphone chipsets and receivers; the L1 band in NVS satellites is meant to help.",
+              "Way ahead: complete the NVS constellation, promote NavIC-enabled chips and consider wider coverage."
+            ],
+            "conclusion": "A reliable NavIC is part of India's digital and strategic sovereignty; consistency in launches and adoption is the key."
+          },
+          "keywords": [
+            "NavIC",
+            "NVS-03",
+            "atomic clock",
+            "L1 band",
+            "strategic autonomy"
+          ]
+        },
+        "security": {
+          "label": "Internal Security",
+          "paper": "GS III · Internal Security",
+          "topic": "Anti-submarine warfare in coastal waters and indigenous shipbuilding",
+          "why": "INS Amini, the fifth of eight anti-submarine warfare shallow water craft being built by GRSE, and diving support craft DSC A22 were commissioned at Visakhapatnam on 18 December. They strengthen coastal anti-submarine and underwater operations with high indigenous content.",
+          "news": [
+            {
+              "title": "Indian Navy commissions indigenous INS Amini, DSC A22 to strengthen underwater warfare capabilities",
+              "source": "News On AIR",
+              "url": "https://newsonair.gov.in/indian-navy-commissions-indigenous-ins-amini-dsc-a22-to-strengthen-underwater-warfare-capabilities/"
+            },
+            {
+              "title": "Indian Navy commissions ASW shallow water craft INS Amini and diving support craft",
+              "source": "Naval News",
+              "url": "https://www.navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the Indian Navy's Anti-Submarine Warfare Shallow Water Craft (ASW SWC) programme, consider the following statements:\n1. Sixteen craft are being built, divided between Garden Reach Shipbuilders & Engineers and Cochin Shipyard.\n2. They are designed for anti-submarine operations in coastal waters.\n3. They are being built under Project-75(I).\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Sixteen ASW SWCs are being built, eight each by GRSE and Cochin Shipyard, for anti-submarine work in shallow coastal waters. Project-75(I) is a separate programme for conventional submarines, so statement 3 is wrong."
+          },
+          "mains": {
+            "q": "Discuss the importance of indigenous shipbuilding for India's maritime security in the Indian Ocean Region.",
+            "words": 150,
+            "intro": "A navy that builds its own ships is better placed to sustain operations, control costs and support the domestic economy.",
+            "body": [
+              "Most warships now on order are being built in Indian shipyards; INS Vikrant (2022) showed the capacity to build an aircraft carrier at home.",
+              "Shallow-water ASW craft protect ports, sea lanes and offshore assets against submarines, which are increasingly present in the Indian Ocean.",
+              "Policy support: positive indigenisation lists, the Maritime India Vision 2030, Maritime Amrit Kaal Vision 2047 and shipbuilding financial assistance.",
+              "Regional role: SAGAR (2015) and MAHASAGAR (2025) present India as a security partner for Indian Ocean states.",
+              "Gaps: imported engines and weapons, construction delays and limited private-yard capacity."
+            ],
+            "conclusion": "Self-reliant shipbuilding turns maritime ambition into lasting capability; timely delivery and deeper indigenisation are the next tests."
+          },
+          "keywords": [
+            "anti-submarine warfare",
+            "INS Amini",
+            "indigenisation",
+            "GRSE",
+            "MAHASAGAR"
+          ]
+        },
+        "ethics": {
+          "label": "Ethics",
+          "paper": "GS IV · Ethics theory",
+          "topic": "Responsibility in the age of AI: can accountability be handed to machines?",
+          "why": "A recent debate over whether university courses must be taught by humans has revived questions about what should stay in human hands as AI spreads. For public administration, the core issue is who answers for a decision when an algorithm shapes it.",
+          "news": [
+            {
+              "title": "AI & the demand for college professors",
+              "source": "Daily Nous",
+              "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"
+            }
+          ],
+          "mcq": {
+            "q": "In ethics, the 'problem of many hands' refers to:",
+            "options": [
+              "A conflict between personal and professional values",
+              "The tendency of individuals in a group to conform to the majority view",
+              "The difficulty of assigning moral responsibility when an outcome results from the actions of many people",
+              "Unequal sharing of resources among many claimants"
+            ],
+            "answer": 2,
+            "explain": "The term, associated with philosopher Dennis Thompson, describes how responsibility becomes diffuse when many people (and now systems) contribute to an outcome. The other options describe value conflict, conformity and distributive justice."
+          },
+          "mains": {
+            "q": "Can accountability be delegated to machines? Discuss the ethical principles that should govern the use of AI in public administration.",
+            "words": 150,
+            "intro": "AI can process data faster than any official, but only humans can be held morally and legally responsible for public decisions.",
+            "body": [
+              "Accountability and answerability: a named official must own every decision that affects citizens, even if AI assists.",
+              "Kantian view: persons are moral agents; machines follow rules but cannot bear responsibility or show respect for human dignity.",
+              "Transparency and explainability: citizens have a right to know the reasons for decisions, which opaque models may hide.",
+              "Fairness: biased training data can reproduce discrimination; regular audits are needed.",
+              "India's framework: NITI Aayog's Responsible AI principles (2021), the Digital Personal Data Protection Act, 2023 and the IndiaAI Mission (2024)."
+            ],
+            "conclusion": "AI should extend human judgement, not replace human responsibility; 'human in the loop' must mean a human who is truly accountable."
+          },
+          "keywords": [
+            "accountability",
+            "problem of many hands",
+            "AI ethics",
+            "human in the loop",
+            "transparency"
+          ]
+        },
+        "case": {
+          "label": "Case Study",
+          "paper": "GS IV · Case study",
+          "topic": "Snowbound highway: stranded travellers, supplies and avalanche risk",
+          "why": "Chillai Kalan snowfall on 22 December disrupted road and rail links across Kashmir, and an avalanche struck Sarbal in the Sonamarg area. Such winters force district officials to weigh public pressure to reopen roads against the risk to lives.",
+          "news": [
+            {
+              "title": "Chillai Kalan snowfall, rain disrupt road and rail connectivity across Kashmir",
+              "source": "Greater Kashmir",
+              "url": "https://www.greaterkashmir.com/kashmir/chillai-kalan-snowfall-rain-disrupt-road-rail-connectivity-across-kashmir-12935422"
+            }
+          ],
+          "mcq": {
+            "q": "A District Magistrate refuses to reopen an avalanche-prone road despite pressure from tour operators, citing an official avalanche warning, and arranges shelter and supplies for those stranded. Which value is most directly displayed?",
+            "options": [
+              "Political neutrality",
+              "Courage of conviction guided by the precautionary principle",
+              "Tolerance",
+              "Non-partisanship"
+            ],
+            "answer": 1,
+            "explain": "The officer stands firm under pressure because the risk to life is serious and uncertain, which reflects courage of conviction and precaution. Neutrality, tolerance and non-partisanship are important values but are not the main issue here."
+          },
+          "mains": {
+            "q": "You are the District Magistrate of a mountain district during a heavy snow spell. About 300 tourists and 150 trucks carrying essential supplies are stranded on a highway. The road agency says one stretch can be cleared in six hours, but an avalanche warning is in force for the next 24 hours. Hoteliers and a local leader demand immediate reopening, saying tourism and supplies will suffer, while residents of a nearby village need medicines. What will you do?",
+            "words": 250,
+            "intro": "The case pits economic and political pressure against the duty to protect life; the right course must be both safe and humane.",
+            "body": [
+              "Stakeholders: stranded tourists and drivers, village residents, hoteliers and traders, road agency staff, avalanche forecasters, police and the local leader.",
+              "Option 1 — reopen as soon as the road is cleared: satisfies demands but exposes hundreds to avalanche risk; rejected.",
+              "Option 2 — keep the road closed with no relief: safe but leaves people cold, hungry and angry; rejected.",
+              "Chosen course: keep the danger stretch closed while the warning lasts; move tourists to safe shelters with food, heating and medical teams; airlift or sledge medicines to the village; plan a controlled, escorted convoy opening in the first safe window advised by forecasters.",
+              "Communication: regular public updates, a helpline and a clear explanation to the local leader and hoteliers; record every decision.",
+              "Values: sanctity of life, courage of conviction, compassion, transparency and accountability."
+            ],
+            "conclusion": "A good administrator protects lives first and then restores normal life quickly; firmness with compassion builds public trust."
+          },
+          "keywords": [
+            "disaster management",
+            "precautionary principle",
+            "courage of conviction",
+            "compassion",
+            "stakeholder analysis"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "paper": "Essay paper",
+          "topic": "A mind that keeps learning never grows old",
+          "why": "An MIT study published on 23 December suggests the adult brain has a rapid form of plasticity that helps it learn quickly, while another study links depression to faster brain ageing. Together they point to an essay theme on lifelong learning, curiosity and mental well-being.",
+          "news": [
+            {
+              "title": "Study may explain how the adult brain can learn new information quickly",
+              "source": "MIT News",
+              "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+            },
+            {
+              "title": "Depression appears to speed up brain aging, study finds",
+              "source": "U.S. News / HealthDay",
+              "url": "https://www.usnews.com/news/health-news/articles/2026-12-21/depression-appears-to-speed-up-brain-aging-study-finds"
+            }
+          ],
+          "mains": {
+            "q": "A mind that keeps learning never grows old",
+            "words": 1200,
+            "intro": "Open with an image: a 70-year-old grandmother in a village learning to read so she can sign her name and read her grandchild's letters — and the pride on her face.",
+            "body": [
+              "Individual: the science of neuroplasticity; curiosity, reading and new skills keep the mind sharp; learning as a source of meaning and confidence at any age.",
+              "Psychological: link between learning, purpose and mental health; how isolation and depression age the mind; growth mindset versus fixed mindset.",
+              "Social: adult literacy and lifelong learning programmes; older people as mentors; intergenerational learning in families and communities.",
+              "Economic: reskilling in an age of AI and automation; a workforce that learns adapts to change; India's demographic dividend depends on continuous skilling.",
+              "Governance and nation: civil servants and institutions must keep learning (Mission Karmayogi); societies that stop learning decline, as history shows.",
+              "Counterview and balance: learning needs time, access and health; inequality in opportunity; the role of the State in making learning lifelong and universal."
+            ],
+            "conclusion": "End by returning to the grandmother signing her name: age may slow the body, but a learning mind keeps a person — and a nation — young."
+          },
+          "keywords": [
+            "lifelong learning",
+            "neuroplasticity",
+            "growth mindset",
+            "reskilling",
+            "curiosity"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-23",
       "subjects": {
@@ -657,702 +1377,6 @@
             "wisdom",
             "scientific temper",
             "uncertainty"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "subjects": {
-        "history": {
-          "label": "History",
-          "paper": "GS I · History",
-          "topic": "Vaishya Tekri, Ujjain: Ashoka, Avanti and the spread of Buddhism",
-          "why": "The ASI has resumed excavation at Vaishya Tekri near Ujjain, a mound believed to hide a large Buddhist stupa, decades after digging stopped in 1939. The site links Mauryan history, Ashoka's early career and stupa architecture, all frequent UPSC themes.",
-          "news": [
-            {
-              "title": "ASI resumes Ujjain Buddhist site excavation after 87 years, eyes buried stupa",
-              "source": "Deccan Chronicle",
-              "url": "https://www.deccanchronicle.com/nation/asi-resumes-ujjain-buddhist-site-excavation-after-87-years-eyes-buried-stupa-2015561"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements about ancient Ujjain:\n1. It was the capital of the Avanti mahajanapada.\n2. According to Buddhist tradition, Ashoka served as a viceroy at Ujjain before becoming emperor.\n3. The Great Stupa of Sanchi is located in Ujjain district.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 1,
-            "explain": "Ujjain (Ujjayini) was the capital of Avanti, one of the sixteen mahajanapadas, and Buddhist chronicles say Ashoka governed it as a prince. Sanchi, however, is in Raisen district near Vidisha, not in Ujjain district, so statement 3 is wrong."
-          },
-          "mains": {
-            "q": "Assess the role of Ashoka's patronage in the spread of Buddhism and the development of stupa architecture in India.",
-            "words": 250,
-            "intro": "Ashoka (c. 268–232 BCE) turned Buddhism from a regional sect into a pan-Indian and Asian faith, and his building works laid the foundation of Indian monumental architecture.",
-            "body": [
-              "Dhamma policy after the Kalinga war: rock and pillar edicts in Prakrit using Brahmi and Kharosthi scripts spread ethical messages of tolerance, non-violence and respect for elders.",
-              "Institutional support: the Third Buddhist Council at Pataliputra (traditionally dated to his reign) and missions to Sri Lanka (Mahinda and Sanghamitra), Gandhara and Suvarnabhumi.",
-              "Stupas: tradition credits Ashoka with redistributing the Buddha's relics into many stupas; the brick core of the Sanchi stupa dates to his time, later enlarged with stone railings and toranas under the Shungas and Satavahanas.",
-              "Regional base: his early years as viceroy at Ujjain and links with Vidisha explain the cluster of Buddhist sites in central India, which Vaishya Tekri may expand.",
-              "Art: polished sandstone pillars with animal capitals (Sarnath lion capital, now the national emblem) show a mature court style.",
-              "Limits: archaeology does not confirm every traditional attribution, so new excavations must be read with care."
-            ],
-            "conclusion": "Ashoka's patronage gave Buddhism both a moral vocabulary and a physical landscape; careful, scientific excavation at sites like Vaishya Tekri can refine that story."
-          },
-          "keywords": [
-            "Ashoka",
-            "Avanti",
-            "Ujjain",
-            "Vaishya Tekri",
-            "stupa",
-            "Dhamma"
-          ]
-        },
-        "culture": {
-          "label": "Art & Culture",
-          "paper": "GS I · Art & Culture",
-          "topic": "Underwater cultural heritage: exploring Dwarka and Poompuhar",
-          "why": "A new season of underwater archaeological fieldwork has begun at Dwarka, as India steps up exploration of submerged sites such as Poompuhar. These sites hold clues to India's maritime past and raise questions about how to protect heritage under the sea.",
-          "news": [
-            {
-              "title": "India steps up exploration and excavation of marine cultural heritage at Dwarka, Poompuhar and other sites",
-              "source": "The Archaeology News (TheAPN)",
-              "url": "https://theaarchnews.com/heritage-news/india-steps-up-exploration-and-excavation-of-marine-cultural-heritage-at-dwarka-poompuhar-and-other-sites/"
-            }
-          ],
-          "mcq": {
-            "q": "Poompuhar, a site of underwater archaeological exploration on the Tamil Nadu coast, was an important ancient port of which dynasty?",
-            "options": [
-              "Pandyas",
-              "Cheras",
-              "Cholas",
-              "Satavahanas"
-            ],
-            "answer": 2,
-            "explain": "Poompuhar (also called Kaveripattinam or Puhar), at the mouth of the Kaveri, was the port city of the early Cholas and the setting of the Tamil epic Silappatikaram. The Pandyas were based at Madurai and Korkai, the Cheras on the Malabar coast, and the Satavahanas in the Deccan."
-          },
-          "mains": {
-            "q": "What is underwater cultural heritage? Discuss its significance for India and the challenges in protecting it.",
-            "words": 150,
-            "intro": "Underwater cultural heritage covers traces of human life — shipwrecks, ports, submerged towns — that have lain partly or wholly under water for at least a century.",
-            "body": [
-              "Significance: evidence of India's maritime trade with Rome, Southeast Asia and the Gulf, from Harappan Lothal to Chola-era ports.",
-              "Indian work: the National Institute of Oceanography led explorations off Dwarka from the 1980s; the ASI's Underwater Archaeology Wing was set up in 2001.",
-              "Global norm: UNESCO's 2001 Convention on the Protection of the Underwater Cultural Heritage prefers preservation in place and bans commercial exploitation.",
-              "Challenges: low visibility and strong currents, costly equipment, few trained divers, looting of wrecks, coastal construction and sea-level rise.",
-              "Steps: maritime heritage mapping, legal protection under the AMASR framework, a National Maritime Heritage Complex at Lothal and partnerships with the Navy."
-            ],
-            "conclusion": "Protecting what lies beneath the waves can strengthen India's maritime identity and its soft power in the Indian Ocean."
-          },
-          "keywords": [
-            "underwater archaeology",
-            "Dwarka",
-            "Poompuhar",
-            "UNESCO 2001 Convention",
-            "maritime heritage",
-            "Lothal"
-          ]
-        },
-        "geography": {
-          "label": "Geography",
-          "paper": "GS I · Geography & disasters",
-          "topic": "The Aravalli range: geology, definition and the desertification barrier",
-          "why": "A report this month says the Aravalli Green Wall, meant to restore degraded land across four states, exists mostly on paper, while a Supreme Court-appointed panel has advised against defining the Aravallis by a 100-metre height rule. How the range is defined decides how much of it is protected from mining and construction.",
-          "news": [
-            {
-              "title": "Three years on, the Aravalli Green Wall exists mostly on paper",
-              "source": "Mongabay India",
-              "url": "https://india.mongabay.com/2026/12/three-years-on-the-aravalli-green-wall-exists-mostly-on-paper/"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements:\n1. The Aravallis are among the oldest fold mountains in India.\n2. Guru Shikhar, the highest peak of the Aravallis, is at Mount Abu.\n3. The Aravallis act as a barrier slowing the eastward spread of the Thar desert.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1, 2 and 3",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1 only"
-            ],
-            "answer": 0,
-            "explain": "All three are correct. The Aravallis are ancient Proterozoic fold mountains, now heavily eroded; Guru Shikhar (about 1,722 m) near Mount Abu in Rajasthan is the highest point; and the range acts as a green barrier against sand moving east towards the Indo-Gangetic plains."
-          },
-          "mains": {
-            "q": "The Aravallis are often described as a natural barrier against desertification. Examine the threats they face and the debate over how they should be defined for legal protection.",
-            "words": 150,
-            "intro": "Stretching about 700 km from Gujarat through Rajasthan and Haryana to Delhi, the Aravallis are among the world's oldest mountain systems and a key ecological shield for north-west India.",
-            "body": [
-              "Ecological role: check sand movement from the Thar, recharge groundwater, moderate local climate and host wildlife corridors such as Sariska and the Delhi Ridge.",
-              "Threats: legal and illegal mining, quarrying, real-estate expansion, forest loss and fragmentation, which open gaps for dust and desert spread.",
-              "Definition debate: a single height-based rule (such as 100 m above local relief) could leave low hills, slopes and gaps unprotected; experts favour geological and ecological criteria.",
-              "Judicial role: the Supreme Court has repeatedly restricted mining in the range and sought expert reviews of the definition.",
-              "Restoration: the Aravalli Green Wall idea (inspired by Africa's Great Green Wall) aims to restore degraded land in a buffer around the range, but needs funds, monitoring and community participation."
-            ],
-            "conclusion": "A science-based definition, strict curbs on mining and community-led restoration are needed to keep the Aravallis standing as north India's green wall."
-          },
-          "keywords": [
-            "Aravalli",
-            "fold mountains",
-            "Guru Shikhar",
-            "desertification",
-            "Green Wall",
-            "mining"
-          ]
-        },
-        "society": {
-          "label": "Indian Society",
-          "paper": "GS I · Indian Society",
-          "topic": "Regionalism and federal identity: southern states and the delimitation debate",
-          "why": "Karnataka's legislature held a special session on 21–22 December to discuss the Centre's delimitation laws, with the state government planning a resolution against them. The episode shows how fears about political representation can feed regional identity, a core GS I theme.",
-          "news": [
-            {
-              "title": "Karnataka special session on delimitation",
-              "source": "UNI",
-              "url": "https://www.uniindia.com/south-india/politics-karnataka-special-session-delimitation/281144"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to delimitation of Lok Sabha constituencies, consider the following statements:\n1. Article 82 provides for readjustment of seats after each census.\n2. The 42nd Amendment (1976) froze the allocation of seats among states on the basis of the 1971 census until 2000.\n3. The 84th Amendment (2001) extended this freeze until the first census taken after 2026.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 3,
-            "explain": "All three statements describe the constitutional history correctly. Article 82 mandates readjustment after each census, but the 42nd Amendment froze inter-state seat allocation on the 1971 census to avoid penalising states that controlled population, and the 84th Amendment extended the freeze to the first census after 2026."
-          },
-          "mains": {
-            "q": "Is regionalism a threat to national integration or an expression of India's federal diversity? Discuss with reference to recent debates on representation and resources.",
-            "words": 250,
-            "intro": "Regionalism is loyalty to a region's language, culture and interests; in India it has been both a source of tension and a channel for democratic bargaining within the Union.",
-            "body": [
-              "Roots: linguistic identity (Potti Sriramulu's fast and the formation of Andhra State in 1953, the States Reorganisation Act, 1956), uneven development and memories of neglect.",
-              "Current debate: states that brought down fertility fear losing parliamentary weight if seats follow population; similar concerns arose when the 15th Finance Commission used the 2011 census, which it balanced with a 'demographic performance' criterion.",
-              "Positive face: regional movements have deepened democracy, protected languages and pushed for decentralisation and fairer fiscal transfers.",
-              "Negative face: sons-of-the-soil politics, hostility to migrants, inter-state water disputes and zero-sum rhetoric can weaken national solidarity.",
-              "Institutional answers: Inter-State Council (Article 263), zonal councils, the Finance Commission, GST Council and recommendations of the Sarkaria and Punchhi Commissions on cooperative federalism.",
-              "Possible approaches: weighted formulas, larger legislatures, or more powers to states can reconcile 'one person, one vote' with fairness to well-performing states."
-            ],
-            "conclusion": "Regionalism becomes a threat only when dialogue fails; trust-based, cooperative federalism can turn regional voices into a strength of Indian unity."
-          },
-          "keywords": [
-            "regionalism",
-            "delimitation",
-            "federalism",
-            "84th Amendment",
-            "Inter-State Council",
-            "demographic performance"
-          ]
-        },
-        "polity": {
-          "label": "Polity",
-          "paper": "GS II · Polity & Constitution",
-          "topic": "Parliamentary committees: scrutiny when Parliament sits less",
-          "why": "Parliament's Winter Session, running from 21 to 30 December, has only seven sittings, the shortest winter session since 2004. With less time on the floor, the role of parliamentary committees in examining bills, budgets and policy becomes more important.",
-          "news": [
-            {
-              "title": "2026 will see the shortest winter session of Parliament since 2004",
-              "source": "Deccan Herald",
-              "url": "https://www.deccanherald.com/india/2026-will-see-the-shortest-winter-session-of-parliament-since-2004-4243884"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements about Department-related Standing Committees (DRSCs) of Parliament:\n1. They were first set up in 1993.\n2. Each committee has members from both the Lok Sabha and the Rajya Sabha.\n3. Their recommendations are binding on the government.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 1,
-            "explain": "DRSCs began in 1993 and today there are 24, each with 31 members (21 from Lok Sabha and 10 from Rajya Sabha). Their reports are advisory: the government must respond through action-taken reports, but it is not bound to accept the recommendations."
-          },
-          "mains": {
-            "q": "Parliamentary committees are often called 'mini-Parliaments'. In the light of fewer sittings of Parliament, examine their role in ensuring executive accountability and suggest reforms.",
-            "words": 250,
-            "intro": "Committees allow small groups of MPs to study bills, budgets and policies in depth, away from the floor's time pressure and party theatrics.",
-            "body": [
-              "Types: financial committees (Public Accounts Committee, dating to 1921; Estimates; Public Undertakings), 24 DRSCs, select and joint committees, and ad hoc committees.",
-              "Value: detailed clause-by-clause study, expert and public consultation, cross-party consensus and continuous oversight of ministries' demands for grants.",
-              "Trend: PRS data show the share of bills referred to committees fell from about 71% in the 15th Lok Sabha to under a fifth in the 17th, reducing pre-legislative scrutiny.",
-              "Sittings: the National Commission to Review the Working of the Constitution (2002) suggested at least 120 sitting days a year for the Lok Sabha and 100 for the Rajya Sabha, far above recent averages.",
-              "Reforms: mandatory referral of major bills, research staff for committees, longer tenure for members, publishing action-taken status, and a fixed annual parliamentary calendar."
-            ],
-            "conclusion": "Strong committees can partly offset shorter sessions, but deliberative democracy ultimately needs both more sittings and deeper scrutiny."
-          },
-          "keywords": [
-            "parliamentary committees",
-            "DRSC",
-            "Public Accounts Committee",
-            "legislative scrutiny",
-            "NCRWC",
-            "accountability"
-          ]
-        },
-        "governance": {
-          "label": "Governance",
-          "paper": "GS II · Governance & institutions",
-          "topic": "Regulating drug quality: CDSCO, risk-based inspections and 'not of standard quality' drugs",
-          "why": "A government backgrounder says CDSCO and state regulators have inspected more than 1,400 drug-making premises since December 2022, and draft rules issued in October propose faster action against substandard medicines. Drug regulation tests India's institutions and its reputation as the 'pharmacy of the world'.",
-          "news": [
-            {
-              "title": "PIB backgrounder on drug quality regulation",
-              "source": "PIB",
-              "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673"
-            },
-            {
-              "title": "Central Drugs Standard Control Organisation — official site",
-              "source": "CDSCO",
-              "url": "https://cdsco.gov.in/opencms/opencms/en/"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to drug regulation in India, consider the following statements:\n1. CDSCO functions under the Ministry of Health and Family Welfare.\n2. Licences for manufacturing all drugs are issued only by the Central Government.\n3. Schedule M of the Drugs Rules lays down good manufacturing practices.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "2 and 3 only",
-              "1 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 2,
-            "explain": "CDSCO, headed by the Drugs Controller General of India, is under the Health Ministry, and Schedule M sets GMP norms (revised in 2023). Statement 2 is wrong: under the Drugs and Cosmetics Act, 1940, most manufacturing licences are issued by State Licensing Authorities, with CDSCO handling new drugs, imports and certain categories."
-          },
-          "mains": {
-            "q": "India is called the 'pharmacy of the world', yet concerns over drug quality persist. Examine the gaps in India's drug regulatory system and suggest reforms.",
-            "words": 250,
-            "intro": "India supplies a large share of the world's generic medicines and vaccines, but contamination scandals have shown that quality control has not kept pace with scale.",
-            "body": [
-              "Framework: Drugs and Cosmetics Act, 1940; New Drugs and Clinical Trials Rules, 2019; split responsibility between CDSCO and state drug controllers.",
-              "Gaps: shortage of drug inspectors and testing labs, uneven state capacity, weak recall systems and slow prosecution; deaths linked to contaminated cough syrups abroad in 2022 hurt trust.",
-              "Recent steps: risk-based joint inspections since December 2022, revised Schedule M aligned with WHO-GMP, monthly 'not of standard quality' alerts, and QR codes on active pharmaceutical ingredients and top brands for traceability.",
-              "Reform ideas: the Mashelkar Committee (2003) urged a stronger central drug authority; a new Drugs, Medical Devices and Cosmetics Bill was drafted in 2022.",
-              "Way forward: digital track-and-trace, more accredited labs, public disclosure of inspection results, support for MSMEs to upgrade, and clear liability for harm."
-            ],
-            "conclusion": "Quality must become the brand of Indian pharma; a well-resourced, transparent and independent regulator is the surest way to protect patients at home and markets abroad."
-          },
-          "keywords": [
-            "CDSCO",
-            "DCGI",
-            "Schedule M",
-            "NSQ drugs",
-            "Drugs and Cosmetics Act 1940",
-            "pharmacy of the world"
-          ]
-        },
-        "rights": {
-          "label": "Human Rights & Social Justice",
-          "paper": "GS II · Human Rights & Social Justice",
-          "topic": "The right to die with dignity: euthanasia, living wills and safeguards",
-          "why": "Assisted dying is being debated abroad this month, from calls to extend it to terminally ill prisoners in the US to a contested review in Queensland, Australia. In India, the Supreme Court has recognised passive euthanasia and living wills under Article 21, making this a key rights topic.",
-          "news": [
-            {
-              "title": "Incarcerated people deserve the option of assisted dying",
-              "source": "STAT News",
-              "url": "https://www.statnews.com/2026/12/21/prison-medical-aid-in-dying-assisted-suicide-incarcerated-people/"
-            },
-            {
-              "title": "Queensland health minister accused of consulting only himself on voluntary assisted dying review",
-              "source": "ABC News (Australia)",
-              "url": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements:\n1. In Common Cause v Union of India (2018), the Supreme Court recognised advance medical directives (living wills).\n2. Active euthanasia is legal in India under court supervision.\n3. In Gian Kaur (1996), the Supreme Court held that the right to life under Article 21 does not include the right to die by suicide.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 and 3 only",
-              "1 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 0,
-            "explain": "Common Cause (2018) upheld passive euthanasia and living wills as part of dignity under Article 21, and Gian Kaur (1996) said the right to life does not include a right to suicide. Active euthanasia, a deliberate act to end life, remains illegal in India, so statement 2 is wrong."
-          },
-          "mains": {
-            "q": "'The right to die with dignity is an extension, not a negation, of the right to life.' Discuss with reference to judicial pronouncements and the safeguards needed.",
-            "words": 250,
-            "intro": "Article 21 protects not mere survival but a life with dignity; courts have extended this to the final stage of life for patients with no hope of recovery.",
-            "body": [
-              "P. Rathinam (1994) struck down Section 309 IPC, but Gian Kaur (1996) reversed it, holding that the right to life does not include the right to die.",
-              "Aruna Shanbaug (2011) allowed passive euthanasia with High Court oversight; Common Cause (2018), a five-judge bench, recognised living wills and a dignified death.",
-              "In 2023 the Supreme Court simplified the living-will process, cutting layers of approval and setting time limits for medical boards.",
-              "Related laws: the Mental Healthcare Act, 2017 (Section 115) presumes severe stress in attempted suicide; the Bharatiya Nyaya Sanhita, 2023 does not keep a general offence of attempted suicide.",
-              "Safeguards: informed and voluntary consent, independent medical boards, protection for the poor, disabled and elderly from pressure, and universal access to palliative care.",
-              "Global lens: the Netherlands and Belgium permit euthanasia; several countries allow physician-assisted dying with strict rules, while debates continue over expanding eligibility."
-            ],
-            "conclusion": "Dignity at the end of life must rest on compassion, choice and strong safeguards, with palliative care as a right rather than a privilege."
-          },
-          "keywords": [
-            "right to die",
-            "Common Cause 2018",
-            "living will",
-            "Article 21",
-            "passive euthanasia",
-            "palliative care"
-          ]
-        },
-        "ir": {
-          "label": "International Relations",
-          "paper": "GS II · International Relations",
-          "topic": "South Sudan's hunger crisis and India's role in UN peacekeeping",
-          "why": "A UN-backed analysis projects a record 8.7 million South Sudanese facing high acute food insecurity in the 2027 lean season, with famine risk in five counties. India has long contributed troops to the UN mission in South Sudan, so the crisis links humanitarian law, peacekeeping and India's global role.",
-          "news": [
-            {
-              "title": "Going days without food: Inside South Sudan's hunger crisis",
-              "source": "Al Jazeera",
-              "url": "https://aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"
-            },
-            {
-              "title": "Record 8.7 million people in South Sudan face severe food insecurity",
-              "source": "UNICEF",
-              "url": "https://www.unicef.org/southsudan/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements about South Sudan:\n1. It became independent from Sudan in 2011.\n2. It is a landlocked country.\n3. India has contributed troops to the UN Mission in South Sudan (UNMISS).\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 3,
-            "explain": "South Sudan became independent on 9 July 2011 after a referendum, it has no coastline, and India has been among the major troop contributors to UNMISS since the mission began in 2011. All three statements are therefore correct."
-          },
-          "mains": {
-            "q": "India is one of the largest contributors to UN peacekeeping. Evaluate the challenges facing peacekeeping today and the role India can play in reforming it.",
-            "words": 250,
-            "intro": "From Korea in the 1950s to South Sudan today, Indian personnel have served in nearly 50 UN missions, making peacekeeping a pillar of India's multilateral diplomacy.",
-            "body": [
-              "Context: in South Sudan, conflict, climate shocks and aid cuts have pushed hunger to record levels; famine was last declared there in 2017.",
-              "Challenges: mandates that are broad but under-funded, attacks on peacekeepers, protection-of-civilians dilemmas, host-state consent and shrinking budgets.",
-              "Law and norms: UN Security Council Resolution 2417 (2018) condemns starvation of civilians as a method of warfare; the IPC system sets technical famine thresholds.",
-              "India's contribution: large troop and police numbers, the first all-female formed police unit (Liberia, 2007), medical and engineering units, and sacrifices of Indian peacekeepers.",
-              "India's reform agenda: a say for troop-contributing countries in drafting mandates, better safety and technology, accountability for attacks, and reform of the Security Council itself."
-            ],
-            "conclusion": "As a major contributor, India can push for peacekeeping that is better resourced, more consultative and focused on protecting civilians, strengthening its claim to a larger global role."
-          },
-          "keywords": [
-            "South Sudan",
-            "UNMISS",
-            "peacekeeping",
-            "famine",
-            "Resolution 2417",
-            "troop-contributing countries"
-          ]
-        },
-        "economy": {
-          "label": "Economy",
-          "paper": "GS III · Economy",
-          "topic": "India Semiconductor Mission 2.0: industrial policy for chips",
-          "why": "The second phase of the India Semiconductor Mission has been reported with an outlay of about ₹1.27 lakh crore, with the government expecting chipmakers to invest more of their own capital and states to provide land and infrastructure. Semiconductors sit at the centre of industrial policy, supply-chain resilience and strategic autonomy.",
-          "news": [
-            {
-              "title": "India Semiconductor Mission 2.0 explained: why the government is asking chipmakers to put more skin in the game",
-              "source": "Outlook",
-              "url": "https://www.outlookindia.com/national/india-semiconductor-mission-20-explained-why-the-government-is-asking-chipmakers-to-put-more-skin-in-the-game"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements:\n1. Semiconductor 'fabs' make chips on wafers, whereas ATMP/OSAT units assemble, test and package chips.\n2. The India Semiconductor Mission was launched in 2021.\n3. Silicon is the only material used to make power semiconductors.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "2 and 3 only",
-              "1 and 2 only",
-              "1, 2 and 3"
-            ],
-            "answer": 2,
-            "explain": "Fabs fabricate chips on wafers while ATMP/OSAT plants do back-end assembly and testing, and the India Semiconductor Mission was approved in December 2021. Statement 3 is wrong because compound semiconductors such as silicon carbide (SiC) and gallium nitride (GaN) are widely used in power electronics."
-          },
-          "mains": {
-            "q": "Examine the economic rationale for India's push into semiconductor manufacturing and the challenges it faces.",
-            "words": 250,
-            "intro": "Chips power everything from phones to missiles; the 2020–22 shortage showed how concentrated supply chains can hurt economies dependent on imports.",
-            "body": [
-              "Rationale: large import bill for electronics, demand from autos, telecom and defence, job creation, and strategic autonomy amid US–China tech rivalry.",
-              "Policy: ISM (2021) with a ₹76,000 crore outlay offered fiscal support of up to half the project cost for fabs and display units, plus design-linked incentives; ISM 2.0 shifts more risk to companies and states.",
-              "Projects: a Tata Electronics fab with Taiwan's PSMC at Dholera and Micron's assembly and test plant at Sanand in Gujarat, along with several OSAT units.",
-              "Challenges: huge capital costs, need for ultra-pure water and stable power, a thin supplier base for chemicals and gases, skilled-workforce gaps and fast technology change.",
-              "Opportunities: strength in chip design talent, trusted-partner initiatives with the US, Japan and the EU, and demand from the domestic electronics PLI ecosystem.",
-              "Way forward: focus on mature nodes and compound semiconductors first, build clusters, train engineers and keep policy stable over decades."
-            ],
-            "conclusion": "Semiconductors are a long game; patient, cluster-based industrial policy can move India from a chip consumer to a trusted node in global supply chains."
-          },
-          "keywords": [
-            "India Semiconductor Mission",
-            "fab",
-            "OSAT",
-            "industrial policy",
-            "supply chains",
-            "strategic autonomy"
-          ]
-        },
-        "environment": {
-          "label": "Environment",
-          "paper": "GS III · Environment & Ecology",
-          "topic": "PFAS 'forever chemicals': persistence, health risks and regulation",
-          "why": "A Notre Dame study published this month found signs of PFAS in every one of 38 adhesive bandages screened, and PFOA in most adhesive flaps examined in detail. PFAS are an emerging pollutant, and India has yet to build a dedicated regulatory framework for them.",
-          "news": [
-            {
-              "title": "'Forever chemicals' found in adhesive bandages",
-              "source": "EurekAlert! (University of Notre Dame)",
-              "url": "https://www.eurekalert.org/news-releases/1155271"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to PFAS ('forever chemicals'), consider the following statements:\n1. Their persistence is due to the very strong carbon–fluorine bond.\n2. PFOA is listed under the Stockholm Convention on Persistent Organic Pollutants.\n3. PFAS break down quickly in sunlight and water.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 1,
-            "explain": "The carbon–fluorine bond is among the strongest in organic chemistry, which is why PFAS resist breakdown, and PFOA was listed under the Stockholm Convention in 2019 (PFOS in 2009). Statement 3 is the opposite of the truth: PFAS persist for decades in water, soil and living bodies."
-          },
-          "mains": {
-            "q": "What are 'forever chemicals'? Discuss their environmental and health risks and the regulatory approach India should adopt.",
-            "words": 150,
-            "intro": "Per- and polyfluoroalkyl substances (PFAS) are thousands of synthetic chemicals valued for repelling water, oil and heat, but they barely degrade in nature.",
-            "body": [
-              "Uses: non-stick cookware, firefighting foams, waterproof textiles, food packaging, cosmetics and medical products such as bandages.",
-              "Risks: they accumulate in water, soil, wildlife and human blood; the WHO's cancer agency IARC classified PFOA as carcinogenic to humans (Group 1) in 2023, and PFAS are linked to thyroid, immune and developmental effects.",
-              "Global action: listings under the Stockholm Convention, US EPA drinking-water limits of 4 parts per trillion for PFOA and PFOS (2024), and EU moves towards a broad PFAS restriction.",
-              "India's gaps: limited monitoring in rivers and groundwater, no dedicated PFAS standard for drinking water, and little data on industrial discharge.",
-              "Way forward: national monitoring, BIS standards, phase-out of non-essential uses, safer alternatives, polluter-pays clean-up and labelling."
-            ],
-            "conclusion": "Acting early on PFAS, guided by the precautionary principle, is cheaper than cleaning up a pollutant that never goes away."
-          },
-          "keywords": [
-            "PFAS",
-            "forever chemicals",
-            "PFOA",
-            "Stockholm Convention",
-            "precautionary principle",
-            "emerging pollutants"
-          ]
-        },
-        "scitech": {
-          "label": "Science & Tech",
-          "paper": "GS III · Science & Tech",
-          "topic": "Gene therapy for rare disorders: promise, cost and ethics",
-          "why": "MIT neuroscientists reported that a gene therapy restoring the SHANK3 gene improved behaviour and brain function in animal models of Phelan-McDermid syndrome, a rare neurodevelopmental disorder, and a related therapy is in early human trials. India too has begun developing affordable gene and cell therapies, a growing UPSC theme.",
-          "news": [
-            {
-              "title": "Gene therapy shows promise for rare neurodevelopmental disorder",
-              "source": "MIT News",
-              "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements:\n1. Gene therapy can use modified viruses such as adeno-associated viruses (AAV) to deliver genes into cells.\n2. NexCAR19, India's first indigenously developed CAR-T cell therapy, is used to treat certain blood cancers.\n3. All gene therapies change the genes passed on to a patient's children.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 only",
-              "2 and 3 only",
-              "1, 2 and 3",
-              "1 and 2 only"
-            ],
-            "answer": 3,
-            "explain": "AAV and lentiviral vectors are common delivery tools, and NexCAR19 (developed by IIT Bombay and Tata Memorial Centre) was approved in India in 2023 for certain B-cell cancers. Statement 3 is wrong: current therapies are somatic and do not affect eggs or sperm; germline editing is banned in India and most countries."
-          },
-          "mains": {
-            "q": "Gene therapy holds great promise for treating rare genetic disorders. Discuss its potential in India and the ethical and economic challenges involved.",
-            "words": 150,
-            "intro": "Gene therapy treats disease by adding, replacing or editing genes in a patient's cells, offering the hope of one-time cures for conditions that were once untreatable.",
-            "body": [
-              "Methods: viral vectors (AAV, lentivirus), cell therapies such as CAR-T, and gene editing tools like CRISPR-Cas9.",
-              "Indian progress: NexCAR19 CAR-T therapy (2023) at a fraction of global prices, and an early haemophilia A gene therapy trial at CMC Vellore with promising results.",
-              "Need: India has a large number of people with rare and genetic diseases such as haemophilia, thalassaemia and sickle cell disease; the National Policy for Rare Diseases, 2021 offers up to ₹50 lakh support for certain conditions.",
-              "Challenges: very high prices of imported therapies, limited manufacturing capacity, long-term safety unknowns and regulatory capacity.",
-              "Ethics: informed consent, equity of access, the ban on germline editing, and the line between therapy and enhancement."
-            ],
-            "conclusion": "With public funding, local manufacturing and strong ethics oversight, India can make gene therapy affordable not just for the few but for the many."
-          },
-          "keywords": [
-            "gene therapy",
-            "AAV vector",
-            "CAR-T",
-            "NexCAR19",
-            "rare diseases",
-            "germline editing"
-          ]
-        },
-        "security": {
-          "label": "Internal Security",
-          "paper": "GS III · Internal Security",
-          "topic": "Coastal security after 26/11: new patrol vessels and the remaining gaps",
-          "why": "The Indian Coast Guard has inducted ICGS Aparajit, one of a series of indigenously built Adamya-class fast patrol vessels from Goa Shipyard. More ships matter because India's long coastline remains vulnerable to smuggling, infiltration and illegal fishing, a lesson driven home by the 2008 Mumbai attacks.",
-          "news": [
-            {
-              "title": "Aparajit strengthens Coast Guard fleet as Adamya-class patrol vessel joins service",
-              "source": "Indian Defence News",
-              "url": "https://www.indiandefensenews.in/2026/11/aparajit-strengthens-coast-guard-fleet.html"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to India's coastal security, consider the following statements:\n1. The Indian Coast Guard functions under the Ministry of Defence.\n2. Coastal security follows a three-tier arrangement of the Navy, Coast Guard and state marine police.\n3. The Indian Coast Guard was created after the 2008 Mumbai terror attacks.\nWhich of the statements given above is/are correct?",
-            "options": [
-              "1 and 2 only",
-              "2 only",
-              "1 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 0,
-            "explain": "The Coast Guard is an armed force under the Ministry of Defence, and after 26/11 coastal defence was organised in three tiers with marine police guarding near-shore waters. Statement 3 is wrong: the Coast Guard was set up in 1977 and given statutory status by the Coast Guard Act, 1978."
-          },
-          "mains": {
-            "q": "The 26/11 attacks exposed serious gaps in India's coastal security. Assess the reforms undertaken since then and the challenges that remain.",
-            "words": 250,
-            "intro": "In November 2008, terrorists reached Mumbai by sea, revealing weak surveillance and poor coordination along India's long and busy coastline.",
-            "body": [
-              "Scale: India's coastline was re-measured at about 11,098 km in 2024, with over 1,300 islands and a large exclusive economic zone.",
-              "Reforms: Navy made overall in charge of maritime security; Coast Guard responsible for territorial waters; coastal police stations under the Coastal Security Scheme; a coastal radar chain and Automatic Identification System coverage.",
-              "Coordination: the NC3I network and the Information Management and Analysis Centre (IMAC) in Gurugram fuse maritime data; regular 'Sagar Kavach' exercises test the system.",
-              "Capability: indigenous fast patrol vessels (such as the Adamya class), offshore patrol vessels, aircraft and drones expand coverage.",
-              "Gaps: under-staffed and poorly trained marine police, many small fishing boats without transponders, drug and arms smuggling routes, and overlapping agencies.",
-              "Way forward: a national maritime security coordinator, biometric ID and tracking for fishers, community 'eyes and ears' programmes and more state funding."
-            ],
-            "conclusion": "Coastal security has improved greatly since 2008, but a layered system is only as strong as its weakest link — the local, near-shore tier."
-          },
-          "keywords": [
-            "coastal security",
-            "26/11",
-            "Indian Coast Guard",
-            "three-tier system",
-            "IMAC",
-            "Sagar Kavach"
-          ]
-        },
-        "ethics": {
-          "label": "Ethics",
-          "paper": "GS IV · Ethics theory",
-          "topic": "The capabilities approach: Martha Nussbaum and Amartya Sen",
-          "why": "Philosopher Martha Nussbaum has been awarded the Library of Congress's Kluge Prize, recognising work that, with Amartya Sen's, built the capabilities approach to justice. The idea that development means expanding what people can actually do and be shapes human development indices and many welfare policies.",
-          "news": [
-            {
-              "title": "Library of Congress awards John W. Kluge Prize to Martha C. Nussbaum",
-              "source": "UChicago News",
-              "url": "https://news.uchicago.edu/story/library-congress-awards-john-w-kluge-prize-martha-c-nussbaum"
-            }
-          ],
-          "mcq": {
-            "q": "The 'capabilities approach' to justice and human development is most closely associated with which of the following thinkers?",
-            "options": [
-              "John Rawls and Robert Nozick",
-              "Jeremy Bentham and J.S. Mill",
-              "Amartya Sen and Martha Nussbaum",
-              "Immanuel Kant and G.W.F. Hegel"
-            ],
-            "answer": 2,
-            "explain": "Amartya Sen developed the capabilities approach, and Martha Nussbaum extended it with a list of ten central capabilities. Rawls and Nozick are known for theories of justice as fairness and libertarian entitlement, Bentham and Mill for utilitarianism, and Kant and Hegel for deontology and idealism."
-          },
-          "mains": {
-            "q": "What is the capabilities approach? How can it guide public policy in India?",
-            "words": 150,
-            "intro": "The capabilities approach judges a society not by its income or happiness levels but by the real freedoms people have to lead lives they value.",
-            "body": [
-              "Core idea: 'functionings' are what a person does or is (being nourished, literate, mobile); 'capabilities' are the real opportunities to achieve them.",
-              "Nussbaum's ten central capabilities include life, bodily health, bodily integrity, senses and thought, emotions, practical reason, affiliation, other species, play and control over one's environment.",
-              "Contrast: unlike utilitarianism it does not add up happiness; unlike pure income measures it asks what resources can be converted into, given gender, disability or caste barriers.",
-              "Policy impact: the UNDP Human Development Index (1990, Mahbub ul Haq with Sen) and the multidimensional poverty index draw on this thinking.",
-              "Indian use: rights-based laws on education, food and work, disability-inclusive design and women's safety measures expand capabilities, not just incomes."
-            ],
-            "conclusion": "For a civil servant, the approach turns the question from 'what did we spend?' to 'what can people now do?', which is the true test of good governance."
-          },
-          "keywords": [
-            "capabilities approach",
-            "Amartya Sen",
-            "Martha Nussbaum",
-            "functionings",
-            "Human Development Index",
-            "justice"
-          ]
-        },
-        "case": {
-          "label": "Case Study",
-          "paper": "GS IV · Case study",
-          "topic": "Restarting a mine after a gas alarm: wages, coal supply and miners' lives",
-          "why": "The methane blast at the Chinakuri colliery in West Bengal on 13 December killed many miners and raised hard questions about safety warnings and accountability. Administrators often face pressure to resume operations quickly, which makes mine safety a realistic GS IV dilemma.",
-          "news": [
-            {
-              "title": "India's latest coal tragedy: Why do its miners keep getting trapped?",
-              "source": "Al Jazeera",
-              "url": "https://aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped"
-            }
-          ],
-          "mcq": {
-            "q": "Which of the following laws in India specifically aims to protect persons who disclose corruption or wilful misuse of power by public servants?",
-            "options": [
-              "Right to Information Act, 2005",
-              "Whistle Blowers Protection Act, 2014",
-              "Official Secrets Act, 1923",
-              "Public Records Act, 1993"
-            ],
-            "answer": 1,
-            "explain": "The Whistle Blowers Protection Act, 2014 sets up a mechanism to receive complaints about corruption and protect complainants from victimisation, though its full operation has been delayed. The RTI Act gives citizens access to information, while the Official Secrets Act and Public Records Act deal with secrecy and records management."
-          },
-          "mains": {
-            "q": "You are the District Collector of a coal-mining district. A week after a gas-detector alarm forced the evacuation of an underground mine, the mine management wants to resume work, saying readings are now normal. About 2,000 workers, many on contract, are losing daily wages; a nearby power plant warns of coal shortages; and one union demands an immediate restart while another alleges that safety equipment is faulty. The DGMS inspection report is still pending, and a senior political figure calls you to 'avoid delays'. What are the ethical issues involved? What will you do?",
-            "words": 250,
-            "intro": "The dilemma sets the immediate livelihood of thousands and energy supply against the right to life of the very workers who depend on the mine.",
-            "body": [
-              "Stakeholders: miners and their families, contract labour, unions, mine management, the power plant and consumers, DGMS, the district administration and political leadership.",
-              "Ethical issues: right to life vs right to livelihood, duty of care, conflict of interest and political pressure, transparency, and the moral cost of a preventable disaster.",
-              "Option 1 — allow restart on management's word: quick relief, but ignores warnings and exposes workers to grave risk. Option 2 — indefinite closure: safe but causes hardship and invites unrest. Option 3 — conditional, time-bound restart after independent verification.",
-              "Chosen course: keep operations suspended until DGMS completes its inspection; request an expedited, independent audit of gas sensors and ventilation; involve both unions in a joint safety committee; arrange interim wage support through the employer and district funds; inform the power plant and state on a clear timeline; record the political call and respond firmly in writing.",
-              "Follow-up: fix accountability for faulty equipment, ensure insurance and compensation, push for real-time gas monitoring and training for contract workers.",
-              "Values: integrity, courage of conviction, compassion, accountability, objectivity and the Gandhian talisman of putting the most vulnerable first."
-            ],
-            "conclusion": "A life lost cannot be compensated, while wages can be; a short, transparent pause with income support is both the ethical and the administratively sound choice."
-          },
-          "keywords": [
-            "right to life",
-            "livelihood",
-            "duty of care",
-            "political pressure",
-            "accountability",
-            "mine safety"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "paper": "Essay paper",
-          "topic": "Development as the expansion of freedom",
-          "why": "The honour for Martha Nussbaum, an architect of the capabilities approach, comes in a week when the news ranges from hunger in South Sudan to unsafe mines in Bengal. These stories ask whether growth means anything if people cannot live safely, eat enough or choose how to live.",
-          "news": [
-            {
-              "title": "Library of Congress awards John W. Kluge Prize to Martha C. Nussbaum",
-              "source": "UChicago News",
-              "url": "https://news.uchicago.edu/story/library-congress-awards-john-w-kluge-prize-martha-c-nussbaum"
-            },
-            {
-              "title": "Going days without food: Inside South Sudan's hunger crisis",
-              "source": "Al Jazeera",
-              "url": "https://aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"
-            }
-          ],
-          "mains": {
-            "q": "Development is the expansion of freedom.",
-            "words": 1200,
-            "intro": "Open with a scene: a girl in a village who now has a road, a school and a phone, yet cannot travel alone after dark — asking whether she is truly 'developed'.",
-            "body": [
-              "Define the idea: development as widening real choices (Sen's 'Development as Freedom', Nussbaum's capabilities), not only rising GDP.",
-              "Economic dimension: income matters as a means; jobs, credit and social security free people from want, but growth without distribution can leave freedoms unchanged.",
-              "Social dimension: education, health, nutrition and gender equality turn resources into capabilities; caste and patriarchy can block them.",
-              "Political dimension: democracy, free press and rule of law as freedoms in themselves; famines rarely occur in functioning democracies (Sen's argument).",
-              "Environmental and global dimension: freedoms of future generations, climate justice and humanitarian crises such as hunger in conflict zones.",
-              "Counter-view and synthesis: freedom without order or duties can be chaotic; Indian thought links liberty with responsibility (Gandhi's swaraj as self-rule), so development must balance rights and duties."
-            ],
-            "conclusion": "End by returning to the girl: development is complete only when she can walk the road freely — the true measure of progress is not what a nation has, but what its people are able to do and be."
-          },
-          "keywords": [
-            "freedom",
-            "capabilities",
-            "Amartya Sen",
-            "human development",
-            "swaraj",
-            "inclusive growth"
           ]
         }
       }

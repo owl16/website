@@ -1,7 +1,30 @@
 {
   "philosophy": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "date": "2026-12-24",
+        "paper": "GS IV · Ethics",
+        "topic": "Integrity and fair procedure in quasi-judicial decision-making",
+        "summary": "On 22 December the Gauhati High Court found that a Foreigners Tribunal had recorded false statements and introduced evidence not on the record before declaring a woman a foreigner. The case shows that when officials decide people's rights, integrity and fair procedure are not optional extras.",
+        "points": [
+          "Integrity means acting the same way whether or not anyone is watching; in quasi-judicial work it means deciding only on the record and the law.",
+          "Natural justice requires a fair hearing (audi alteram partem) and an unbiased decision-maker (nemo judex in causa sua); fabricating evidence breaks both.",
+          "Maneka Gandhi v. Union of India (1978): any procedure that takes away life or personal liberty must be fair, just and reasonable under Article 21.",
+          "Institutional pressure, such as disposal targets or performance reviews, can push officials towards shortcuts; ethical leadership must resist such incentives.",
+          "Kant's view that people must be treated as ends, never merely as means, applies with special force when a decision can lead to detention or statelessness.",
+          "Safeguards: reasoned orders, recorded hearings, legal aid, supervision by higher courts and training in evidence law."
+        ],
+        "fact": "In Maneka Gandhi v. Union of India (1978), the Supreme Court held that the 'procedure established by law' under Article 21 must be fair, just and reasonable, not arbitrary.",
+        "question": "‘Fairness of procedure is as important as the correctness of outcome in quasi-judicial decisions.’ Discuss with examples. (150 words)",
+        "keywords": [
+          "integrity",
+          "natural justice",
+          "quasi-judicial",
+          "Article 21",
+          "procedural fairness"
+        ]
+      },
       {
         "date": "2026-12-23",
         "paper": "GS IV · Ethics",
@@ -23,36 +46,35 @@
           "juristic person",
           "AI governance"
         ]
-      },
-      {
-        "date": "2026-12-22",
-        "paper": "GS IV · Ethics",
-        "topic": "Euthanasia and the right to die with dignity: the ethical arguments",
-        "summary": "Debates abroad this week, from assisted dying for prisoners to a contested review in Queensland, show that end-of-life choice is a live ethical question. For GS IV, the issue tests how we weigh autonomy against the sanctity of life, and compassion against the risk of coercion.",
-        "points": [
-          "Types: active vs passive euthanasia, and voluntary vs non-voluntary; physician-assisted dying is distinct from euthanasia because the patient performs the final act.",
-          "Case for: autonomy and self-determination (Kant's respect for persons, Mill's harm principle), relief of unbearable suffering, and dignity as control over one's own life story.",
-          "Case against: sanctity of life traditions, the 'slippery slope' worry, possible pressure on the poor, elderly and disabled, and the danger that it substitutes for good palliative care.",
-          "Indian law: Aruna Shanbaug (2011) allowed passive euthanasia under court supervision; Common Cause v Union of India (2018) read the right to die with dignity into Article 21 and upheld living wills; the procedure was simplified in 2023.",
-          "Active euthanasia remains illegal in India; Gian Kaur (1996) held that the right to life does not include a right to end it by suicide.",
-          "Ethical middle path: strong palliative care, informed consent, independent medical boards and safeguards for vulnerable groups."
-        ],
-        "fact": "The Netherlands (2002) was the first country to legalise euthanasia by statute; in India, Common Cause (2018) was decided by a five-judge Constitution Bench.",
-        "question": "'Dignity in dying is as much a part of the right to life as dignity in living.' Critically examine in the Indian context. (150 words)",
-        "keywords": [
-          "euthanasia",
-          "Common Cause 2018",
-          "living will",
-          "autonomy",
-          "sanctity of life",
-          "palliative care"
-        ]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "date": "2026-12-24",
+        "paper": "GS III · Science & Technology",
+        "topic": "Metal–organic frameworks (MOFs): porous materials for climate, water and industry",
+        "summary": "A DGIST team has made a copper-based metal–organic framework stable in water by adding one electron to some of its copper ions, turning it into a reusable catalyst. MOFs, which won the 2025 Nobel Prize in Chemistry, are moving from the lab into carbon capture, water harvesting and cleaner chemistry.",
+        "points": [
+          "MOFs are crystals built from metal ions or clusters joined by organic 'linker' molecules, creating a sponge-like structure full of tiny pores.",
+          "Their internal surface area is enormous, so a few grams can hold large amounts of gas; this suits carbon capture, hydrogen storage and gas separation.",
+          "Uses: pulling water from dry desert air, capturing CO2 from flue gas, removing pollutants from water and acting as catalysts.",
+          "A key weakness is that many MOFs break down in moisture; making them water-stable, as in the DGIST work, is vital for real-world use.",
+          "Related covalent organic frameworks (COFs) are made only of light elements; a copper COF from Tohoku and SRM University turns nitrate pollution into ammonia.",
+          "Links for India: National Green Hydrogen Mission (green ammonia), CCUS road map, water stress and nitrate contamination of groundwater."
+        ],
+        "fact": "The 2025 Nobel Prize in Chemistry was awarded to Susumu Kitagawa, Richard Robson and Omar Yaghi for the development of metal–organic frameworks.",
+        "question": "What are metal–organic frameworks? Discuss their potential in tackling India's climate and water challenges. (150 words)",
+        "keywords": [
+          "metal–organic framework",
+          "porous materials",
+          "catalysis",
+          "carbon capture",
+          "Nobel 2025"
+        ]
+      },
       {
         "date": "2026-12-23",
         "paper": "GS III · Science & Technology",
@@ -74,36 +96,35 @@
           "nitrate reduction",
           "circular economy"
         ]
-      },
-      {
-        "date": "2026-12-22",
-        "paper": "GS III · Science & Technology / Environment",
-        "topic": "Carbon capture, utilisation and storage (CCUS): turning CO2 into products",
-        "summary": "RIKEN scientists have made a recyclable plastic that forms when amine and guanidine compounds absorb carbon dioxide, even from ordinary air. Such carbon-utilisation chemistry is central to India's plan to cut emissions from hard-to-abate sectors on the road to net zero by 2070.",
-        "points": [
-          "CCUS = capturing CO2 from flue gas or air, then using it (urea, chemicals, building materials, fuels, polymers) or storing it permanently in deep geological formations.",
-          "Capture routes: post-combustion (amine scrubbing), pre-combustion, oxy-fuel combustion and direct air capture; amines bind CO2 chemically, which is why the RIKEN material can draw CO2 from air.",
-          "Utilisation already exists in India: urea is made from ammonia and CO2; enhanced oil recovery injects CO2 into ageing oil fields.",
-          "NITI Aayog's 2022 report on a CCUS policy framework flags steel, cement, refineries and fertilisers as priority sectors.",
-          "Limits: high energy cost of capture, storage-site mapping and monitoring, and 'carbon lock-in' if CCUS delays the shift away from fossil fuels.",
-          "Way forward: carbon market under the Carbon Credit Trading Scheme, 2023, viability-gap funding, CO2 transport hubs and research on cheaper sorbents."
-        ],
-        "fact": "Urea, CO(NH2)2, is industrially produced by reacting ammonia with carbon dioxide, making fertiliser plants one of the oldest users of captured CO2.",
-        "question": "What is carbon capture, utilisation and storage? Discuss its potential and limitations for decarbonising India's hard-to-abate sectors. (250 words)",
-        "keywords": [
-          "CCUS",
-          "direct air capture",
-          "amine scrubbing",
-          "net zero 2070",
-          "hard-to-abate sectors",
-          "carbon market"
-        ]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "date": "2026-12-24",
+        "paper": "GS II · Health / GS III · S&T",
+        "topic": "Regulating clinical trials in India: CDSCO, ethics committees and the NDCT Rules, 2019",
+        "summary": "On 22 December CDSCO asked registered ethics committees to review clinical trial and bioavailability/bioequivalence protocols within 30 working days and to adopt quality management systems. The move aims to speed up trials without weakening the protection of participants.",
+        "points": [
+          "Clinical trials are governed by the New Drugs and Clinical Trials (NDCT) Rules, 2019, framed under the Drugs and Cosmetics Act, 1940.",
+          "CDSCO, headed by the Drugs Controller General of India (DCGI) under the Health Ministry, grants trial permissions; ethics committees must be registered with it.",
+          "The NDCT Rules set faster timelines for drugs discovered and developed in India and allow some local trials to be waived for drugs already approved in certain countries.",
+          "Participant safeguards: informed consent, compensation for trial-related injury or death, and registration of trials on the Clinical Trials Registry–India (CTRI).",
+          "Ethical guidance: ICMR's National Ethical Guidelines for Biomedical and Health Research (2017) and the Declaration of Helsinki.",
+          "Balance needed: speed attracts research investment, but weak ethics review harms vulnerable participants and erodes trust."
+        ],
+        "fact": "Under the NDCT Rules, 2019, an application for a clinical trial of a drug discovered and developed in India is to be decided within 30 working days.",
+        "question": "India wants to become a hub for clinical research. How can it speed up approvals while protecting trial participants? (250 words)",
+        "keywords": [
+          "NDCT Rules 2019",
+          "CDSCO",
+          "ethics committee",
+          "informed consent",
+          "CTRI"
+        ]
+      },
       {
         "date": "2026-12-23",
         "paper": "GS II · Health / GS III · Biotechnology",
@@ -125,36 +146,35 @@
           "accelerated approval",
           "cell therapy"
         ]
-      },
-      {
-        "date": "2026-12-22",
-        "paper": "GS II · Health / GS III · Science & Technology",
-        "topic": "New-generation obesity drugs and India's non-communicable disease challenge",
-        "summary": "The US FDA has approved Glemway, which combines semaglutide (a GLP-1 drug) with cagrilintide (an amylin-pathway agent) for weight loss. For India, with rising obesity and diabetes, such drugs raise questions of access, price, safety and whether medicines can replace prevention.",
-        "points": [
-          "GLP-1 is a gut hormone that boosts insulin release after meals, slows stomach emptying and reduces appetite; amylin is co-secreted with insulin by pancreatic beta cells and adds to fullness.",
-          "Burden: NFHS-5 (2019–21) found 24% of women and 22.9% of men aged 15–49 overweight or obese; ICMR-INDIAB (2023) estimated about 101 million people with diabetes.",
-          "Policy response: National Programme for Prevention and Control of NCDs (NP-NCD), Eat Right India (FSSAI), Fit India Movement and population-based screening at Ayushman Arogya Mandirs.",
-          "Concerns: high price, lifelong use, side effects such as nausea and muscle loss, unsupervised cosmetic use and counterfeit products sold online.",
-          "Regulation: new drugs need CDSCO approval under the New Drugs and Clinical Trials Rules, 2019; pharmacovigilance is run through the PvPI.",
-          "Balance: drugs can help high-risk patients, but diet, activity, urban design and front-of-pack labelling remain the main levers."
-        ],
-        "fact": "Amylin is a peptide hormone secreted along with insulin by the beta cells of the pancreas.",
-        "question": "Obesity is emerging as a major public health challenge in India. Can pharmaceutical solutions substitute for preventive strategies? Discuss. (150 words)",
-        "keywords": [
-          "GLP-1",
-          "amylin",
-          "NFHS-5",
-          "NP-NCD",
-          "Eat Right India",
-          "pharmacovigilance"
-        ]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "date": "2026-12-24",
+        "paper": "GS II · Polity & Governance",
+        "topic": "Foreigners Tribunals and due process in citizenship decisions",
+        "summary": "On 22 December the Gauhati High Court set aside two Foreigners Tribunal opinions in Assam, citing manufactured evidence in one and calling the other proceeding a 'farcical exercise'. Earlier, in July 2026, the Supreme Court set aside opinions in 27 cases and ordered fresh hearings.",
+        "points": [
+          "Foreigners Tribunals are quasi-judicial bodies that give opinions on whether a person is a foreigner; most cases are in Assam.",
+          "They were set up under the Foreigners (Tribunals) Order, 1964 made under the Foreigners Act, 1946; the Immigration and Foreigners Act, 2025 has since replaced the 1946 Act.",
+          "The burden of proving citizenship lies on the person whose nationality is questioned, which makes fair procedure and proper notice crucial.",
+          "Sarbananda Sonowal v. Union of India (2005) struck down the IMDT Act, 1983; in 2024 a Constitution Bench upheld Section 6A of the Citizenship Act (Assam Accord cut-off).",
+          "Recurring concerns: ex parte orders, notices not properly served, rejection of documents over minor spelling differences and weak legal aid.",
+          "Reforms suggested: uniform procedure, trained members, legal aid through legal services authorities, digitised records and reasoned orders."
+        ],
+        "fact": "In In re Section 6A of the Citizenship Act (2024), the Supreme Court by a 4:1 majority upheld the provision granting citizenship to certain migrants who entered Assam before 25 March 1971.",
+        "question": "Citizenship determination must balance national security with the guarantees of Article 21. Examine with reference to Foreigners Tribunals in Assam. (250 words)",
+        "keywords": [
+          "Foreigners Tribunals",
+          "burden of proof",
+          "Assam Accord",
+          "Section 6A",
+          "due process"
+        ]
+      },
       {
         "date": "2026-12-23",
         "paper": "GS II · Polity & Governance",
@@ -176,36 +196,35 @@
           "parliamentary oversight",
           "FTA"
         ]
-      },
-      {
-        "date": "2026-12-22",
-        "paper": "GS I · Art & Culture / GS II · Governance",
-        "topic": "Protecting India's heritage: the ASI and the legal framework for monuments",
-        "summary": "An ASI expert team inspected Keeladi in Tamil Nadu amid a dispute over its excavation reports, while figures given to Parliament show about a third of ASI posts lying vacant. Both put the institutions and laws that protect India's past in the spotlight.",
-        "points": [
-          "ASI was founded in 1861 with Alexander Cunningham as its first Director-General; it now works under the Ministry of Culture and looks after about 3,691 centrally protected monuments and sites.",
-          "Constitution: Article 49 (DPSP) asks the state to protect monuments of national importance; Article 51A(f) makes valuing our composite culture a fundamental duty.",
-          "Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958: its 2010 amendment created a 100 m prohibited area and a further 200 m regulated area, and set up the National Monuments Authority.",
-          "Antiquities and Art Treasures Act, 1972 regulates the trade and export of antiquities; repatriation of stolen idols has picked up in recent years.",
-          "Challenges: staff vacancies, encroachment, unscientific restoration, slow publication of excavation reports and Centre–state friction over interpreting findings.",
-          "Reforms: faster peer-reviewed publication, scientific dating labs, public–private 'Adopt a Heritage' partnerships and community involvement."
-        ],
-        "fact": "Under the AMASR Act as amended in 2010, the 'prohibited area' extends 100 metres from a protected monument, and the 'regulated area' a further 200 metres beyond it.",
-        "question": "Examine the role of the Archaeological Survey of India in heritage conservation. What institutional reforms are needed to make it more effective? (150 words)",
-        "keywords": [
-          "ASI",
-          "AMASR Act 1958",
-          "Article 49",
-          "National Monuments Authority",
-          "Keeladi",
-          "heritage conservation"
-        ]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "date": "2026-12-24",
+        "paper": "GS II · International Relations",
+        "topic": "Ceasefires, truces and armistices: why pauses in war often fail",
+        "summary": "Russia has confirmed holiday ceasefires in its war with Ukraine over Christmas and New Year, though earlier truces have repeatedly broken down. Understanding the different kinds of pauses in conflict, and why they hold or collapse, is useful for IR answers.",
+        "points": [
+          "A ceasefire is an agreement to stop fighting, often temporary or local; a truce is usually short and limited, such as a holiday or humanitarian pause.",
+          "An armistice is a formal agreement ending active hostilities without settling the political dispute; a peace treaty settles the conflict in law.",
+          "The Korean War ended in the 1953 Armistice Agreement; no peace treaty has been signed, so the two Koreas remain technically at war.",
+          "Ukraine's Minsk I (2014) and Minsk II (2015) ceasefires failed for lack of verification, sequencing disputes and weak enforcement.",
+          "India–Pakistan: a 2003 ceasefire understanding on the LoC, renewed in February 2021, shows that ceasefires can lower violence without solving disputes.",
+          "Ceasefires last longer with clear lines, neutral monitoring, hotlines, sequenced steps towards political talks and costs for violations."
+        ],
+        "fact": "The UN Military Observer Group in India and Pakistan (UNMOGIP) has been deployed since 1949 to observe the ceasefire in Jammu and Kashmir.",
+        "question": "‘A ceasefire is not peace, but peace rarely comes without one.’ Discuss with reference to recent conflicts. (150 words)",
+        "keywords": [
+          "ceasefire",
+          "armistice",
+          "Minsk agreements",
+          "UNMOGIP",
+          "conflict resolution"
+        ]
+      },
       {
         "date": "2026-12-23",
         "paper": "GS II · International Relations",
@@ -227,36 +246,35 @@
           "CEPA",
           "supply chains"
         ]
-      },
-      {
-        "date": "2026-12-22",
-        "paper": "GS II · International Relations / GS III · Economy",
-        "topic": "IMF lending and conditionality: how the Extended Fund Facility works",
-        "summary": "The IMF board was due to consider a $1.6 billion tranche for Ukraine under its $8.1 billion Extended Fund Facility. The case shows how IMF loans are tied to reviews and reforms, a theme that links to India's own 1991 crisis.",
-        "points": [
-          "The IMF was created at Bretton Woods (1944) to support exchange-rate stability and help countries facing balance-of-payments (BoP) problems.",
-          "Stand-By Arrangement: short-term BoP support; Extended Fund Facility (EFF, 1974): medium-term support for structural problems, with longer repayment.",
-          "Money is released in tranches after periodic reviews that check whether agreed targets and reforms ('conditionality') have been met.",
-          "The SDR (Special Drawing Right) is valued against a basket of five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
-          "India drew on IMF support in 1981 and in 1991; the 1991 crisis triggered liberalisation, privatisation and globalisation reforms.",
-          "Critiques: austerity-heavy conditions, under-representation of emerging economies in quotas and voting, and delayed quota reform."
-        ],
-        "fact": "The value of the SDR is based on a basket of five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
-        "question": "Critically evaluate the role of IMF conditionality in resolving balance-of-payments crises. What lessons does India's 1991 experience offer? (250 words)",
-        "keywords": [
-          "IMF",
-          "Extended Fund Facility",
-          "conditionality",
-          "SDR",
-          "balance of payments",
-          "1991 crisis"
-        ]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "items": [
+      {
+        "date": "2026-12-24",
+        "paper": "GS IV · Attitude & emotional intelligence",
+        "topic": "Neuroplasticity and lifelong learning: why a growth mindset matters in public service",
+        "summary": "An MIT study published on 23 December reports a rapid form of plasticity in the adult neocortex that may explain how adults learn quickly, while another study links depression to faster brain ageing. The adult brain keeps changing, so attitude, learning habits and mental health shape performance at every age.",
+        "points": [
+          "Neuroplasticity is the brain's ability to change its connections in response to experience, learning and injury, throughout life.",
+          "Carol Dweck's 'growth mindset' is the belief that abilities can be developed through effort and feedback; a 'fixed mindset' treats them as unchangeable.",
+          "For administrators, a growth mindset helps them adapt to new technology, accept criticism and learn from failure instead of defending mistakes.",
+          "Chronic stress and depression can harm memory and decision-making; mental health support for officers is a performance issue, not only a welfare issue.",
+          "Institutional support: Mission Karmayogi (2020) and the iGOT Karmayogi platform for continuous, role-based learning of civil servants.",
+          "Emotional intelligence (self-awareness, self-regulation, empathy) can be learned and improved, much like any other skill."
+        ],
+        "fact": "Psychologist Donald Hebb proposed in 1949 that connections between neurons strengthen when they are repeatedly active together, a basic idea behind learning and plasticity.",
+        "question": "‘Learning is a lifelong attitude, not a phase of life.’ How can a growth mindset improve the effectiveness of civil servants? (150 words)",
+        "keywords": [
+          "neuroplasticity",
+          "growth mindset",
+          "Mission Karmayogi",
+          "emotional intelligence",
+          "mental health"
+        ]
+      },
       {
         "date": "2026-12-23",
         "paper": "GS IV · Emotional Intelligence",
@@ -277,30 +295,6 @@
           "resilience",
           "emotional intelligence",
           "secondary trauma"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "paper": "GS IV · Attitude & Aptitude",
-        "topic": "Context, perception and cognitive bias in decision-making",
-        "summary": "Neuroscientists report that the brain blends what we sense now with what we experienced moments earlier, so the same stimulus can feel different. For civil servants, this is a reminder that judgment is shaped by context, and that objectivity needs deliberate safeguards.",
-        "points": [
-          "Perception is constructive: the brain uses recent experience as a prior, which aids speed but can distort judgment.",
-          "Common biases: anchoring, framing, confirmation bias, the halo effect and availability (Kahneman and Tversky's work on heuristics).",
-          "Administrative risks: a file judged after a string of rejections may be treated more harshly; first impressions in interviews can colour the whole assessment.",
-          "Safeguards: checklists, written criteria, blind evaluation, devil's advocate reviews, rotation and cooling-off periods before big decisions.",
-          "Link to GS IV values: objectivity, impartiality and non-partisanship depend on knowing one's own biases, which is a core part of emotional intelligence.",
-          "Essay angle: 'We see the world not as it is, but as we are' — the limits of perception and the case for humility."
-        ],
-        "fact": "Anchoring bias, the tendency to rely heavily on the first piece of information encountered, was described by Amos Tversky and Daniel Kahneman in 1974.",
-        "question": "'Objectivity in administration is less a natural trait than a disciplined practice.' Discuss with reference to cognitive biases. (150 words)",
-        "keywords": [
-          "cognitive bias",
-          "anchoring",
-          "framing",
-          "objectivity",
-          "impartiality",
-          "emotional intelligence"
         ]
       }
     ]
