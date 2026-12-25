@@ -1,7 +1,30 @@
 {
   "philosophy": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "date": "2026-12-25",
+        "paper": "GS IV · Ethics (integrity & probity)",
+        "topic": "Honesty in the age of generative AI: integrity, authorship and fair assessment",
+        "summary": "Debates in philosophy departments over AI-written essays and AI detectors raise basic questions of honesty and fairness. For civil servants the same issue appears whenever drafting, analysis or decisions are handed to AI tools: who is the real author, and who is answerable?",
+        "points": [
+          "Integrity means consistency between what one presents and what one actually did; passing off AI output as one's own work is a form of misrepresentation.",
+          "Detectors give probabilities, not proof: relying on them alone risks punishing honest people, which offends natural justice (audi alteram partem).",
+          "Transparency is the middle path: disclose where AI was used, verify its claims, and keep human responsibility for the final product.",
+          "UGC's 2018 Regulations on academic integrity and plagiarism show how institutions build graded penalties and due process into honesty rules.",
+          "In administration, AI-drafted notes or orders must still reflect the officer's own application of mind, a requirement courts insist on in quasi-judicial work."
+        ],
+        "fact": "The UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations were notified in 2018.",
+        "question": "\"Using a tool is not dishonest; hiding its use is.\" Examine this statement in the context of generative AI in education and public administration. (150 words)",
+        "keywords": [
+          "integrity",
+          "authorship",
+          "AI detection",
+          "natural justice",
+          "application of mind",
+          "transparency"
+        ]
+      },
       {
         "date": "2026-12-24",
         "paper": "GS IV · Ethics",
@@ -24,34 +47,36 @@
           "Article 21",
           "procedural fairness"
         ]
-      },
-      {
-        "date": "2026-12-23",
-        "paper": "GS IV · Ethics",
-        "topic": "Moral and legal personhood: can AI systems be bearers of rights and duties?",
-        "summary": "A multi-faith coalition's statement against legal personhood for AI revives an old question: what makes an entity a 'person' in ethics and law? The answer shapes accountability for harms caused by autonomous systems.",
-        "points": [
-          "Moral agency (capacity to act for reasons and be held responsible) differs from moral patiency (capacity to be wronged, usually tied to sentience).",
-          "Legal personhood is a functional fiction: companies, trusts and, in India, idols are juristic persons that can own property and sue.",
-          "Granting AI personhood risks an 'accountability gap' where developers and deployers shift blame onto the machine.",
-          "Kantian ethics ties personhood to rational autonomy; utilitarians focus on the capacity to suffer (Bentham) — current AI shows neither convincingly.",
-          "Better route: risk-based regulation (e.g., EU AI Act) with clear human liability, transparency and audit duties."
-        ],
-        "fact": "In March 2017 the Uttarakhand High Court declared the Ganga and Yamuna 'living entities'; the Supreme Court stayed the order in July 2017.",
-        "question": "\"Extending personhood to machines may dilute human responsibility rather than enhance it.\" Critically examine. (150 words)",
-        "keywords": [
-          "moral agency",
-          "legal personhood",
-          "accountability gap",
-          "juristic person",
-          "AI governance"
-        ]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "date": "2026-12-25",
+        "paper": "GS III · Science & Technology / Environment",
+        "topic": "Plastics from CO2 and chemically recyclable polymers: towards a circular plastics economy",
+        "summary": "RIKEN scientists have made a recyclable plastic directly from CO2 in ordinary air, and other groups are designing polymers that can be broken back into building blocks. These advances link chemistry to two policy goals: cutting emissions and ending plastic pollution.",
+        "points": [
+          "Conventional plastics are made from fossil feedstocks and most are not recycled; carbon-based alternatives aim to use waste CO2 as a raw material instead.",
+          "Supramolecular plastics are held together by reversible bonds, so they can be taken apart and reformed, which helps recycling.",
+          "Chemical (feedstock) recycling breaks polymers into monomers, unlike mechanical recycling, which degrades quality over cycles.",
+          "Limits remain: lab-scale processes, energy needs, cost and the question of how long the carbon actually stays locked away.",
+          "India's Plastic Waste Management Rules, 2016 (amended 2021–22) ban identified single-use plastics from 1 July 2022 and make producers responsible through Extended Producer Responsibility (EPR).",
+          "Global talks on a legally binding plastics treaty under UNEA have not yet reached agreement, keeping national action central."
+        ],
+        "fact": "India banned a list of identified single-use plastic items with effect from 1 July 2022 under the amended Plastic Waste Management Rules.",
+        "question": "Discuss how advances in polymer chemistry, such as CO2-derived and chemically recyclable plastics, can support India's goals on plastic waste and climate change. What are their limitations? (250 words)",
+        "keywords": [
+          "carbon utilisation",
+          "supramolecular polymer",
+          "chemical recycling",
+          "EPR",
+          "single-use plastic",
+          "circular economy"
+        ]
+      },
       {
         "date": "2026-12-24",
         "paper": "GS III · Science & Technology",
@@ -74,34 +99,35 @@
           "carbon capture",
           "Nobel 2025"
         ]
-      },
-      {
-        "date": "2026-12-23",
-        "paper": "GS III · Science & Technology",
-        "topic": "Green chemistry: cleaner reactions, less solvent and waste-to-value",
-        "summary": "This week's advances — ball-mill amide synthesis, nitrate-to-ammonia catalysis and room-temperature sulfur polymers — illustrate green chemistry in action. For India, a large chemicals and pharma exporter, cleaner processes cut pollution and costs.",
-        "points": [
-          "The 12 Principles of Green Chemistry (Anastas and Warner, 1998) stress waste prevention, atom economy, safer solvents and energy efficiency.",
-          "Mechanochemistry uses mechanical force (ball mills) to drive reactions with little or no solvent — useful for drug manufacturing.",
-          "Electrochemical nitrate reduction can turn farm-runoff pollution into ammonia, a fertiliser, offering a low-temperature alternative route.",
-          "Refining leaves large surpluses of sulfur; converting it into polymers creates value from waste (circular economy).",
-          "India link: solvent-heavy API manufacturing and effluent issues in pharma clusters make green chemistry an industrial-policy priority."
-        ],
-        "fact": "The Haber–Bosch process makes ammonia from nitrogen and hydrogen over an iron-based catalyst at high temperature and pressure.",
-        "question": "What is green chemistry? Discuss how its adoption can help India's chemical and pharmaceutical industries reconcile growth with environmental protection. (150 words)",
-        "keywords": [
-          "green chemistry",
-          "atom economy",
-          "mechanochemistry",
-          "nitrate reduction",
-          "circular economy"
-        ]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "date": "2026-12-25",
+        "paper": "GS II · Health / GS III · S&T",
+        "topic": "Hypertension: India's silent epidemic and the new drug classes treating resistant cases",
+        "summary": "The US approval of lorundrostat, a second aldosterone synthase inhibitor, highlights new options for blood pressure that stays high despite several drugs. For India, where hypertension is a leading driver of heart attacks, strokes and kidney disease, the bigger challenge is screening and steady treatment with existing cheap medicines.",
+        "points": [
+          "Resistant hypertension means blood pressure stays above target despite three drugs of different classes, usually including a diuretic.",
+          "Aldosterone synthase inhibitors cut the body's production of aldosterone, a hormone that makes the kidneys retain salt and water.",
+          "The India Hypertension Control Initiative (IHCI), started in 2017 with ICMR and WHO, uses simple standard treatment protocols in primary care.",
+          "The '75/25' initiative (2023) aimed to put 75 million people with hypertension or diabetes on standard care by 2025 through Ayushman Arogya Mandirs.",
+          "Hurdles: low awareness, poor adherence, salt-heavy diets and out-of-pocket spending; new branded drugs will be costly until generics arrive."
+        ],
+        "fact": "The India Hypertension Control Initiative was launched in 2017 by the Health Ministry with ICMR and WHO India.",
+        "question": "Non-communicable diseases such as hypertension need continuity of care more than new technology. Critically examine India's approach to hypertension control. (250 words)",
+        "keywords": [
+          "resistant hypertension",
+          "aldosterone",
+          "IHCI",
+          "75/25 initiative",
+          "NCDs",
+          "primary health care"
+        ]
+      },
       {
         "date": "2026-12-24",
         "paper": "GS II · Health / GS III · S&T",
@@ -124,34 +150,36 @@
           "informed consent",
           "CTRI"
         ]
-      },
-      {
-        "date": "2026-12-23",
-        "paper": "GS II · Health / GS III · Biotechnology",
-        "topic": "CAR-T cell therapy: frontier cancer treatment and the affordability question",
-        "summary": "The US FDA's accelerated approval of another BCMA-targeted CAR-T for multiple myeloma shows how fast cell therapy is moving. India's own low-cost CAR-T shows a path to wider access.",
-        "points": [
-          "CAR-T: a patient's T-cells are genetically engineered to carry a chimeric antigen receptor that recognises a tumour antigen (e.g., CD19, BCMA), then re-infused.",
-          "Main risks: cytokine release syndrome and neurotoxicity; treatment needs specialised centres.",
-          "Accelerated approval relies on surrogate endpoints (like response rates) and requires confirmatory trials.",
-          "Western list prices run into hundreds of thousands of dollars; Indian development has sharply cut costs.",
-          "Regulation in India: New Drugs and Clinical Trials Rules, 2019 and CDSCO; gene therapy also guided by ICMR guidelines."
-        ],
-        "fact": "NexCAR19, India's first indigenously developed CAR-T therapy (ImmunoACT, incubated at IIT Bombay, with Tata Memorial Centre), was approved by CDSCO in October 2023.",
-        "question": "Explain CAR-T cell therapy. How can India make advanced cell and gene therapies affordable and accessible? (150 words)",
-        "keywords": [
-          "CAR-T",
-          "NexCAR19",
-          "BCMA",
-          "accelerated approval",
-          "cell therapy"
-        ]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "date": "2026-12-25",
+        "paper": "GS II · Governance",
+        "topic": "Reforming India's statistical system: better data for better policy",
+        "summary": "The Centre has backed the VISTAR scheme (₹4,371.10 crore, 2026–27 to 2030–31) to modernise data systems, while monthly labour data now show trends such as women's participation rising to 36.1% in November 2026. Reliable, timely statistics are the base of evidence-based governance.",
+        "points": [
+          "The National Statistical Office (NSO) was formed in 2019 by merging the Central Statistics Office and the National Sample Survey Office under MoSPI.",
+          "The Rangarajan Commission (2001) led to the National Statistical Commission (2006) as an autonomous body to set standards and priorities.",
+          "The Collection of Statistics Act, 2008 gives legal backing to surveys and protects the confidentiality of respondents.",
+          "The Periodic Labour Force Survey (since 2017) now gives monthly estimates, letting policy react faster to changes in jobs.",
+          "Problems: delays (the Census due in 2021), outdated base years, weak state-level data and questions about credibility when data are withheld.",
+          "Reforms: regular base-year revisions, use of administrative and digital data, a stronger NSC and open data access."
+        ],
+        "fact": "The National Statistical Office was created in 2019 by merging the CSO and the NSSO under the Ministry of Statistics and Programme Implementation.",
+        "question": "\"What gets measured gets managed.\" Examine the importance of a credible and timely statistical system for governance in India and suggest reforms. (150 words)",
+        "keywords": [
+          "NSO",
+          "MoSPI",
+          "PLFS",
+          "National Statistical Commission",
+          "VISTAR",
+          "evidence-based policy"
+        ]
+      },
       {
         "date": "2026-12-24",
         "paper": "GS II · Polity & Governance",
@@ -174,34 +202,36 @@
           "Section 6A",
           "due process"
         ]
-      },
-      {
-        "date": "2026-12-23",
-        "paper": "GS II · Polity & Governance",
-        "topic": "Parliament and foreign policy: treaty-making powers and legislative oversight",
-        "summary": "The External Affairs Minister's statements in both Houses on new trade agreements highlight how India's treaty-making is an executive function, with Parliament's role mostly after the fact. This raises questions about oversight of deals with wide economic impact.",
-        "points": [
-          "Treaty-making flows from the Union's executive power (Article 73) read with Union List entries on foreign affairs and treaties (Entries 10 and 14).",
-          "Article 253 lets Parliament make laws to implement treaties even on State List subjects.",
-          "No constitutional requirement of parliamentary ratification, unlike the US Senate's role.",
-          "Oversight tools: ministerial statements, questions, debates and the Standing Committee on External Affairs.",
-          "Reform ideas: consultation with states on trade deals affecting agriculture and MSMEs; tabling FTA impact assessments."
-        ],
-        "fact": "Article 253 of the Constitution empowers Parliament to legislate for any part of India to implement international treaties, agreements or conventions.",
-        "question": "Treaty-making in India is an executive prerogative. Should Parliament have a greater role in approving trade agreements? Discuss. (250 words)",
-        "keywords": [
-          "Article 253",
-          "Article 73",
-          "treaty-making",
-          "parliamentary oversight",
-          "FTA"
-        ]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "date": "2026-12-25",
+        "paper": "GS II · International Relations",
+        "topic": "Naval blockades, sanctions and freedom of navigation in international law",
+        "summary": "A US naval blockade of Iranian ports has squeezed Iran's oil exports and contributed to an energy crisis there. Blockades sit at the edge of war and peace, and the rules on them matter to India, which depends on safe sea lanes through the Strait of Hormuz.",
+        "points": [
+          "A blockade is a belligerent act that stops ships entering or leaving an enemy's ports; the 1856 Paris Declaration required blockades to be 'effective' to be binding.",
+          "The San Remo Manual (1994) restates the law of naval warfare: blockades must be declared, impartial and must not starve civilians.",
+          "UN General Assembly Resolution 3314 (1974) lists a blockade of ports by armed forces as an act of aggression, unless justified, for example under UN Charter Article 42 or self-defence (Article 51).",
+          "UNCLOS guarantees freedom of navigation on the high seas and transit passage through international straits such as Hormuz.",
+          "Unilateral sanctions differ from UN Security Council sanctions, which bind all member states; India follows UN sanctions as policy.",
+          "For India: oil and LPG imports, shipping costs, the safety of seafarers and the Gulf diaspora, and projects such as Chabahar are all affected."
+        ],
+        "fact": "UN General Assembly Resolution 3314 (1974), defining aggression, includes the blockade of a state's ports or coasts by another state's armed forces.",
+        "question": "How do naval blockades and unilateral sanctions in West Asia affect India's energy security and maritime interests? Suggest a policy response. (250 words)",
+        "keywords": [
+          "blockade",
+          "San Remo Manual",
+          "UNCLOS",
+          "transit passage",
+          "unilateral sanctions",
+          "energy security"
+        ]
+      },
       {
         "date": "2026-12-24",
         "paper": "GS II · International Relations",
@@ -224,34 +254,35 @@
           "UNMOGIP",
           "conflict resolution"
         ]
-      },
-      {
-        "date": "2026-12-23",
-        "paper": "GS II · International Relations",
-        "topic": "India's new-generation trade deals and strategic autonomy",
-        "summary": "Briefing Parliament, the External Affairs Minister presented the EU FTA, Canada CEPA talks and an interim US deal as proof India can deepen ties without choosing sides. The episode is a live example of multi-alignment in trade diplomacy.",
-        "points": [
-          "Strategic autonomy: freedom to pursue national interest across partners rather than joining blocs.",
-          "Trade pivot: after leaving RCEP talks in 2019, India signed deals with UAE (CEPA, 2022), Australia (ECTA, 2022) and EFTA (TEPA, 2024).",
-          "New-generation FTAs go beyond tariffs: services, mobility, investment, IPR, sustainability and digital trade.",
-          "Risks: carbon border taxes, standards-based barriers, and pressure on sensitive sectors like dairy and agriculture.",
-          "Gains: supply-chain diversification, market access for labour-intensive exports, and leverage in a fragmented trade order."
-        ],
-        "fact": "India and the four-nation EFTA bloc (Switzerland, Norway, Iceland, Liechtenstein) signed the Trade and Economic Partnership Agreement in March 2024.",
-        "question": "\"India's recent trade agreements reflect multi-alignment rather than alignment.\" Analyse in the context of a fragmenting global trade order. (250 words)",
-        "keywords": [
-          "strategic autonomy",
-          "multi-alignment",
-          "FTA",
-          "CEPA",
-          "supply chains"
-        ]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "date": "2026-12-25",
+        "paper": "GS IV · Aptitude / Essay",
+        "topic": "Decision-making under uncertainty: bounded rationality, heuristics and good judgment",
+        "summary": "New research shows single brain cells tracking the best achievable outcome while monkeys solve a complex packing puzzle, and other work shows the brain estimating its own uncertainty. Administrators face the same problem daily: making sound choices with limited time, data and attention.",
+        "points": [
+          "Herbert Simon's idea of 'bounded rationality' says people 'satisfice' (choose a good-enough option) because information and time are limited.",
+          "Daniel Kahneman's two systems: fast, intuitive System 1 and slow, deliberate System 2; heuristics save effort but cause biases such as anchoring and availability.",
+          "Knowing how confident one should be (calibration) is a skill; overconfidence in uncertain situations causes many policy failures.",
+          "Tools for better decisions: checklists, pre-mortems, seeking dissenting views, using data dashboards and reviewing past decisions.",
+          "Ethical link: under uncertainty, the precautionary principle and transparency about risks protect the public's trust."
+        ],
+        "fact": "Herbert Simon introduced 'bounded rationality' and 'satisficing'; he won the Nobel Prize in Economics in 1978.",
+        "question": "\"Good judgment comes from experience, and experience comes from bad judgment.\" How can civil servants improve decision-making under uncertainty? (150 words)",
+        "keywords": [
+          "bounded rationality",
+          "satisficing",
+          "heuristics",
+          "cognitive bias",
+          "calibration",
+          "pre-mortem"
+        ]
+      },
       {
         "date": "2026-12-24",
         "paper": "GS IV · Attitude & emotional intelligence",
@@ -273,28 +304,6 @@
           "Mission Karmayogi",
           "emotional intelligence",
           "mental health"
-        ]
-      },
-      {
-        "date": "2026-12-23",
-        "paper": "GS IV · Emotional Intelligence",
-        "topic": "Counterfactual thinking, rumination and emotional resilience",
-        "summary": "A new study links vivid 'what if' thoughts to the severity of trauma symptoms. For administrators who face crises and losses, managing such thinking is a core part of emotional intelligence.",
-        "points": [
-          "Counterfactual thinking imagines alternatives to past events; 'upward' counterfactuals (how it could have been better) can fuel regret and self-blame.",
-          "Used constructively, counterfactuals aid learning (after-action reviews); used repetitively, they become rumination.",
-          "Emotional intelligence components (Goleman): self-awareness, self-regulation, motivation, empathy, social skills.",
-          "Civil servants exposed to disasters and violence face secondary trauma; peer support and counselling build resilience.",
-          "Ethical link: compassion towards victims means avoiding blame-shifting language that worsens self-blame."
-        ],
-        "fact": "The term 'emotional intelligence' was formalised by Peter Salovey and John Mayer in 1990 and popularised by Daniel Goleman's 1995 book.",
-        "question": "How can emotional intelligence help a civil servant cope with stress and trauma in crisis situations? Illustrate with examples. (150 words)",
-        "keywords": [
-          "counterfactual thinking",
-          "rumination",
-          "resilience",
-          "emotional intelligence",
-          "secondary trauma"
         ]
       }
     ]

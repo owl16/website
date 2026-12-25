@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "papers": {
+        "gs1": {
+          "label": "GS I",
+          "area": "Modern Indian History · Personalities",
+          "topic": "Madan Mohan Malaviya at 165: education, the press and moderate nationalism",
+          "why": "December 25 marks the birth anniversaries of Pandit Madan Mohan Malaviya (born 1861) and Atal Bihari Vajpayee, observed as Good Governance Day. Malaviya's career links the moderate phase of the national movement, nation-building through education and the rise of the Indian-language press, all recurring UPSC themes.",
+          "news": [
+            {
+              "title": "Atal Bihari Vajpayee Jayanti 2026 and Good Governance Day",
+              "source": "Vajiram & Ravi",
+              "date": "2026-12-25",
+              "url": "https://vajiramandravi.com/current-affairs/atal-bihari-vajpayee-jayanti-2026/"
+            },
+            {
+              "title": "MP government to observe Good Governance Day on Vajpayee's birth anniversary",
+              "source": "Social News XYZ (IANS)",
+              "date": "2026-12-24",
+              "url": "https://www.socialnews.xyz/2026/12/24/mp-govt-to-observe-good-governance-day-across-state-on-vajpayees-birth-anniversary/"
+            }
+          ],
+          "points": [
+            "Born in Allahabad on 25 December 1861; called 'Mahamana'; presided over the Indian National Congress in 1909 and 1918.",
+            "Founded Banaras Hindu University (1916) to blend modern science and technical education with Indian learning; it became one of Asia's largest residential universities.",
+            "Journalism: edited Hindustan, launched the Hindi weekly Abhyudaya (1907) and the English daily The Leader (1909), and later chaired the Hindustan Times.",
+            "Member of the Imperial Legislative Council (1909–1920); campaigned against the indentured labour system and attended the Second Round Table Conference (1931).",
+            "Helped popularise 'Satyameva Jayate' as a national motto; awarded the Bharat Ratna posthumously (announced 2014) along with Atal Bihari Vajpayee.",
+            "Exam angle: shows the moderates' faith in constitutional methods, education and public opinion as tools of national awakening."
+          ],
+          "facts": [
+            "Banaras Hindu University was founded in 1916 under the Banaras Hindu University Act, 1915.",
+            "Madan Mohan Malaviya and Atal Bihari Vajpayee were both announced for the Bharat Ratna in December 2014."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "Assess the role of educational institutions founded by Indians in the late 19th and early 20th centuries in shaping national consciousness.",
+              "hints": [
+                "BHU (Malaviya), Aligarh (Sir Syed), DAV institutions, Fergusson College (Deccan Education Society)",
+                "Modern science plus Indian languages and culture",
+                "Produced leaders, teachers and public opinion",
+                "Limits: elite reach, community lines"
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "The Indian-language press was both a mirror and a maker of the freedom movement. Discuss with examples.",
+              "hints": [
+                "Abhyudaya, Kesari, Amrita Bazar Patrika, Swadesamitran",
+                "Vernacular Press Act, 1878 and resistance to it",
+                "Spread of nationalist ideas to small towns",
+                "Role in Swadeshi and later mass movements"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Which of the following newspapers was founded by Madan Mohan Malaviya? (a) Kesari (b) The Leader (c) Bombay Chronicle (d) Young India",
+              "hints": [
+                "Answer: (b) The Leader — an English daily started from Allahabad in 1909; Kesari was Tilak's, Bombay Chronicle was Pherozeshah Mehta's, Young India was edited by Gandhi."
+              ]
+            }
+          ],
+          "keywords": [
+            "Mahamana",
+            "BHU",
+            "moderates",
+            "vernacular press",
+            "Abhyudaya",
+            "Bharat Ratna"
+          ]
+        },
+        "gs2": {
+          "label": "GS II",
+          "area": "Polity · Judiciary",
+          "topic": "Supreme Court at full strength of 38: judicial capacity, appointments and pendency",
+          "why": "On 22 December 2026 the Supreme Court reached its full sanctioned strength of 38 judges, including the Chief Justice, after Parliament raised the number from 34 earlier this year. The moment invites a closer look at how judges are appointed and whether more judges alone can cut pendency.",
+          "news": [
+            {
+              "title": "Justices Ashwani Kumar Mishra, KM Nataraj take oath; apex court at full strength",
+              "source": "Bar & Bench",
+              "date": "2026-12-22",
+              "url": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
+            },
+            {
+              "title": "Supreme Court reaches full strength of 38, line of CJI succession clear till 2034",
+              "source": "The Week",
+              "date": "2026-12-22",
+              "url": "https://www.theweek.in/news/india/2026/12/22/supreme-court-reaches-full-strength-of-38-line-of-cji-succession-clear-till-2034.amp.html"
+            }
+          ],
+          "points": [
+            "Article 124(1) lets Parliament fix the number of judges by law; it does so through the Supreme Court (Number of Judges) Act, 1956, amended several times (34 in 2019, 38 in 2026).",
+            "Appointments follow the collegium system built by the Second (1993) and Third (1998) Judges cases; the NJAC (99th Amendment) was struck down in 2015.",
+            "Elevation directly from the Bar is permitted under Article 124(3) for a 'distinguished jurist' or an advocate of a High Court for ten years, but is rare.",
+            "More judges help, but pendency also depends on adjournments, vacancies in High Courts and lower courts, government litigation and weak case management.",
+            "Ideas in debate: a revised Memorandum of Procedure, an All India Judicial Service, regional benches or a Court of Appeal, and greater use of technology (e-Courts Phase III).",
+            "Long-term stability: a full bench allows more Constitution Benches to hear pending references."
+          ],
+          "facts": [
+            "The Supreme Court began in 1950 with eight judges (the CJI and seven others) as provided in Article 124(1).",
+            "Article 128 allows retired judges to be requested to sit in the Supreme Court, and Article 127 provides for ad hoc judges."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "Increasing the number of judges is necessary but not sufficient to reduce pendency. Discuss.",
+              "hints": [
+                "Vacancies and appointment delays",
+                "Adjournments and procedural delays",
+                "Government as the biggest litigant",
+                "Case management, e-Courts, ADR"
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Critically examine the collegium system of appointing judges. Is there a case for reviving a reformed judicial appointments commission?",
+              "hints": [
+                "Judges cases 1981, 1993, 1998",
+                "NJAC verdict 2015 and judicial independence",
+                "Concerns: transparency, diversity, delays",
+                "Middle path: MoP reform, secretariat, published criteria"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Who is empowered to increase the number of judges of the Supreme Court of India? (a) The President by order (b) The Chief Justice of India (c) Parliament by law (d) The Union Cabinet",
+              "hints": [
+                "Answer: (c) — Article 124(1) allows Parliament to prescribe a larger number of judges by law; it has done so through the 1956 Act and its amendments."
+              ]
+            }
+          ],
+          "keywords": [
+            "Article 124",
+            "collegium",
+            "NJAC",
+            "pendency",
+            "Memorandum of Procedure",
+            "AIJS"
+          ]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Economy · Inflation & external sector",
+          "topic": "RBI's December Bulletin: high growth, entrenched inflation and a widening current account deficit",
+          "why": "The RBI's December 2026 Bulletin reports 7.9% GDP growth in Q2 FY27 but warns that inflation, above 6% for two months, is becoming broad-based, while the current account deficit widened to 2.0% of GDP. This mix tests the flexible inflation targeting framework and India's external buffers.",
+          "news": [
+            {
+              "title": "RBI December 2026 Bulletin: growth momentum continues, but inflation risks rise",
+              "source": "Zee Business",
+              "date": "2026-12-24",
+              "url": "https://www.zeebiz.com/market-news/news-rbi-december-2026-bulletin-growth-momentum-continues-but-inflation-risks-rise-key-takeaways-407679"
+            },
+            {
+              "title": "Indian economy remains resilient in Q3, but inflationary pressures becoming broad-based: RBI Bulletin",
+              "source": "The Tribune",
+              "date": "2026-12-24",
+              "url": "https://www.tribuneindia.com/news/current-account-deficit/indian-economy-remains-resilient-in-q3-but-inflationary-pressures-becoming-broad-based-rbi-bulletin"
+            }
+          ],
+          "points": [
+            "Flexible inflation targeting: CPI target of 4% with a band of 2–6%, set under Section 45ZA of the RBI Act, 1934 (amended 2016); a six-member MPC sets the repo rate.",
+            "If inflation stays outside the band for three consecutive quarters, the RBI must report to the government on the reasons and remedial steps (Section 45ZN).",
+            "The MPC raised the repo rate by 50 basis points to 6.00% in December; rate hikes cool demand but act with lags and may slow growth.",
+            "'Broad-based' inflation means rising prices beyond food and fuel, visible in core inflation, which raises the risk of wage-price spirals and unanchored expectations.",
+            "A CAD of 2.0% of GDP is usually seen as manageable if financed by stable flows (FDI) rather than volatile portfolio money; high oil prices and a bigger trade deficit are drivers.",
+            "Policy mix: supply-side steps (buffer stocks, import duties, export curbs), fiscal prudence and export promotion alongside monetary tightening."
+          ],
+          "facts": [
+            "The Monetary Policy Committee has six members: three from the RBI including the Governor, and three external members appointed by the Centre.",
+            "India's CPI-based inflation target is 4% with a tolerance band of ±2 percentage points."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "When inflation is driven by supply shocks, monetary tightening alone is a blunt instrument. Discuss in the Indian context.",
+              "hints": [
+                "Food and fuel shocks, imported inflation",
+                "Transmission lags and growth costs",
+                "Role of supply-side and fiscal measures",
+                "Anchoring expectations: credibility of the RBI"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Examine the causes of the widening current account deficit in India and the measures to keep it sustainable.",
+              "hints": [
+                "Oil import bill and trade deficit",
+                "Services exports and remittances as cushions",
+                "FDI vs FPI financing",
+                "Export competitiveness, forex reserves"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Under the RBI Act, 1934, the RBI must report to the Central Government when it fails to meet the inflation target. Failure is defined as inflation outside the tolerance band for: (a) two consecutive months (b) three consecutive months (c) two consecutive quarters (d) three consecutive quarters",
+              "hints": [
+                "Answer: (d) — the Monetary Policy Framework defines failure as average inflation outside the 2–6% band for three consecutive quarters."
+              ]
+            }
+          ],
+          "keywords": [
+            "flexible inflation targeting",
+            "MPC",
+            "repo rate",
+            "core inflation",
+            "current account deficit",
+            "monetary transmission"
+          ]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics · Good governance & probity",
+          "topic": "Good Governance Day: serving citizens versus chasing targets",
+          "why": "Good Governance Day (25 December) closes Good Governance Week, during which district administrations ran grievance-redressal camps under a 'Prashasan Gaon Ki Ore' style campaign. Such drives can genuinely help citizens, but pressure to report numbers can turn them into box-ticking — a classic ethical tension for officers.",
+          "news": [
+            {
+              "title": "Good Governance Day 2026: date, history and Good Governance Week",
+              "source": "Vajiram & Ravi",
+              "date": "2026-12-25",
+              "url": "https://vajiramandravi.com/current-affairs/good-governance-day-2026/"
+            },
+            {
+              "title": "MP government to observe Good Governance Day across the state",
+              "source": "Social News XYZ (IANS)",
+              "date": "2026-12-24",
+              "url": "https://www.socialnews.xyz/2026/12/24/mp-govt-to-observe-good-governance-day-across-state-on-vajpayees-birth-anniversary/"
+            }
+          ],
+          "points": [
+            "Good governance, as described by the UNDP and the 2nd ARC, rests on accountability, transparency, responsiveness, rule of law, equity and participation.",
+            "Target-driven administration risks 'Goodhart's law': when a measure becomes a target it stops being a good measure (e.g., grievances 'disposed of' without being solved).",
+            "Values at stake: integrity, honesty in reporting, empathy for citizens, courage to tell superiors uncomfortable facts.",
+            "Citizen's Charters, social audits and the Sevottam model help shift focus from outputs (files closed) to outcomes (problems solved).",
+            "Vajpayee's idea of 'raj dharma' — impartial duty of rulers — is often cited as the moral core of good governance."
+          ],
+          "facts": [
+            "Good Governance Day has been observed on 25 December, Atal Bihari Vajpayee's birth anniversary, since 2014.",
+            "The 2nd Administrative Reforms Commission's 12th report was titled 'Citizen Centric Administration – The Heart of Governance'."
+          ],
+          "questions": [
+            {
+              "type": "Case study · 250 words",
+              "q": "You are a District Collector. During Good Governance Week the state has asked every district to report the number of grievances 'resolved' at village camps, and districts will be ranked. Your team has closed 4,000 grievances, but a random check shows that many were closed by simply forwarding them to another office or noting 'beyond jurisdiction'. A top ranking would win your district praise and extra funds. What will you do, and why?",
+              "hints": [
+                "Stakeholders: citizens, your team, the state government, honest reporting",
+                "Options: report as is; quietly improve; report true figures with a correction plan",
+                "Chosen course: report honestly, reopen wrongly closed cases, fix SOPs, explain to superiors",
+                "Values: integrity, accountability, courage, empathy; outcome over output"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "\"Good governance is not a project but a habit.\" Explain with reference to citizen-centric administration.",
+              "hints": [
+                "Institutionalise values not campaigns",
+                "Citizen's Charter, Sevottam, social audit",
+                "Use of technology: CPGRAMS, feedback loops",
+                "Leadership by example"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "What is meant by 'raj dharma'? How is it relevant for public servants today?",
+              "hints": [
+                "Impartial duty of the ruler to all subjects",
+                "Link to constitutional morality and neutrality",
+                "Examples: disaster relief, law and order without bias",
+                "Accountability to the Constitution, not to persons"
+              ]
+            }
+          ],
+          "keywords": [
+            "good governance",
+            "raj dharma",
+            "Goodhart's law",
+            "integrity",
+            "citizen-centric",
+            "Sevottam"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "area": "Essay themes from the week",
+          "topic": "Service, justice, restraint and returning what we take: essay themes from this week",
+          "why": "This week's news offers rich essay material: Good Governance Day and Malaviya's legacy (service through institutions), a Supreme Court at full strength amid heavy pendency (justice delayed), a Kuno cheetah abandoning her cubs (when to intervene in nature), and plastics made from air-borne CO2 (repaying our debt to the planet).",
+          "news": [
+            {
+              "title": "Supreme Court reaches full strength of 38",
+              "source": "Bar & Bench",
+              "date": "2026-12-22",
+              "url": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
+            },
+            {
+              "title": "Kuno cheetah's three cubs go missing; another female adopts the rescued fourth",
+              "source": "Nature World News",
+              "date": "2026-12-07",
+              "url": "https://www.natureworldnews.com/articles/74271/20261207/kuno-cheetah-komg3s-three-cubs-go-missing-another-female-adopts-her-rescued-fourth-cub.htm"
+            },
+            {
+              "title": "RIKEN makes recyclable plastic from CO2 in the air",
+              "source": "EurekAlert!",
+              "date": "2026-12-17",
+              "url": "https://www.eurekalert.org/news-releases/1155575"
+            }
+          ],
+          "points": [
+            "Theme 1 — 'Institutions are the lengthened shadow of individuals': Malaviya and BHU, Vajpayee and rural roads; but institutions must outlive their founders.",
+            "Theme 2 — 'Justice delayed is justice denied, justice hurried is justice buried': balance between speed and fairness; pendency, technology, human judgment.",
+            "Theme 3 — 'Not every problem of nature is ours to solve': humility in conservation, when to intervene (Kuno), ecology vs individual animal welfare.",
+            "Theme 4 — 'What we take from the earth we must learn to return': circular economy, carbon capture, intergenerational equity.",
+            "Outline method: open with a concrete scene, define the idea, explore 5–6 dimensions (political, social, economic, ethical, environmental, global), present counter-views, end with a hopeful synthesis."
+          ],
+          "facts": [
+            "Writing tip: use one story across the essay (e.g., a village grievance camp) and return to it in the conclusion for unity.",
+            "Writing tip: for abstract titles, define key words in the first 150 words so the examiner sees your interpretation clearly."
+          ],
+          "questions": [
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Institutions are the lengthened shadow of individuals, but they must outgrow them.",
+              "hints": [
+                "Founders' vision: Malaviya, Ambedkar, Homi Bhabha",
+                "Personality cults vs rule-bound institutions",
+                "Constitutional bodies and their independence",
+                "Succession and renewal"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Justice hurried is justice buried; justice delayed is justice denied.",
+              "hints": [
+                "Pendency statistics and human cost",
+                "Fast-track courts and risk of error",
+                "Technology and ADR",
+                "Fair process as part of justice"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Not everything in nature needs a human hand.",
+              "hints": [
+                "Rewilding and Project Cheetah",
+                "Conservation by restraint vs active management",
+                "Indigenous practices of coexistence",
+                "Ethics of intervention"
+              ]
+            }
+          ],
+          "keywords": [
+            "institutions",
+            "justice",
+            "restraint",
+            "circular economy",
+            "intergenerational equity",
+            "service"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "papers": {
@@ -352,327 +712,6 @@
             "self-reliance",
             "resilience",
             "essay outline"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "papers": {
-        "gs1": {
-          "label": "GS I",
-          "area": "Art & Culture / Ancient History",
-          "topic": "Brahmi to early Telugu: what new rock inscriptions reveal about the early Deccan",
-          "why": "The ASI has found two rock inscriptions in Hyderabad, one in Brahmi naming a Buddhist vihara and one in early Telugu. Epigraphy is the backbone of ancient Indian history and a frequent prelims theme.",
-          "news": [
-            {
-              "title": "ASI discovers two ancient inscriptions on rocks in Hyderabad",
-              "source": "Deccan Chronicle",
-              "date": "2026-12-18",
-              "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asi-discovers-two-ancient-inscriptions-on-rocks-in-hyderabad-2015333"
-            }
-          ],
-          "points": [
-            "Inscriptions are primary sources: they give dates, dynasties, donations, land grants and the spread of religions and languages.",
-            "Brahmi is the parent of most South and Southeast Asian scripts; James Prinsep deciphered it in 1837 using Ashokan inscriptions.",
-            "The Krishna–Godavari region was a major Buddhist zone under the Satavahanas and Ikshvakus (Amaravati, Nagarjunakonda, Phanigiri).",
-            "Buddhist viharas often relied on royal and mercantile patronage, linking religion with trade routes.",
-            "The shift from Prakrit/Brahmi records to regional-language inscriptions marks the rise of vernacular literary cultures in the early medieval period.",
-            "ASI's Epigraphy Branch (Mysuru) documents and publishes inscriptions; much material remains unread, a key heritage gap."
-          ],
-          "facts": [
-            "Telugu was granted classical language status in 2008, along with Kannada.",
-            "Ashoka's inscriptions were mostly in Prakrit using Brahmi, but Kharosthi was used in the north-west and Greek/Aramaic in Afghanistan."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 150 words",
-              "q": "\"Inscriptions are the most reliable source for reconstructing early Indian history.\" Discuss with examples from the Deccan.",
-              "hints": [
-                "Ashokan edicts, Nasik and Hathigumpha inscriptions",
-                "Dating, dynasties, land grants, guilds",
-                "Limits: royal bias, fragmentary record",
-                "Need for digitisation and decipherment"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Who first deciphered the Brahmi script? (a) Alexander Cunningham (b) James Prinsep (c) William Jones (d) John Marshall",
-              "hints": [
-                "Answer: (b) James Prinsep, in 1837, using Ashokan inscriptions."
-              ]
-            },
-            {
-              "type": "Mains · 250 words",
-              "q": "Trace the spread of Buddhism in the Andhra region and evaluate its contribution to Indian art and architecture.",
-              "hints": [
-                "Satavahana and Ikshvaku patronage",
-                "Amaravati school of art",
-                "Nagarjunakonda and Acharya Nagarjuna",
-                "Trade links with Southeast Asia"
-              ]
-            }
-          ],
-          "keywords": [
-            "epigraphy",
-            "Brahmi",
-            "Satavahanas",
-            "Amaravati school",
-            "classical language"
-          ]
-        },
-        "gs2": {
-          "label": "GS II",
-          "area": "Governance / Health & Human Resources",
-          "topic": "Expanding postgraduate medical seats: fixing India's specialist shortage",
-          "why": "The Centre has cleared a further phase of its scheme to add 5,000 postgraduate medical seats in government colleges. The specialist gap in district hospitals is central to questions on health governance and federalism.",
-          "news": [
-            {
-              "title": "Union Cabinet approves 5,000 more postgraduate medical seats nationwide",
-              "source": "NewsBytes",
-              "date": "2026-12-23",
-              "url": "https://www.newsbytesapp.com/news/india/union-cabinet-approves-5000-more-postgraduate-medical-seats-nationwide/tldr"
-            }
-          ],
-          "points": [
-            "Bottleneck: MBBS seats have grown faster than PG seats, leaving many graduates competing for scarce specialist training.",
-            "Specialist shortfall is acute at Community Health Centres in rural areas, as Rural Health Statistics reports repeatedly show.",
-            "The National Medical Commission (NMC Act, 2019) replaced the Medical Council of India to regulate medical education.",
-            "Centrally sponsored schemes upgrade district hospitals into medical colleges, with higher central share for NE and hill states.",
-            "Concerns: faculty shortages, uneven regional spread, quality of training and retention of doctors in rural service.",
-            "Complementary steps: DNB courses in district hospitals, bonds for rural service, and better pay and housing for rural postings."
-          ],
-          "facts": [
-            "The National Medical Commission Act, 2019 replaced the Indian Medical Council Act, 1956.",
-            "Health is a State List subject (Entry 6), while medical education falls under the Concurrent List (Entry 25)."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "Expanding medical seats alone will not fix India's rural health gap. Discuss the structural reforms needed to ensure specialists serve where they are most needed.",
-              "hints": [
-                "Distribution vs number problem",
-                "Faculty and infrastructure",
-                "Incentives, bonds, career paths",
-                "Role of states and NMC"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Evaluate the role of the National Medical Commission in improving the quality and accessibility of medical education in India.",
-              "hints": [
-                "Why MCI was replaced",
-                "NEXT, ratings and assessment",
-                "Fee regulation in private colleges",
-                "Concerns over centralisation"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Under the Seventh Schedule, 'Education, including medical education' falls in which list? (a) Union (b) State (c) Concurrent (d) Residuary",
-              "hints": [
-                "Answer: (c) Concurrent List, Entry 25, moved there by the 42nd Amendment, 1976."
-              ]
-            }
-          ],
-          "keywords": [
-            "NMC",
-            "PG medical seats",
-            "specialist shortage",
-            "district hospitals",
-            "cooperative federalism"
-          ]
-        },
-        "gs3": {
-          "label": "GS III",
-          "area": "Internal Security / Economy",
-          "topic": "The ₹92.5 crore Bank of Maharashtra cyber fraud and cyber resilience in banking",
-          "why": "Attackers reportedly broke into a public sector bank's corporate payment system and moved about ₹92.5 crore in 1,113 transfers, mostly from a state government scheme account. It shows cyber threats to critical financial infrastructure, a core GS III topic.",
-          "news": [
-            {
-              "title": "Over ₹92.5 crore siphoned off from Bank of Maharashtra accounts in major cyber fraud",
-              "source": "All India Radio",
-              "date": "2026-12-20",
-              "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
-            },
-            {
-              "title": "Pune cyber fraud: how hackers bypassed banking safeguards",
-              "source": "Deccan Herald",
-              "date": "2026-12-20",
-              "url": "https://www.deccanherald.com/india/maharashtra/pune-cyber-fraud-how-hackers-bypassed-banking-safeguards-to-siphon-off-rs-9254-crore-4262601"
-            }
-          ],
-          "points": [
-            "Attack pattern: compromised admin access and bypassed 'maker-checker' controls, so the same actor could start and approve payments.",
-            "Money is quickly split across many 'mule' accounts in other banks, so rapid freezing via coordinated systems is vital.",
-            "Framework: CERT-In under Section 70B of the IT Act, 2000; RBI's Cyber Security Framework for banks (2016); NCIIPC for critical infrastructure.",
-            "Indian Cyber Crime Coordination Centre (I4C, MHA) runs the 1930 helpline and the national cybercrime reporting portal.",
-            "Governance gaps: legacy systems, outsourced vendors, weak board-level IT oversight and poor privileged-access management.",
-            "Way forward: zero-trust design, regular red-team audits, real-time anomaly detection, and accountability of boards and IT heads."
-          ],
-          "facts": [
-            "CERT-In's April 2022 directions require organisations to report specified cyber incidents within 6 hours of noticing them.",
-            "The Digital Personal Data Protection Act, 2023 requires data fiduciaries to take reasonable security safeguards against breaches."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "Cyber attacks on banks are now a threat to financial stability. Analyse the vulnerabilities of India's banking system and suggest measures to build cyber resilience.",
-              "hints": [
-                "Digital payments growth and attack surface",
-                "Insider/privileged access risks",
-                "CERT-In, RBI, NCIIPC, I4C roles",
-                "Zero trust, audits, board accountability"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Discuss the role of the Indian Cyber Crime Coordination Centre (I4C) in tackling financial cyber fraud.",
-              "hints": [
-                "1930 helpline and reporting portal",
-                "Fund freezing via Citizen Financial Cyber Fraud Reporting system",
-                "Mule account tracking",
-                "Centre–state coordination"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "CERT-In derives its statutory role from which law? (a) Indian Telegraph Act (b) IT Act, 2000 (c) DPDP Act, 2023 (d) Banking Regulation Act",
-              "hints": [
-                "Answer: (b) Section 70B of the Information Technology Act, 2000 designates CERT-In as the national agency for incident response."
-              ]
-            }
-          ],
-          "keywords": [
-            "cyber resilience",
-            "CERT-In",
-            "I4C",
-            "maker-checker",
-            "critical information infrastructure"
-          ]
-        },
-        "gs4": {
-          "label": "GS IV",
-          "area": "Ethics in public institutions",
-          "topic": "Disclose now or recover first? Transparency after a cyber breach",
-          "why": "When a public sector bank is hacked, officials face pressure to delay or downplay disclosure while funds are traced. The tension between transparency, institutional reputation and investigation needs is a classic ethics question.",
-          "news": [
-            {
-              "title": "₹92 crore siphoned off from Bank of Maharashtra by cybercriminals",
-              "source": "Outlook Business",
-              "date": "2026-12-20",
-              "url": "https://www.outlookbusiness.com/corporate/92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals-bcci-state-scheme-accounts-hit"
-            }
-          ],
-          "points": [
-            "Values in conflict: transparency and accountability vs institutional reputation and investigation secrecy.",
-            "Duty of candour to customers, regulators and investors is also a legal duty (CERT-In reporting, stock exchange disclosure).",
-            "Delay can let attackers move money further and erodes public trust when the breach later comes out.",
-            "Kantian view: hiding facts treats depositors as means; utilitarian view: early disclosure limits wider harm.",
-            "Best practice: immediate reporting to regulators, measured public disclosure that does not compromise investigation, and clear ownership of failures."
-          ],
-          "facts": [
-            "Probity in governance (GS IV syllabus) covers information sharing, transparency, codes of conduct and citizen's charters.",
-            "The Nolan Committee's seven principles of public life include openness, accountability and honesty."
-          ],
-          "questions": [
-            {
-              "type": "Case study · 250 words",
-              "q": "You are the Chief Information Security Officer of a public sector bank. Your team detects that ₹90 crore has been transferred out of a state government account through unauthorised access. The Executive Director asks you to delay reporting to CERT-In and the regulator for two days so the bank can recover funds quietly and avoid bad press before its results. Some of your staff may have been negligent. What will you do? Identify the ethical issues, options and your course of action.",
-              "hints": [
-                "Stakeholders: depositors, state government, regulator, shareholders, staff",
-                "Options: comply with ED; report immediately; partial disclosure",
-                "Chosen: report within mandated time, coordinate with police and I4C to freeze funds, internal inquiry with fair hearing",
-                "Values: integrity, accountability, courage of conviction, fairness to staff"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "\"Transparency is not merely a legal obligation but an ethical commitment.\" Discuss in the context of public institutions handling crises.",
-              "hints": [
-                "Trust as social capital",
-                "Legal floor vs ethical ceiling",
-                "Examples: disaster updates, data breaches",
-                "RTI and proactive disclosure"
-              ]
-            }
-          ],
-          "keywords": [
-            "transparency",
-            "probity",
-            "duty of candour",
-            "institutional integrity",
-            "accountability"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "area": "Philosophical themes from the week's news",
-          "topic": "Trust, memory, humility and partnership: essay themes from this week",
-          "why": "This week's stories — a major bank cyber fraud, newly found ancient inscriptions, research on how the brain judges its own uncertainty, and India's balancing act in trade deals — suggest rich philosophical essay themes.",
-          "news": [
-            {
-              "title": "Study finds the brain knows when its sensory perceptions may be off",
-              "source": "MIT News",
-              "date": "2026-12-21",
-              "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
-            },
-            {
-              "title": "Jaishankar briefs Lok Sabha on PM Modi's four-nation visit",
-              "source": "India TV",
-              "date": "2026-12-21",
-              "url": "https://www.indiatvnews.com/news/india/jaishankar-briefs-lok-sabha-on-pm-modi-four-nation-visit-says-india-is-turning-global-challenges-into-opportunities-2026-12-21-1062459"
-            }
-          ],
-          "points": [
-            "Theme 1 — \"Trust is the invisible infrastructure of a digital society\": technology, institutions, citizens; what breaks trust and how it is rebuilt.",
-            "Theme 2 — \"Stones remember what societies forget\": heritage, identity, the ethics of reading the past without bending it to present politics.",
-            "Theme 3 — \"Friendship with all, dependence on none\": strategic autonomy as a principle for nations and for individuals.",
-            "Theme 4 — \"Doubt is not the opposite of knowledge but its guardian\": uncertainty in science, policy and personal life.",
-            "Outline approach: personal anecdote → concept → historical, social, economic, political, ethical dimensions → counter-view → synthesis."
-          ],
-          "facts": [
-            "Writing tip: open each body section with a claim, support it with one concrete Indian example and one global example, then link back to the title.",
-            "Writing tip: reserve a full paragraph for the strongest counter-argument; examiners reward balance over one-sided praise."
-          ],
-          "questions": [
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Trust is the invisible infrastructure of a digital society.",
-              "hints": [
-                "UPI and digital public infrastructure",
-                "Cyber frauds and data breaches",
-                "Institutions, regulation and citizen literacy",
-                "Trust as moral and economic capital"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Friendship with all, dependence on none.",
-              "hints": [
-                "Non-alignment to multi-alignment",
-                "Economic self-reliance vs autarky",
-                "Individual autonomy and relationships",
-                "Limits: interdependence in a globalised world"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Doubt is not the opposite of knowledge but its guardian.",
-              "hints": [
-                "Scientific method and falsifiability",
-                "Policy humility and pilots",
-                "Buddhist and Socratic traditions",
-                "Danger: doubt turned into cynicism or denial"
-              ]
-            }
-          ],
-          "keywords": [
-            "trust",
-            "heritage",
-            "strategic autonomy",
-            "epistemic humility",
-            "digital society"
           ]
         }
       }

@@ -1,6 +1,739 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "subjects": {
+        "history": {
+          "label": "History",
+          "paper": "GS I · History",
+          "topic": "Megalithic cultures of peninsular India: the Mudumal menhirs",
+          "why": "Telangana's Heritage Department is preparing excavations at the Mudumal megalithic menhirs in Narayanpet district, a site on UNESCO's tentative list, to support a World Heritage bid. Megalithic burials are a favourite UPSC theme for understanding the Iron Age, early social ranking and the roots of early historic South India.",
+          "news": [
+            {
+              "title": "Telangana to unravel mystery behind UNESCO-listed Mudumal menhirs",
+              "source": "Telangana Today",
+              "url": "https://telanganatoday.com/telangana-to-unravel-mystery-behind-unesco-listed-mudumal-menhirs-excavations-in-november"
+            },
+            {
+              "title": "Mudumal Megalithic Menhirs — UNESCO Tentative List",
+              "source": "UNESCO World Heritage Centre",
+              "url": "https://whc.unesco.org/en/tentativelists/6802"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the megalithic culture of peninsular India, consider the following statements:\n1. Megalithic burials in peninsular India are mostly associated with the Iron Age.\n2. Black-and-red ware pottery is commonly found at megalithic sites.\n3. Menhirs are underground chambers built of stone slabs to hold the dead.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 2 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "Peninsular megaliths largely belong to the Iron Age and are typically associated with black-and-red ware and iron tools, so 1 and 2 are correct. A menhir is a single upright standing stone above ground; underground stone-slab chambers are cists, so statement 3 is wrong."
+          },
+          "mains": {
+            "q": "The megalithic culture of peninsular India marks an important transition in technology, society and belief. Discuss.",
+            "words": 250,
+            "intro": "Megaliths — burials or memorials marked by large stones — spread across the Deccan and South India mainly in the Iron Age, roughly the first millennium BCE, and sites such as Mudumal in Telangana show how widespread and organised they were.",
+            "body": [
+              "Types: dolmens, cists, cairn circles, urn burials, rock-cut chambers (Kerala) and menhirs; Mudumal has dozens of standing stones spread over a large area, with some scholars suggesting astronomical alignments.",
+              "Technology: iron tools and weapons (Junapani, Brahmagiri, Adichanallur) show a shift to iron-based farming and craft; black-and-red ware is the signature pottery.",
+              "Society: variation in grave size and goods points to social ranking and emerging chiefdoms, foreshadowing the early historic polities described in Sangam literature.",
+              "Belief: elaborate burials and grave goods indicate ideas about life after death and ancestor veneration; menhirs as memorials resemble later hero stones (nadukal).",
+              "Economy: evidence of agriculture, pastoralism, irrigation tanks in some regions and long-distance exchange (beads, metals).",
+              "Heritage today: many sites face encroachment and quarrying; scientific digs (including ancient DNA work planned for Mudumal with CSIR-CCMB) can reveal ancestry and dating."
+            ],
+            "conclusion": "Megaliths form the bridge between prehistory and early history in South India; protecting and scientifically studying sites like Mudumal will deepen our understanding of how India's early societies took shape."
+          },
+          "keywords": [
+            "megaliths",
+            "menhir",
+            "Iron Age",
+            "black-and-red ware",
+            "Mudumal",
+            "UNESCO tentative list"
+          ]
+        },
+        "culture": {
+          "label": "Art & Culture",
+          "paper": "GS I · Art & Culture",
+          "topic": "Monuments as living spaces: the India Biennale at Purana Qila and other ASI sites",
+          "why": "The India Biennale 2026, running from 4 December 2026 to 21 March 2027, uses Purana Qila as its main venue along with sites such as the Red Fort, Qutub Minar and Humayun's Tomb. It raises questions UPSC likes to ask: how heritage sites can host contemporary culture, and what this means for conservation.",
+          "news": [
+            {
+              "title": "India Biennale 2026: Delhi's historic monuments to host 108-day art festival",
+              "source": "Outlook Traveller",
+              "url": "https://www.outlooktraveller.com/News/india-biennale-2026-delhis-historic-monuments-to-host-108-day-art-festival"
+            },
+            {
+              "title": "India Biennale 2026 transforms historic monuments into a cultural spectacle",
+              "source": "Organiser",
+              "url": "https://organiser.org/2026/12/23/434242/bharat/india-biennale-2026-transforms-historic-monuments-into-a-world-class-cultural-spectacle/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Purana Qila in Delhi, consider the following statements:\n1. It is associated with Humayun's city of Dinpanah and with Sher Shah Suri.\n2. Excavations at the site have yielded Painted Grey Ware.\n3. It is a UNESCO World Heritage Site.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Humayun began Dinpanah here and Sher Shah Suri rebuilt and extended the fort; ASI excavations have found Painted Grey Ware among layers going back over two millennia. Purana Qila is not a World Heritage Site — Delhi's three are the Qutb Minar complex, Humayun's Tomb and the Red Fort complex."
+          },
+          "mains": {
+            "q": "Using historic monuments as venues for contemporary art and culture can deepen public engagement with heritage, but it carries risks. Discuss.",
+            "words": 150,
+            "intro": "Heritage is best protected when people value it; events like the India Biennale at Purana Qila and the Red Fort try to turn monuments from static relics into living public spaces.",
+            "body": [
+              "Benefits: new audiences, especially the young; links between past and present art; tourism revenue and local jobs.",
+              "Precedents: the first India Art, Architecture and Design Biennale (2023) at the Red Fort; heritage walks, sound-and-light shows and the Adopt a Heritage scheme.",
+              "Risks: physical damage from crowds, installations and lighting; commercialisation that overshadows the monument's history.",
+              "Legal safeguards: the Ancient Monuments and Archaeological Sites and Remains Act, 1958 (amended 2010) regulates use within protected and regulated areas; ASI permissions and conservation norms must be followed.",
+              "Good practice: reversible installations, visitor caps, impact audits and interpretation that tells the site's own story."
+            ],
+            "conclusion": "With careful rules, monuments can host living culture without losing their integrity — heritage that is used wisely is heritage that is loved and protected."
+          },
+          "keywords": [
+            "India Biennale",
+            "Purana Qila",
+            "living heritage",
+            "AMASR Act",
+            "ASI",
+            "cultural tourism"
+          ]
+        },
+        "geography": {
+          "label": "Geography",
+          "paper": "GS I · Geography & disasters",
+          "topic": "Glacial lake outburst floods (GLOFs) and cascading hazards in the Himalaya",
+          "why": "A new study in The Cryosphere reports a rare winter outburst from a frozen glacial lake in the Central Himalaya, set off by rock avalanches in mid-December. It shows that warming is creating chains of hazards — landslide, lake burst, flood — even in seasons once thought safe, a key theme for GS I and disaster management.",
+          "news": [
+            {
+              "title": "A landslide-induced winter outburst from a frozen glacial lake in the Central Himalaya",
+              "source": "The Cryosphere (Copernicus)",
+              "url": "https://tc.copernicus.org/articles/20/7741/2026/tc-20-7741-2026.html"
+            },
+            {
+              "title": "Why is disaster risk increasing in the Himalayas? [Explainer]",
+              "source": "Mongabay India",
+              "url": "https://india.mongabay.com/2026/09/why-is-disaster-risk-increasing-in-the-himalayas-explainer/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Glacial Lake Outburst Floods (GLOFs), consider the following statements:\n1. Many potentially dangerous glacial lakes in the Himalaya are dammed by unstable moraines.\n2. The October 2023 Teesta floods in Sikkim were linked to an outburst of South Lhonak lake.\n3. GLOFs can occur only in summer, when glacial lakes are not frozen.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "3 only",
+              "2 and 3 only",
+              "1 and 2 only"
+            ],
+            "answer": 3,
+            "explain": "Moraine dams are loose and can fail suddenly, and the 2023 Teesta disaster that destroyed the Chungthang dam followed the South Lhonak outburst, so 1 and 2 are correct. Statement 3 is wrong: triggers such as avalanches or landslides can cause outbursts in any season, as the new winter event shows."
+          },
+          "mains": {
+            "q": "Climate change is turning the Himalaya into a zone of cascading hazards. Examine with reference to glacial lake outburst floods and suggest a risk-reduction strategy for India.",
+            "words": 250,
+            "intro": "As Himalayan glaciers retreat, meltwater collects behind fragile moraines; when a landslide or avalanche strikes such a lake, the result can be a sudden flood that travels tens of kilometres downstream.",
+            "body": [
+              "Causes: glacier retreat, permafrost thaw weakening slopes, extreme rainfall, earthquakes and avalanches as triggers.",
+              "Cascades: Kedarnath 2013 (Chorabari lake and cloudburst), Chamoli 2021 (rock-ice avalanche) and South Lhonak 2023 (Teesta III dam destroyed) show linked chains of hazards.",
+              "Exposure: hydropower projects, roads, settlements and army posts in narrow valleys raise the stakes.",
+              "Framework: NDMA Guidelines on Management of GLOFs (2020); Central Water Commission monitoring of glacial lakes; satellite mapping by ISRO/NRSC.",
+              "Measures: early warning systems with sensors and sirens, controlled lowering of lake levels, hazard zoning, safer dam design and community drills.",
+              "Global link: the Sendai Framework (2015–2030) stresses understanding risk and investing in resilience before disasters."
+            ],
+            "conclusion": "India needs to treat the Himalaya as a connected risk system — combining science, early warning, careful infrastructure planning and local communities — so that the next outburst is a warning, not a tragedy."
+          },
+          "keywords": [
+            "GLOF",
+            "moraine-dammed lake",
+            "cascading hazards",
+            "South Lhonak",
+            "NDMA guidelines",
+            "early warning"
+          ]
+        },
+        "society": {
+          "label": "Indian Society",
+          "paper": "GS I · Indian Society (women)",
+          "topic": "Rising female labour force participation: more work, but what kind of work?",
+          "why": "The monthly Periodic Labour Force Survey for November 2026 shows women's labour force participation rising to 36.1%, while overall unemployment eased to 4.7%. The trend matters for UPSC questions on women's empowerment, the care economy and the quality of jobs.",
+          "news": [
+            {
+              "title": "Female labour force participation rises to 36.1%; overall unemployment falls to 4.7% in November",
+              "source": "DD India",
+              "url": "https://ddindia.co.in/2026/12/female-labour-force-participation-rises-to-36-1-overall-unemployment-falls-to-4-7-in-november/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the Periodic Labour Force Survey (PLFS), consider the following statements:\n1. It is conducted by the National Statistical Office.\n2. The Labour Force Participation Rate measures only the share of employed persons in the population.\n3. Its monthly estimates are based on the Current Weekly Status approach.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "1 and 3 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "The PLFS is run by the NSO under MoSPI, and its monthly figures use the Current Weekly Status. Statement 2 is wrong: LFPR counts both the employed and those seeking or available for work; the share of employed persons alone is the Worker Population Ratio."
+          },
+          "mains": {
+            "q": "Rising female labour force participation in India hides important questions about the quality of women's work. Examine.",
+            "words": 250,
+            "intro": "Women's labour force participation has risen to about 36% in recent PLFS data, but much of the increase is in rural self-employment and unpaid family work rather than secure, paid jobs.",
+            "body": [
+              "Nature of work: a large share of women work as own-account workers or unpaid helpers in household enterprises and farms, with low earnings and no social security.",
+              "Care burden: the Time Use Survey (2019) showed women spend far more time than men on unpaid domestic and care work, limiting paid work.",
+              "Barriers: safety and mobility, social norms, skill gaps, lack of creches and the 'marriage penalty'.",
+              "Policy support: Maternity Benefit (Amendment) Act, 2017 (26 weeks), the Code on Social Security, 2020, DAY-NRLM self-help groups and the Lakhpati Didi goal, and skilling under Skill India.",
+              "Theory: Claudia Goldin's work (Nobel 2023) on the U-shaped curve explains why women's participation can fall and then rise with development.",
+              "Way forward: public care infrastructure, safe transport, formalisation, equal pay enforcement and gender-disaggregated data."
+            ],
+            "conclusion": "The goal is not just more women working but more women in decent, secure and well-paid work — that is what will turn participation into empowerment."
+          },
+          "keywords": [
+            "FLFPR",
+            "PLFS",
+            "care economy",
+            "unpaid work",
+            "U-shaped curve",
+            "decent work"
+          ]
+        },
+        "polity": {
+          "label": "Polity",
+          "paper": "GS II · Polity & Constitution",
+          "topic": "Ordinance-making power (Article 123): emergency tool or short cut?",
+          "why": "The Supreme Court reached its full strength of 38 judges on 22 December 2026; the increase from 34 was first made in May through an ordinance, later replaced by the Supreme Court (Number of Judges) Amendment Act, 2026. The episode is a good way to revise the ordinance power and the judicial limits placed on it.",
+          "news": [
+            {
+              "title": "CJI swears in two judges as Supreme Court attains full strength of 38",
+              "source": "Free Press Journal",
+              "url": "https://freepressjournal.in/india/cji-surya-kant-swears-in-ashwani-kumar-mishra-and-km-nataraj-as-supreme-court-attains-full-strength-of-38-judges"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the ordinance-making power of the President, consider the following statements:\n1. An ordinance can be promulgated only when both Houses of Parliament are not in session.\n2. An ordinance ceases to operate six weeks after the reassembly of Parliament unless disapproved earlier.\n3. The Supreme Court has held that repeated re-promulgation of ordinances without placing them before the legislature is a fraud on the Constitution.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 only",
+              "1 and 3 only",
+              "2 and 3 only"
+            ],
+            "answer": 3,
+            "explain": "Under Article 123 an ordinance lapses six weeks after Parliament reassembles, and the Court in D.C. Wadhwa (1987) and Krishna Kumar Singh (2017) condemned re-promulgation as a fraud on the Constitution. Statement 1 is wrong: the President can issue an ordinance when either House is not in session, i.e., except when both are sitting."
+          },
+          "mains": {
+            "q": "Ordinance-making power is meant for emergencies, not as a parallel route to law-making. Examine in the light of judicial pronouncements.",
+            "words": 150,
+            "intro": "Article 123 (and Article 213 for Governors) allows the executive to make temporary law when the legislature is not in session and immediate action is needed.",
+            "body": [
+              "Conditions: either House not in session, and the President satisfied that circumstances require immediate action; acts on the advice of the Council of Ministers.",
+              "Limits: must be laid before Parliament and lapses six weeks after reassembly; same scope as an Act and cannot violate Fundamental Rights.",
+              "Judicial review: R.C. Cooper (1970) opened satisfaction to review; the 38th Amendment barred it, the 44th Amendment (1978) restored reviewability.",
+              "D.C. Wadhwa (1987) and Krishna Kumar Singh (2017): repeated re-promulgation is a fraud on the Constitution; failing to lay an ordinance is a serious breach.",
+              "Concerns: frequent ordinances weaken parliamentary debate and committee scrutiny; the remedy is better legislative planning and longer sessions."
+            ],
+            "conclusion": "Ordinances should remain the exception that bridges an urgent gap, with Parliament reclaiming its central role in law-making."
+          },
+          "keywords": [
+            "Article 123",
+            "ordinance",
+            "re-promulgation",
+            "D.C. Wadhwa",
+            "Krishna Kumar Singh",
+            "44th Amendment"
+          ]
+        },
+        "governance": {
+          "label": "Governance",
+          "paper": "GS II · Governance & institutions",
+          "topic": "Wildlife clearances and the National Board for Wildlife",
+          "why": "On 22 December 2026 the Standing Committee of the National Board for Wildlife reviewed 52 project proposals in and around protected areas and approved an expert committee to standardise the conditions attached to such clearances. How this body balances development and conservation is a core governance question.",
+          "news": [
+            {
+              "title": "Environment Minister chairs 93rd meeting of NBWL Standing Committee",
+              "source": "All India Radio News",
+              "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/"
+            },
+            {
+              "title": "52 wildlife proposals reviewed at 93rd National Board for Wildlife meeting",
+              "source": "Business News This Week",
+              "url": "https://businessnewsthisweek.com/news/52-wildlife-proposals-reviewed-at-93rd-national-board-for-wildlife-meeting/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the National Board for Wildlife (NBWL), consider the following statements:\n1. It is a statutory body constituted under the Wildlife (Protection) Act, 1972.\n2. It is chaired by the Union Minister of Environment, Forest and Climate Change.\n3. Its Standing Committee examines proposals for projects in and around protected areas.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "The NBWL was constituted under the Wildlife (Protection) Act after the 2002 amendment, and its Standing Committee handles project proposals affecting protected areas. Statement 2 is wrong: the full Board is chaired by the Prime Minister; the Environment Minister chairs the Standing Committee."
+          },
+          "mains": {
+            "q": "Wildlife clearance must balance development with ecological integrity. Evaluate the role of the National Board for Wildlife in achieving this balance.",
+            "words": 250,
+            "intro": "Roads, power lines and water projects often need land in or near sanctuaries and national parks; the NBWL and its Standing Committee are the gatekeepers for such proposals.",
+            "body": [
+              "Legal basis: Sections 5A–5C of the Wildlife (Protection) Act (inserted in 2002); no alteration of sanctuary or national park boundaries without NBWL recommendation (Sections 26A, 35).",
+              "Judicial push: Supreme Court orders on eco-sensitive zones (Goa Foundation, 2006) required NBWL scrutiny of projects near protected areas; 2011 ESZ guidelines followed.",
+              "Strengths: expert review, ability to attach mitigation conditions such as animal underpasses, speed limits and compensatory measures.",
+              "Concerns: limited independent experts, few full Board meetings, case-by-case approvals that ignore cumulative impacts, and weak monitoring of conditions.",
+              "Reforms: the new expert committee to standardise conditions, public disclosure on the PARIVESH portal, cumulative and landscape-level assessments, and post-clearance audits."
+            ],
+            "conclusion": "A transparent, science-led and accountable NBWL can make 'development with conservation' a practical reality rather than a slogan."
+          },
+          "keywords": [
+            "NBWL",
+            "Standing Committee",
+            "eco-sensitive zones",
+            "PARIVESH",
+            "cumulative impact",
+            "Wildlife (Protection) Act"
+          ]
+        },
+        "rights": {
+          "label": "Human Rights & Social Justice",
+          "paper": "GS II · Human Rights & Social Justice",
+          "topic": "The right to travel abroad under Article 21 — including for foreigners facing trial",
+          "why": "On 1 December 2026 the Supreme Court held that the right to travel abroad, part of personal liberty under Article 21, extends to foreigners too, while allowing strict conditions to ensure an accused returns for trial. The ruling balances liberty with the needs of criminal justice — a recurring theme in UPSC rights questions.",
+          "news": [
+            {
+              "title": "Right to travel abroad under Article 21 applicable to foreigners also: Supreme Court",
+              "source": "Bar & Bench",
+              "url": "https://www.barandbench.com/news/right-to-travel-abroad-under-article-21-applicable-to-foreigners-also-supreme-court"
+            },
+            {
+              "title": "SC recognises foreigners' right to travel abroad, imposes safeguards to secure return",
+              "source": "ThePrint",
+              "url": "https://theprint.in/judiciary/sc-recognises-foreigners-right-to-travel-abroad-imposes-safeguards-to-secure-return/3117245/"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements:\n1. The Supreme Court has held the right to travel abroad to be part of 'personal liberty' under Article 21.\n2. Article 21 protects only citizens of India.\n3. In Maneka Gandhi (1978), the Court held that a procedure depriving personal liberty must be just, fair and reasonable.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 3 only",
+              "2 and 3 only",
+              "1 and 2 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Satwant Singh Sawhney (1967) and Maneka Gandhi (1978) located the right to travel abroad in Article 21, and Maneka Gandhi required just, fair and reasonable procedure. Statement 2 is wrong: Article 21 says 'no person', so it covers foreigners too, as the December 2026 ruling reaffirmed."
+          },
+          "mains": {
+            "q": "Liberty and the needs of criminal justice must be balanced, not traded off. Discuss with reference to the right to travel abroad.",
+            "words": 150,
+            "intro": "Travel abroad is not a privilege granted by the State but part of personal liberty under Article 21, which can be limited only by a fair procedure established by law.",
+            "body": [
+              "Satwant Singh Sawhney (1967) led to the Passports Act, 1967; Maneka Gandhi (1978) made procedure subject to the test of fairness and reasonableness.",
+              "Article 21 covers 'persons', so foreigners also enjoy it (e.g., NHRC v State of Arunachal Pradesh, 1996, for Chakma refugees).",
+              "The December 2026 order allowed an accused foreign national to travel with safeguards: security deposit, itinerary shared with the CBI, fixed return date and reporting to the trial court.",
+              "Concerns: routine refusal of travel and wide use of Look Out Circulars can punish people before conviction.",
+              "Proportionality test (Puttaswamy, 2017): restrictions must be lawful, necessary and the least restrictive option."
+            ],
+            "conclusion": "Conditional liberty — firm safeguards instead of blanket bans — protects both the individual's freedom and society's interest in a fair trial."
+          },
+          "keywords": [
+            "Article 21",
+            "right to travel abroad",
+            "Maneka Gandhi",
+            "proportionality",
+            "Look Out Circular",
+            "personal liberty"
+          ]
+        },
+        "ir": {
+          "label": "International Relations",
+          "paper": "GS II · International Relations",
+          "topic": "Iran's energy crisis under a US naval blockade: what it means for India",
+          "why": "Iran has shut government offices three times in two weeks and imposed rolling blackouts as fuel shortages, war damage and a US naval blockade strain its energy system, while President Trump says there is 'no immediate plan' for new strikes. Instability in Iran touches India's energy security, connectivity projects and diaspora.",
+          "news": [
+            {
+              "title": "Iran shuts government offices again as war-hit energy supplies come under strain",
+              "source": "The National",
+              "url": "https://thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain"
+            },
+            {
+              "title": "Trump hosts Eisenkot, says 'no immediate plan' to attack Iran",
+              "source": "Al-Monitor",
+              "url": "https://al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements:\n1. Chabahar port lies on the Gulf of Oman, outside the Strait of Hormuz.\n2. India Ports Global Limited signed a ten-year contract in 2024 to operate the Shahid Beheshti terminal at Chabahar.\n3. The International North–South Transport Corridor links India with Russia through Iran.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "1, 2 and 3",
+              "3 only",
+              "2 and 3 only"
+            ],
+            "answer": 1,
+            "explain": "All three are correct. Chabahar is on Iran's Makran coast facing the Gulf of Oman, beyond Hormuz; IPGL signed a ten-year operating contract in May 2024; and the INSTC is a multimodal route from Mumbai via Iran to Russia and Central Asia."
+          },
+          "mains": {
+            "q": "Instability in Iran presents India with both risks and difficult choices. Analyse in the context of India's West Asia policy.",
+            "words": 250,
+            "intro": "Iran is India's gateway to Afghanistan, Central Asia and Russia, and sits beside the Strait of Hormuz through which much of India's oil and gas passes; its turmoil therefore directly affects Indian interests.",
+            "body": [
+              "Energy: disruption around Hormuz raises crude and LPG prices, feeding India's inflation and current account deficit.",
+              "Connectivity: Chabahar and the INSTC are India's routes around Pakistan; sanctions and conflict slow investment and use.",
+              "Diaspora and shipping: millions of Indians live in the Gulf; Indian seafarers and ships need protection, as under Operation Sankalp (2019).",
+              "Strategic balancing: India must manage ties with the US, Israel, the Gulf monarchies and Iran at the same time — a test of strategic autonomy and multi-alignment.",
+              "Alternatives: diversifying energy suppliers, strategic petroleum reserves, IMEC and I2U2 as connectivity and economic options.",
+              "Diplomacy: India favours dialogue, freedom of navigation and de-escalation, and can work through BRICS and the SCO, where Iran is a member."
+            ],
+            "conclusion": "India's best course is calm, interest-based diplomacy — protecting its energy, people and connectivity while keeping channels open to all sides."
+          },
+          "keywords": [
+            "Chabahar",
+            "INSTC",
+            "Strait of Hormuz",
+            "strategic autonomy",
+            "energy security",
+            "Operation Sankalp"
+          ]
+        },
+        "economy": {
+          "label": "Economy",
+          "paper": "GS III · Economy",
+          "topic": "India's Climate Finance Taxonomy: steering capital towards green activities",
+          "why": "On 17 December 2026 the Department of Economic Affairs released the framework of India's Climate Finance Taxonomy, a voluntary guide defining which activities count as climate-aligned, with an 'adaptation first' emphasis. It aims to mobilise the large sums India needs for its climate goals while guarding against greenwashing.",
+          "news": [
+            {
+              "title": "Finance Ministry releases India's Climate Finance Taxonomy framework",
+              "source": "GKToday",
+              "url": "https://www.gktoday.in/finance-ministry-releases-indias-climate-finance-taxonomy-framework/"
+            },
+            {
+              "title": "India releases climate finance taxonomy framework, putting adaptation alongside emissions cuts",
+              "source": "The Policy Edge",
+              "url": "https://www.policyedge.in/p/india-releases-climate-finance-taxonomy-framework-putting-adaptation-alongside-emissions-cuts"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to India's Climate Finance Taxonomy framework released in December 2026, consider the following statements:\n1. It was released by the Department of Economic Affairs, Ministry of Finance.\n2. It is mandatory for all scheduled commercial banks from the date of its release.\n3. It gives importance to adaptation along with mitigation.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "2 only",
+              "2 and 3 only",
+              "1 and 3 only"
+            ],
+            "answer": 3,
+            "explain": "The DEA released the framework, and it explicitly emphasises adaptation alongside emissions cuts, so 1 and 3 are correct. Statement 2 is wrong: the framework is voluntary and does not impose immediate mandatory filings or penalties; sector-level annexes are still to come."
+          },
+          "mains": {
+            "q": "What is a climate finance taxonomy? How can it help India mobilise climate finance while preventing greenwashing?",
+            "words": 250,
+            "intro": "A climate finance taxonomy is a classification system that tells lenders and investors which economic activities genuinely support climate goals, so that money labelled 'green' really is green.",
+            "body": [
+              "Background: announced in the Union Budget 2024–25, draft released for consultation in May 2025, framework released on 17 December 2026; sectoral annexes to follow.",
+              "Features: voluntary; 'adaptation first' focus suited to a climate-vulnerable country; 'do no significant harm' principle; space for transition activities in hard-to-abate sectors.",
+              "Need: India's updated NDC targets a 45% cut in emissions intensity from 2005 levels and 50% non-fossil power capacity by 2030, with net zero by 2070 — requiring huge investment.",
+              "Links: sovereign green bonds (since 2023), SEBI's BRSR disclosures, RBI work on climate risk, and the COP29 finance goal of USD 300 billion a year by 2035.",
+              "Benefits: common language, lower risk of greenwashing, easier access to global green capital, better tracking of flows.",
+              "Challenges: voluntary nature, MSME capacity, data and verification costs, and fitting with other taxonomies such as the EU's."
+            ],
+            "conclusion": "Once its sector annexes and verification systems are in place, the taxonomy can become a trusted compass that guides India's savings and foreign capital into a resilient, low-carbon economy."
+          },
+          "keywords": [
+            "climate finance taxonomy",
+            "greenwashing",
+            "adaptation",
+            "DNSH",
+            "green bonds",
+            "NDC"
+          ]
+        },
+        "environment": {
+          "label": "Environment",
+          "paper": "GS III · Environment & Ecology",
+          "topic": "Saving the gharial: the National Action Plan 2026–2036",
+          "why": "The Wildlife Institute of India released a ten-year National Action Plan for the gharial at the NBWL Standing Committee meeting on 22 December 2026, proposing the first synchronised range-wide population count and stronger protection of river habitats. The gharial is a classic indicator of river health and a frequent prelims species.",
+          "news": [
+            {
+              "title": "Gharial Action Plan sets out 10 years of river protection for India's rare crocodilian",
+              "source": "Nature World News",
+              "url": "https://www.natureworldnews.com/articles/74671/20261223/gharial-action-plan-sets-out-10-years-river-protection-indias-rare-crocodilian.htm"
+            },
+            {
+              "title": "Bhupender Yadav chairs 93rd wildlife board meeting; Gharial Action Plan released",
+              "source": "Indian Masterminds",
+              "url": "https://indianmasterminds.com/news/bhupender-yadav-93rd-wildlife-board-meeting-gharial-action-plan-2026-2036-260454/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the gharial (Gavialis gangeticus), consider the following statements:\n1. It is listed as Critically Endangered on the IUCN Red List.\n2. The National Chambal Sanctuary, a key gharial habitat, spreads across Rajasthan, Madhya Pradesh and Uttar Pradesh.\n3. Gharials mainly prey on large mammals that come to the river to drink.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 2 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "The gharial is Critically Endangered, and the tri-state National Chambal Sanctuary holds its largest population, so 1 and 2 are correct. Statement 3 is wrong: with its long, narrow snout the gharial is mainly a fish-eater, unlike the mugger."
+          },
+          "mains": {
+            "q": "The gharial is an indicator of the health of India's rivers. Discuss the threats it faces and evaluate the new National Action Plan for its conservation.",
+            "words": 250,
+            "intro": "The gharial, a fish-eating crocodilian found only in the Indian subcontinent, needs clean, flowing rivers with sandbanks — so its decline signals the decline of the rivers themselves.",
+            "body": [
+              "Status: Critically Endangered (IUCN), Schedule I of the Wildlife (Protection) Act and CITES Appendix I; survives mainly in the Chambal, with smaller groups in the Girwa, Son, Gandak and a few other rivers.",
+              "Threats: sand mining destroying nesting banks, drowning in fishing nets, dams and barrages reducing flows, pollution and loss of prey fish.",
+              "Past efforts: Project Crocodile (1975) with captive breeding and release; National Chambal Sanctuary (1979); inclusion in species recovery programmes.",
+              "New plan (2026–2036): first synchronised range-wide population estimate, threat mapping, environmental flows, protection of nesting habitat, science-based captive breeding and reintroduction, and inter-state coordination.",
+              "Gaps: summaries do not yet show yearly targets or funding; success depends on state enforcement against illegal sand mining and on community support from fishers.",
+              "Links: Namami Gange's biodiversity work and river-dolphin conservation share the same goal of healthy rivers."
+            ],
+            "conclusion": "Saving the gharial means saving living rivers; the action plan will succeed only if it is backed by money, enforcement and the participation of riverside communities."
+          },
+          "keywords": [
+            "gharial",
+            "National Chambal Sanctuary",
+            "sand mining",
+            "environmental flows",
+            "Project Crocodile",
+            "indicator species"
+          ]
+        },
+        "scitech": {
+          "label": "Science & Tech",
+          "paper": "GS III · Science & Tech",
+          "topic": "Autonomous underwater vehicles: DRDO's High Endurance AUV",
+          "why": "DRDO's Naval Science and Technological Laboratory completed deep-dive trials of an indigenous High Endurance Autonomous Underwater Vehicle in the Arabian Sea, demonstrating autonomous navigation and home-grown sonar. AUVs matter for naval surveillance, seabed mapping and India's ocean economy.",
+          "news": [
+            {
+              "title": "DRDO conducts successful deep-dive trials of High Endurance Autonomous Underwater Vehicle",
+              "source": "ANI",
+              "url": "https://www.aninews.in/news/national/general-news/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle20261225140535/"
+            },
+            {
+              "title": "DRDO completes deep-dive trials of indigenous HEAUV",
+              "source": "Bharat Shakti",
+              "url": "https://bharatshakti.in/drdo-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Autonomous Underwater Vehicles (AUVs), consider the following statements:\n1. An AUV operates without a physical tether, following pre-programmed or onboard decision-making.\n2. Sonar is used underwater because radio waves are rapidly absorbed in seawater.\n3. GPS signals can be received directly by AUVs while operating at depth.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "AUVs are untethered robots that navigate on their own, and sound travels well in water while radio waves fade quickly, so sonar is used. Statement 3 is wrong: GPS signals do not reach submerged vehicles, which rely on inertial and Doppler navigation and surface periodically for position fixes."
+          },
+          "mains": {
+            "q": "Autonomous underwater vehicles can transform India's maritime domain awareness and ocean economy. Discuss their applications and the technological challenges involved.",
+            "words": 150,
+            "intro": "AUVs are uncrewed, untethered underwater robots; DRDO's High Endurance AUV, built by NSTL with NPOL, CAIR, the Navy and Cochin Shipyard, shows India's growing capability in this field.",
+            "body": [
+              "Defence uses: mine detection, anti-submarine surveillance, harbour protection and intelligence gathering at low risk to crews.",
+              "Civil uses: seabed mapping, inspection of undersea cables and pipelines, fisheries and climate research, and support for the Deep Ocean Mission.",
+              "Challenges: navigation without GPS, low-bandwidth acoustic communication, battery endurance and pressure-resistant design.",
+              "Autonomy: AI-based decision-making raises questions of reliability and of human control over armed systems.",
+              "Ecosystem: iDEX, private shipyards and start-ups can scale production under Aatmanirbhar Bharat."
+            ],
+            "conclusion": "Indigenous AUVs can give India persistent eyes under the sea; sustained R&D and industry partnerships will decide how quickly they move from trials to fleets."
+          },
+          "keywords": [
+            "AUV",
+            "sonar",
+            "maritime domain awareness",
+            "NSTL",
+            "Deep Ocean Mission",
+            "underwater navigation"
+          ]
+        },
+        "security": {
+          "label": "Internal Security",
+          "paper": "GS III · Internal Security",
+          "topic": "Drones on India's borders: smuggling, incursions and counter-drone defence",
+          "why": "The BSF recently seized ten China-made drones being smuggled in from Bangladesh, drones continue to drop drugs and arms along the Punjab border, and the Centre has moved BSF battalions from Odisha to strengthen the Jammu border. Drones have changed border threats, a live theme for GS III security questions.",
+          "news": [
+            {
+              "title": "BSF seizes 10 China-made drones being smuggled into India from Bangladesh; 3 held",
+              "source": "ThePrint",
+              "url": "https://theprint.in/india/bsf-seizes-10-china-made-drones-being-smuggled-into-india-from-bangladesh-3-held/3123334/"
+            },
+            {
+              "title": "Fazilka Police recovers drone during joint operation with BSF",
+              "source": "ANI",
+              "url": "https://www.aninews.in/news/national/general-news/punjab-fazilka-police-recovers-drone-during-joint-operation-with-bsf-near-thara-singh-wala-village20261213165258/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the Border Security Force (BSF), consider the following statements:\n1. It guards India's borders with Pakistan and Bangladesh.\n2. It functions under the Ministry of Defence.\n3. It was raised in 1965.\nWhich of the statements given above are correct?",
+            "options": [
+              "1, 2 and 3",
+              "1 and 3 only",
+              "2 only",
+              "2 and 3 only"
+            ],
+            "answer": 1,
+            "explain": "The BSF, raised on 1 December 1965, guards the India–Pakistan and India–Bangladesh borders, so 1 and 3 are correct. Statement 2 is wrong: the BSF is a Central Armed Police Force under the Ministry of Home Affairs, not the Ministry of Defence."
+          },
+          "mains": {
+            "q": "Drones have changed the nature of threats along India's borders. Examine and suggest a layered response.",
+            "words": 250,
+            "intro": "Cheap, small drones can cross borders silently at night, carrying drugs, weapons or cameras; the 2021 drone attack on the Jammu Air Force Station showed they can also be used as weapons.",
+            "body": [
+              "Threats: narcotics and arms drops in Punjab and Jammu, smuggling of drones themselves, surveillance of military sites, and incidents that cause diplomatic friction with neighbours.",
+              "Detection gap: small drones fly low and have small radar signatures; borders run through rivers, fields and hills.",
+              "Technology: radar, RF sensors, jammers, spoofing and laser systems (including DRDO's counter-drone systems); the Comprehensive Integrated Border Management System (CIBMS) links sensors.",
+              "Law and regulation: Drone Rules, 2021 and the Digital Sky platform; NDPS Act and Arms Act against carriers; forensic analysis of seized drones to trace networks.",
+              "Coordination: BSF, state police, NIA and intelligence agencies; recent redeployment of BSF battalions to the Jammu border shows adaptive force posture.",
+              "Community: border villages, Vibrant Villages Programme and rewards for information."
+            ],
+            "conclusion": "A layered response — sensors, interceptors, intelligence, law and community — can turn the drone from a smuggler's tool into a manageable risk."
+          },
+          "keywords": [
+            "counter-drone",
+            "BSF",
+            "CIBMS",
+            "narco-terror",
+            "Drone Rules 2021",
+            "border management"
+          ]
+        },
+        "ethics": {
+          "label": "Ethics",
+          "paper": "GS IV · Ethics theory",
+          "topic": "Utilitarianism from Bentham to Sidgwick: the greatest good and its limits",
+          "why": "Philosophers are revisiting Henry Sidgwick's 1874 classic 'The Methods of Ethics', now being retold in verse, which weighed egoism, intuitionism and utilitarianism. Utilitarian reasoning shapes cost-benefit analysis in public policy, so UPSC often asks where it helps and where it fails.",
+          "news": [
+            {
+              "title": "The Methods of Ethics: The Poem",
+              "source": "Daily Nous",
+              "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements:\n1. Jeremy Bentham proposed a 'felicific calculus' to measure pleasure and pain.\n2. John Stuart Mill distinguished between higher and lower pleasures.\n3. Henry Sidgwick's 'The Methods of Ethics' compared egoism, intuitionism and utilitarianism.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 only",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "All three are correct. Bentham's felicific calculus measured pleasure by intensity, duration and other factors; Mill argued that intellectual and moral pleasures are higher in quality; and Sidgwick systematically compared the three 'methods' of ethics in 1874."
+          },
+          "mains": {
+            "q": "\"The greatest good of the greatest number\" is a useful guide for public policy but a dangerous master. Discuss.",
+            "words": 150,
+            "intro": "Utilitarianism judges actions by their consequences for overall well-being; from Bentham and Mill to Sidgwick it has given policymakers a clear, measurable test.",
+            "body": [
+              "As a guide: cost-benefit analysis, vaccination drives, road safety and budget choices rely on comparing total benefits and harms.",
+              "Refinements: Mill's higher pleasures and harm principle; Sidgwick's impartial 'point of view of the universe'.",
+              "Dangers: majorities may override minorities; Rawls criticised it for ignoring the 'separateness of persons'.",
+              "Indian counterpoint: Gandhi's Sarvodaya (welfare of all) and Antyodaya (the last person first); Fundamental Rights act as limits on majority gain.",
+              "Example: land acquisition — the 2013 Act's social impact assessment and consent rules protect the few who bear the costs of projects that benefit many."
+            ],
+            "conclusion": "Consequences must count in policy, but within the boundaries of rights and dignity — utility as a servant of justice, not its master."
+          },
+          "keywords": [
+            "utilitarianism",
+            "felicific calculus",
+            "Sidgwick",
+            "Rawls",
+            "Sarvodaya",
+            "cost-benefit analysis"
+          ]
+        },
+        "case": {
+          "label": "Case Study",
+          "paper": "GS IV · Case study",
+          "topic": "Abandoned cheetah cubs: intervene or let nature take its course?",
+          "why": "At Kuno National Park a cheetah left her den in early December, leaving four young cubs; three could not be traced and are feared dead, while the fourth was rescued and adopted by another female. Such events force wildlife managers to choose between hands-off conservation and active rescue under public scrutiny.",
+          "news": [
+            {
+              "title": "Kuno cheetah's three cubs go missing; another female adopts her rescued fourth cub",
+              "source": "Nature World News",
+              "url": "https://www.natureworldnews.com/articles/74271/20261207/kuno-cheetah-komg3s-three-cubs-go-missing-another-female-adopts-her-rescued-fourth-cub.htm"
+            },
+            {
+              "title": "Cheetah, three cubs missing in MP's Kuno; fourth cub rescued, adopted by another female",
+              "source": "ThePrint",
+              "url": "https://theprint.in/india/cheetah-three-cubs-missing-in-mps-kuno-fourth-cub-rescued-adopted-by-another-female/3119448/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Project Cheetah, consider the following statements:\n1. The cheetah was declared extinct in India in 1952.\n2. The first cheetahs under the project were brought to Kuno National Park from Namibia in September 2022.\n3. Gandhi Sagar Wildlife Sanctuary, the project's second site, is in Rajasthan.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "India declared the cheetah extinct in 1952, and eight cheetahs from Namibia were released in Kuno on 17 September 2022, so 1 and 2 are correct. Statement 3 is wrong: Gandhi Sagar Wildlife Sanctuary is in Madhya Pradesh, on the border with Rajasthan."
+          },
+          "mains": {
+            "q": "You are the Field Director of a national park where a reintroduced cheetah has abandoned her den, leaving four two-week-old cubs. Your team finds one cub alone and weak; the other three cannot be found. Scientists are divided: some say intervention makes animals dependent on humans and the project must aim for wild behaviour, others say every cub of a small founder population matters. Media and social-media pressure is intense, and international partners are watching. Another lactating female with her own cubs is nearby. What will you do? Explain the values guiding your decision.",
+            "words": 250,
+            "intro": "The dilemma sets the long-term goal of a self-sustaining wild population against the immediate duty to prevent avoidable deaths in a small, high-stakes founder group.",
+            "body": [
+              "Stakeholders: the cubs and mother, the wider cheetah population, field staff, scientists, local communities, the public and media, the government and partner countries.",
+              "Options: (a) do nothing and let nature decide; (b) hand-rear the cub in an enclosure; (c) attempt a careful foster with the nearby lactating female while monitoring closely; (d) search intensively for the missing cubs using camera traps and trackers.",
+              "Chosen course: launch an immediate search for the three cubs, try fostering the found cub with the nearby female under veterinary watch, and keep hand-rearing as a fallback if fostering fails.",
+              "Rationale: fostering keeps the cub wild while saving its life; this follows protocols and precedent where Kuno staff rescued an abandoned cub earlier.",
+              "Transparency: give the public honest, regular updates, including the possibility that the missing cubs have died, and document the case for future protocols.",
+              "Values: compassion, scientific integrity, accountability, humility about the limits of control, and responsibility to future generations."
+            ],
+            "conclusion": "Good wildlife governance means intervening wisely rather than always or never — guided by science, compassion and honest communication with the public."
+          },
+          "keywords": [
+            "Project Cheetah",
+            "intervention ethics",
+            "compassion",
+            "scientific integrity",
+            "transparency",
+            "founder population"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "paper": "Essay paper",
+          "topic": "Good governance measured by the dignity of the last citizen",
+          "why": "Good Governance Day on 25 December, marking Atal Bihari Vajpayee's birth anniversary, closes a week of grievance camps in villages across India. It prompts reflection on what governance is ultimately for — a classic philosophical essay theme.",
+          "news": [
+            {
+              "title": "Good Governance Day 2026, date, history and Good Governance Week",
+              "source": "Vajiram & Ravi",
+              "url": "https://vajiramandravi.com/current-affairs/good-governance-day-2026/"
+            }
+          ],
+          "mains": {
+            "q": "The test of good governance is the dignity of the last citizen.",
+            "words": 1200,
+            "intro": "Open with a scene: an elderly widow walks five kilometres to a village grievance camp with a pension form she cannot read — and whether she leaves with her pension, or with a token number, tells us more about governance than any ranking.",
+            "body": [
+              "Meaning: governance as the exercise of public power for public good; dignity as being treated as an end, not a number — the Preamble's promise of 'dignity of the individual'.",
+              "Philosophical roots: Gandhi's talisman and Antyodaya, Rawls' difference principle, Ambedkar's constitutional morality, Kautilya's idea that the king's happiness lies in the happiness of his subjects.",
+              "Political and administrative dimension: rule of law, accountability, Citizen's Charters, grievance redress (CPGRAMS), social audits, Right to Services laws.",
+              "Economic and social dimension: welfare delivery through DBT and JAM, inclusion of the excluded (disabled, tribal, migrant, elderly), and the risk that digital systems shut out those without access.",
+              "Counter-view: governance must also deliver growth, security and big infrastructure; a focus only on the last citizen may slow decisions — reconcile by showing that inclusive growth is more durable.",
+              "Global and future dimension: SDGs' pledge to 'leave no one behind'; AI and data in governance must protect privacy and human judgment."
+            ],
+            "conclusion": "Close by returning to the widow: a state is truly well governed not when its dashboards glow green but when its weakest citizen can approach it without fear and leave with her dignity intact."
+          },
+          "keywords": [
+            "good governance",
+            "dignity",
+            "Antyodaya",
+            "Gandhi's talisman",
+            "leave no one behind",
+            "constitutional morality"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "subjects": {
@@ -717,666 +1450,6 @@
             "growth mindset",
             "reskilling",
             "curiosity"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "subjects": {
-        "history": {
-          "label": "History",
-          "paper": "GS I · History",
-          "topic": "India's mathematical tradition: from Aryabhata to Ramanujan",
-          "why": "National Mathematics Day was observed on December 22, the birth anniversary of Srinivasa Ramanujan. UPSC regularly asks about ancient and medieval Indian scientists and their works.",
-          "news": [
-            {
-              "title": "National Mathematics Day (India)",
-              "source": "Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/National_Mathematics_Day"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following pairs:\n1. Aryabhata — Aryabhatiya\n2. Brahmagupta — Brahmasphutasiddhanta\n3. Bhaskara II — Lilavati\nHow many of the pairs given above are correctly matched?",
-            "options": [
-              "Only one",
-              "Only two",
-              "All three",
-              "None"
-            ],
-            "answer": 2,
-            "explain": "All three are correct. Aryabhata wrote the Aryabhatiya (499 CE); Brahmagupta's Brahmasphutasiddhanta (628 CE) gave rules for operating with zero; Bhaskara II's Lilavati is part of his Siddhanta Shiromani."
-          },
-          "mains": {
-            "q": "Highlight the contributions of ancient and medieval Indian mathematicians and astronomers. Why is this tradition relevant today?",
-            "words": 150,
-            "intro": "India's mathematical tradition, from Vedic geometry to the Kerala school, produced ideas such as place-value notation and zero that shaped world science.",
-            "body": [
-              "Sulba Sutras: geometric rules for altar construction, including a statement equivalent to the Pythagorean relation.",
-              "Aryabhata (5th c.): place-value system, approximation of pi, explanation of eclipses and rotation of the earth.",
-              "Brahmagupta (7th c.): rules for arithmetic with zero and negative numbers; Bhaskara II (12th c.): Lilavati and Bijaganita.",
-              "Kerala school (Madhava of Sangamagrama, 14th c.): infinite series for trigonometric functions, centuries before European calculus.",
-              "Transmission via Arab scholars to Europe gave the 'Hindu–Arabic' numerals; Ramanujan (1887–1920) continued this creative legacy."
-            ],
-            "conclusion": "Reviving interest through school curricula, the Indian Knowledge Systems initiative and research funding can turn heritage pride into scientific capability."
-          },
-          "keywords": [
-            "Aryabhata",
-            "Brahmagupta",
-            "Kerala school",
-            "Ramanujan",
-            "zero"
-          ]
-        },
-        "culture": {
-          "label": "Art & Culture",
-          "paper": "GS I · Art & Culture",
-          "topic": "UNESCO Intangible Cultural Heritage: henna and India's multinational inscriptions",
-          "why": "At its 21st session in Xiamen, China, UNESCO's intergovernmental committee extended the multinational henna inscription to include India, reported as India's 17th element. ICH lists are a regular prelims topic.",
-          "news": [
-            {
-              "title": "UNESCO inscribes henna rituals and practices on Representative List of Intangible Cultural Heritage",
-              "source": "All India Radio",
-              "url": "https://newsonair.gov.in/unesco-inscribes-henna-rituals-and-practices-on-representative-list-of-intangible-cultural-heritage-of-humanity/"
-            }
-          ],
-          "mcq": {
-            "q": "Which of the following is the nodal agency in India for matters relating to UNESCO's Intangible Cultural Heritage?",
-            "options": [
-              "Sangeet Natak Akademi",
-              "Archaeological Survey of India",
-              "Indira Gandhi National Centre for the Arts",
-              "Lalit Kala Akademi"
-            ],
-            "answer": 0,
-            "explain": "The Ministry of Culture has designated the Sangeet Natak Akademi as the nodal body for ICH nominations. The ASI handles tangible World Heritage monuments, while IGNCA and Lalit Kala Akademi have other mandates."
-          },
-          "mains": {
-            "q": "What is the significance of inscribing elements on UNESCO's Intangible Cultural Heritage lists? Discuss the challenges in safeguarding India's living heritage.",
-            "words": 150,
-            "intro": "Intangible heritage — practices, rituals, crafts and performing arts — lives through communities; UNESCO's 2003 Convention aims to safeguard it rather than freeze it.",
-            "body": [
-              "Recognition raises visibility, supports funding and encourages documentation (e.g., Kumbh Mela, Garba, Durga Puja in Kolkata, Deepavali).",
-              "Multinational inscriptions (Nowruz, henna) highlight shared cultures and serve as soft-power diplomacy.",
-              "Challenges: loss of transmission as youth migrate, commercialisation and 'festivalisation' that strips meaning.",
-              "Data gaps: India's National ICH inventory is still incomplete; many tribal and oral traditions are undocumented.",
-              "Way forward: community-led safeguarding, Guru–Shishya schemes, digital archives, and linking crafts to livelihoods via GI tags."
-            ],
-            "conclusion": "Safeguarding works best when communities remain owners of their heritage and recognition translates into sustained livelihoods."
-          },
-          "keywords": [
-            "ICH",
-            "2003 Convention",
-            "Sangeet Natak Akademi",
-            "henna",
-            "soft power"
-          ]
-        },
-        "geography": {
-          "label": "Geography",
-          "paper": "GS I · Geography & disasters",
-          "topic": "Cold waves and dense fog over north India: causes and impacts",
-          "why": "Cold wave and dense fog warnings have gripped north India this month, with western disturbances bringing fresh Himalayan snowfall. Winter weather systems and their impacts are a staple of physical geography and disaster management questions.",
-          "news": [
-            {
-              "title": "Daily weather tracker: Cold wave and dense fog grip northern India, fresh Himalayan snowfall likely",
-              "source": "Down To Earth",
-              "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-cold-wave-and-dense-fog-grip-northern-india-fresh-himalayan-snowfall-likely"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to western disturbances, consider the following statements:\n1. They originate over the Mediterranean region.\n2. They are carried towards India by the subtropical westerly jet stream.\n3. They bring winter rain and snow to north-west India.\nWhich of the statements given above are correct?",
-            "options": [
-              "1 and 2 only",
-              "2 and 3 only",
-              "1 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 3,
-            "explain": "All three are correct. Western disturbances are extratropical low-pressure systems from the Mediterranean region, steered east by the subtropical westerly jet; they bring winter rain and snow vital for rabi crops and Himalayan snowpack."
-          },
-          "mains": {
-            "q": "Explain the causes of cold waves and dense fog in the Indo-Gangetic plains. Discuss their socio-economic impacts and the measures needed to reduce them.",
-            "words": 250,
-            "intro": "Every winter, the Indo-Gangetic plains face cold waves and dense radiation fog that disrupt lives, transport and health, especially for the poor.",
-            "body": [
-              "Causes: cold, dry north-westerly winds after the passage of western disturbances; clear skies and long nights allow strong radiative cooling.",
-              "Fog forms when moist, calm air near the ground cools below dew point; high aerosol and pollution levels thicken and prolong it.",
-              "Impacts: deaths among homeless and outdoor workers, respiratory illness, frost damage to crops like mustard and potato, flight and rail delays.",
-              "Institutions: IMD's impact-based warnings, NDMA guidelines and state cold-wave action plans (night shelters, blankets, health advisories).",
-              "Measures: heated shelters and urban homeless surveys, CAT III-capable runways, fog-safety devices on trains, crop advisories and cutting air pollution."
-            ],
-            "conclusion": "Treating cold waves as a recognised disaster with local action plans, as is now done for heatwaves, can save lives and livelihoods."
-          },
-          "keywords": [
-            "western disturbance",
-            "radiation fog",
-            "cold wave",
-            "IMD",
-            "Indo-Gangetic plain"
-          ]
-        },
-        "society": {
-          "label": "Indian Society",
-          "paper": "GS I · Indian Society",
-          "topic": "Population ageing in India: older migrants, women and the care gap",
-          "why": "A 2026 study using national ageing survey (LASI) data reports that older migrants face more discrimination than non-migrants. India's fast-growing elderly population is a key society and social-justice theme.",
-          "news": [
-            {
-              "title": "Older migrants in India face sharper discrimination, nationwide study finds",
-              "source": "Bioengineer.org",
-              "url": "https://bioengineer.org/older-migrants-in-india-face-sharper-discrimination-nationwide-study-finds/"
-            }
-          ],
-          "mcq": {
-            "q": "The Longitudinal Ageing Study in India (LASI) is conducted by which of the following institutions as its nodal agency?",
-            "options": [
-              "National Sample Survey Office",
-              "International Institute for Population Sciences, Mumbai",
-              "Indian Council of Medical Research",
-              "NITI Aayog"
-            ],
-            "answer": 1,
-            "explain": "LASI is led by the International Institute for Population Sciences (IIPS), Mumbai, for the Ministry of Health and Family Welfare, with international partners. NSSO, ICMR and NITI Aayog are not its nodal agency."
-          },
-          "mains": {
-            "q": "India's demographic dividend is slowly giving way to an ageing society. Discuss the social challenges of ageing and suggest policy responses.",
-            "words": 250,
-            "intro": "India's share of people aged 60 and above is rising steadily; the UNFPA–IIPS India Ageing Report 2023 projects it to exceed 20% by 2050.",
-            "body": [
-              "Feminisation of ageing: older women outlive men, are more likely to be widowed, and have less income and assets.",
-              "Weakening joint family and migration of the young leave many elderly living alone or as 'left-behind' parents; elderly migrants face discrimination and isolation.",
-              "Health: rising non-communicable diseases and dementia with limited geriatric care; National Programme for Health Care of the Elderly (2010).",
-              "Income security: most elderly worked informally and lack pensions; schemes like NSAP pensions offer small amounts.",
-              "Law and policy: Maintenance and Welfare of Parents and Senior Citizens Act, 2007; Ayushman Bharat cover for all aged 70+ (2024); need for a care economy."
-            ],
-            "conclusion": "Preparing now — with universal pensions, geriatric care, age-friendly cities and support for caregivers — can turn longevity into a 'silver dividend'."
-          },
-          "keywords": [
-            "ageing",
-            "LASI",
-            "feminisation of ageing",
-            "care economy",
-            "silver dividend"
-          ]
-        },
-        "polity": {
-          "label": "Polity",
-          "paper": "GS II · Polity & Constitution",
-          "topic": "Delimitation, women's reservation and amendments needing state ratification",
-          "why": "Reports say a constitutional amendment passed by Parliament in early December 2026, linking delimitation and women's reservation to 2011 Census data, needs ratification by at least half the State legislatures. This brings Article 368's federal safeguard into focus.",
-          "news": [
-            {
-              "title": "2027 census of India",
-              "source": "Wikipedia",
-              "url": "https://en.wikipedia.org/wiki/2027_census_of_India"
-            }
-          ],
-          "mcq": {
-            "q": "Under Article 368, which of the following kinds of constitutional amendment require ratification by the legislatures of at least half of the States?\n1. Amendments to the representation of States in Parliament\n2. Amendments to the lists in the Seventh Schedule\n3. Amendments to the Fundamental Rights\nSelect the correct answer:",
-            "options": [
-              "1 only",
-              "2 and 3 only",
-              "1 and 2 only",
-              "1, 2 and 3"
-            ],
-            "answer": 2,
-            "explain": "Article 368(2) proviso requires state ratification for amendments touching federal features, including representation of States in Parliament and the Seventh Schedule lists. Fundamental Rights can be amended by special majority of Parliament alone."
-          },
-          "mains": {
-            "q": "Discuss the constitutional and federal issues involved in delimitation of constituencies in India. How can the concerns of states that controlled population growth be addressed?",
-            "words": 250,
-            "intro": "Delimitation redraws constituencies after a Census to keep representation proportional to population, but it now pits democratic equality against federal fairness.",
-            "body": [
-              "Articles 81, 82 and 170 provide for readjustment after each Census; the Delimitation Commission's orders cannot be challenged in court (Article 329).",
-              "The 42nd Amendment (1976) froze seat allocation on the 1971 Census; the 84th Amendment (2001) extended the freeze until the first Census after 2026.",
-              "Southern and other states fear losing seats despite better population control — a 'penalty for performance' argument.",
-              "The 106th Amendment (2023) reserves one-third of seats for women, to take effect after delimitation based on the next Census.",
-              "Options: cap total seats, use a weighted formula, strengthen the Rajya Sabha's federal role, or keep inter-state shares fixed while redrawing within states."
-            ],
-            "conclusion": "A consensus-based formula, debated in Parliament and with states, is essential so that delimitation strengthens rather than strains Indian federalism."
-          },
-          "keywords": [
-            "delimitation",
-            "Article 368",
-            "106th Amendment",
-            "federalism",
-            "Census"
-          ]
-        },
-        "governance": {
-          "label": "Governance",
-          "paper": "GS II · Governance & institutions",
-          "topic": "Police reforms twenty years after Prakash Singh",
-          "why": "Two decades after the Supreme Court's 2006 Prakash Singh judgment, reviews find its directives only partly implemented across states. Police accountability and autonomy remain a frequent governance question.",
-          "news": [
-            {
-              "title": "From Intent to Implementation (Common Cause)",
-              "source": "Common Cause",
-              "url": "https://commoncause.in/publication_details.php?id=862"
-            }
-          ],
-          "mcq": {
-            "q": "Which of the following was NOT among the directions issued by the Supreme Court in Prakash Singh v. Union of India (2006)?",
-            "options": [
-              "Creation of an all-India Police Ombudsman under the Lokpal",
-              "Minimum two-year tenure for the Director General of Police",
-              "Setting up State Security Commissions",
-              "Separating investigation from law-and-order functions"
-            ],
-            "answer": 0,
-            "explain": "The Court's seven directives included State Security Commissions, fixed DGP tenure, separation of investigation from law and order, Police Establishment Boards and Police Complaints Authorities. A Lokpal-based police ombudsman was not among them."
-          },
-          "mains": {
-            "q": "\"Police reform is the most neglected governance reform in India.\" Critically examine in light of the Prakash Singh directives.",
-            "words": 250,
-            "intro": "Indian policing still rests largely on the colonial Police Act of 1861; in 2006 the Supreme Court tried to modernise it through seven directives in Prakash Singh v. Union of India.",
-            "body": [
-              "Directives: State Security Commission, two-year DGP tenure, separation of investigation and law and order, Police Establishment Board, Police Complaints Authorities, National Security Commission.",
-              "Implementation: many states passed new Police Acts that diluted the directives, e.g., keeping control with the executive.",
-              "Problems: political interference in transfers, vacancies, poor forensic capacity, custodial violence and low public trust.",
-              "Earlier blueprints: National Police Commission (1977–81), Ribeiro and Padmanabhaiah Committees, the 2006 Model Police Act (Soli Sorabjee committee).",
-              "Way forward: independent complaints bodies with teeth, community policing, better training and welfare, technology (CCTNS) and SMART policing."
-            ],
-            "conclusion": "Police and public order are State subjects, so reform depends on political will in states; a professional, accountable police is a precondition for rule of law."
-          },
-          "keywords": [
-            "Prakash Singh",
-            "Police Act 1861",
-            "State Security Commission",
-            "police accountability",
-            "Model Police Act"
-          ]
-        },
-        "rights": {
-          "label": "Human Rights & Social Justice",
-          "paper": "GS II · Human Rights & Social Justice",
-          "topic": "Drug abuse as a social-justice challenge: Nasha Mukt Bharat and the MANAS helpline",
-          "why": "India's drug regulator has advised pharmacies to display the national narcotics helpline 1933 to curb drug abuse and diversion of medicines. Substance abuse among youth links health, rights and social justice.",
-          "news": [
-            {
-              "title": "CDSCO calls for nationwide display of National Narcotics Helpline 1933 at pharmacies",
-              "source": "Medical Dialogues",
-              "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-nationwide-display-of-national-narcotics-helpline-1933-at-pharmacies-185470"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements:\n1. The Nasha Mukt Bharat Abhiyaan is implemented by the Ministry of Social Justice and Empowerment.\n2. The MANAS helpline (1933) is operated by the Narcotics Control Bureau.\n3. The NDPS Act, 1985 allows immunity from prosecution for addicts who volunteer for treatment, subject to conditions.\nWhich of the statements given above are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 3,
-            "explain": "All are correct. Nasha Mukt Bharat Abhiyaan (2020) is run by MoSJE; the MANAS helpline is run by the NCB under the Home Ministry; Section 64A of the NDPS Act offers conditional immunity to addicts who seek de-addiction treatment."
-          },
-          "mains": {
-            "q": "Drug addiction should be treated as a public health issue rather than only a law-and-order problem. Discuss with reference to India's policy framework.",
-            "words": 150,
-            "intro": "Drug abuse destroys lives and livelihoods, especially among young people, and its burden falls hardest on poor and marginalised families.",
-            "body": [
-              "Scale: the 2019 national survey by MoSJE and AIIMS found millions needing help for opioid and other substance use.",
-              "Law: the NDPS Act, 1985 punishes trafficking; Section 64A gives addicts who seek treatment conditional immunity.",
-              "Health approach: de-addiction centres, opioid substitution therapy, counselling and Integrated Rehabilitation Centres for Addicts.",
-              "Campaigns: Nasha Mukt Bharat Abhiyaan in schools and colleges; MANAS 1933 helpline for reporting and help.",
-              "Gaps: stigma, few treatment facilities, over-reliance on arrests of users rather than suppliers, and diversion of prescription drugs."
-            ],
-            "conclusion": "A rights-based, health-first approach — with tight supply control and community-led rehabilitation — can break the cycle of addiction and crime."
-          },
-          "keywords": [
-            "NDPS Act",
-            "Nasha Mukt Bharat",
-            "MANAS 1933",
-            "harm reduction",
-            "rehabilitation"
-          ]
-        },
-        "ir": {
-          "label": "International Relations",
-          "paper": "GS II · International Relations",
-          "topic": "India–Canada relations: rebuilding ties and the CEPA",
-          "why": "The External Affairs Minister told Parliament that negotiations on the India–Canada Comprehensive Economic Partnership Agreement have concluded. It marks a turnaround after the diplomatic crisis of 2023.",
-          "news": [
-            {
-              "title": "Jaishankar briefs Lok Sabha on PM Modi's four-nation visit",
-              "source": "India TV",
-              "url": "https://www.indiatvnews.com/news/india/jaishankar-briefs-lok-sabha-on-pm-modi-four-nation-visit-says-india-is-turning-global-challenges-into-opportunities-2026-12-21-1062459"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to India's trade agreements, consider the following:\n1. India–UAE CEPA\n2. India–Australia ECTA\n3. India–EFTA TEPA\nWhich of the above were signed before 2025?",
-            "options": [
-              "1 only",
-              "1, 2 and 3",
-              "2 and 3 only",
-              "1 and 3 only"
-            ],
-            "answer": 1,
-            "explain": "All three predate 2025: India–UAE CEPA (February 2022), India–Australia ECTA (April 2022) and India–EFTA TEPA (March 2024)."
-          },
-          "mains": {
-            "q": "Examine the factors that strained India–Canada relations and assess the prospects for a durable partnership.",
-            "words": 250,
-            "intro": "India and Canada share democratic values, a large diaspora and economic complementarities, yet ties sank to a low in 2023 before a gradual reset.",
-            "body": [
-              "Irritants: the 2023 diplomatic crisis over allegations linked to a killing in Canada, tit-for-tat expulsions and India's concerns over separatist activity.",
-              "Reset: restoration of high commissioners in 2025, resumption of dialogue and now conclusion of CEPA talks.",
-              "Economics: Canadian pension funds are major investors in Indian infrastructure; complementarities in pulses, potash, critical minerals and uranium.",
-              "People-to-people: Indian students are among the largest international groups in Canada; diaspora is a bridge but also a source of friction.",
-              "Strategic: shared interest in the Indo-Pacific, clean energy and supply-chain resilience."
-            ],
-            "conclusion": "A durable partnership needs security cooperation that respects each side's concerns, and economic ties deep enough to absorb political shocks."
-          },
-          "keywords": [
-            "India–Canada",
-            "CEPA",
-            "diaspora",
-            "critical minerals",
-            "diplomatic reset"
-          ]
-        },
-        "economy": {
-          "label": "Economy",
-          "paper": "GS III · Economy",
-          "topic": "SME IPOs: rapid growth, retail risks and SEBI's regulatory response",
-          "why": "SEBI's board met on December 22 with proposals to halve the minimum SME IPO application to ₹1 lakh and change eligibility norms. SME listings have boomed, raising questions on investor protection and MSME financing.",
-          "news": [
-            {
-              "title": "SEBI board to meet on December 22: FPI disclosures, SME IPO rules among key proposals",
-              "source": "Business Today",
-              "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements about the Securities and Exchange Board of India (SEBI):\n1. It was set up in 1988 and given statutory powers in 1992.\n2. BSE SME and NSE Emerge are dedicated exchange platforms for listing small and medium enterprises.\n3. SEBI regulates commodity derivatives markets after the merger of the Forward Markets Commission.\nWhich of the statements given above are correct?",
-            "options": [
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3",
-              "1 and 3 only"
-            ],
-            "answer": 2,
-            "explain": "All are correct. SEBI was set up in 1988 and became statutory under the SEBI Act, 1992; BSE SME and NSE Emerge (both 2012) are SME platforms; the Forward Markets Commission merged with SEBI in 2015."
-          },
-          "mains": {
-            "q": "SME IPO platforms can help bridge the MSME financing gap, but they also pose risks to retail investors. Discuss and suggest a balanced regulatory approach.",
-            "words": 250,
-            "intro": "MSMEs contribute nearly a third of India's GVA but face a large credit gap; SME exchanges offer equity finance, yet recent frenzies exposed governance weaknesses.",
-            "body": [
-              "Benefits: equity capital without collateral, visibility, and a path to the main board for growing firms.",
-              "Risks: inflated valuations, thin trading and price manipulation, misuse of issue proceeds, and retail investors chasing listing gains.",
-              "SEBI response: tighter eligibility, profitability criteria, monitoring of fund use, and recalibrated minimum application sizes.",
-              "Lowering ticket size widens access but must be paired with risk disclosures and investor education.",
-              "Other tools: credit guarantees (CGTMSE), TReDS for receivables, SIDBI funds of funds, and stronger auditor and merchant-banker accountability."
-            ],
-            "conclusion": "A layered approach — easy access with strong disclosure and enforcement — can make SME markets a trusted source of growth capital."
-          },
-          "keywords": [
-            "SME IPO",
-            "SEBI",
-            "NSE Emerge",
-            "MSME financing",
-            "investor protection"
-          ]
-        },
-        "environment": {
-          "label": "Environment",
-          "paper": "GS III · Environment & Ecology",
-          "topic": "India's Carbon Credit Trading Scheme: emission-intensity targets for 490 industrial units",
-          "why": "The government told the Lok Sabha that emission-intensity targets have been set for 490 industrial entities under the Carbon Credit Trading Scheme. The scheme is the backbone of India's domestic carbon market and its climate commitments.",
-          "news": [
-            {
-              "title": "India sets emission targets for 490 industries under domestic carbon market framework",
-              "source": "Indian Masterminds",
-              "url": "https://indianmasterminds.com/news/india-carbon-credit-trading-scheme-490-industrial-entities-260278/"
-            }
-          ],
-          "mcq": {
-            "q": "With reference to India's Carbon Credit Trading Scheme (CCTS), 2023, which one of the following statements is correct?",
-            "options": [
-              "It was notified under the Environment (Protection) Act, 1986.",
-              "It was notified under the Energy Conservation (Amendment) Act, 2022.",
-              "It caps the absolute emissions of each obligated entity.",
-              "It is administered by the Central Pollution Control Board."
-            ],
-            "answer": 1,
-            "explain": "The CCTS was notified in June 2023 under powers added by the Energy Conservation (Amendment) Act, 2022, with the Bureau of Energy Efficiency as administrator. It sets emission-intensity (per unit output) targets, not absolute caps, and CPCB does not run it."
-          },
-          "mains": {
-            "q": "Explain the design of India's Carbon Credit Trading Scheme. How can it help India meet its climate goals without hurting industrial growth?",
-            "words": 250,
-            "intro": "India's updated NDC aims to cut emission intensity of GDP by 45% from 2005 levels by 2030 and reach net zero by 2070; the CCTS creates a market price for carbon to help get there.",
-            "body": [
-              "Design: compliance mechanism for energy-intensive sectors (aluminium, cement, chlor-alkali, pulp and paper, refineries, petrochemicals, textiles) plus a voluntary offset mechanism.",
-              "Intensity-based targets: units that beat their targets earn carbon credit certificates; laggards must buy them.",
-              "Institutions: Bureau of Energy Efficiency as administrator, a National Steering Committee, and power-sector regulators overseeing trading.",
-              "Benefits: cost-effective abatement, incentive for clean technology, and readiness for EU's Carbon Border Adjustment Mechanism.",
-              "Challenges: robust MRV (measurement, reporting, verification), avoiding over-allocation, price stability, and covering steel and power."
-            ],
-            "conclusion": "A credible, gradually tightening carbon market can let India decarbonise at least cost while protecting exporters from carbon border taxes."
-          },
-          "keywords": [
-            "CCTS",
-            "emission intensity",
-            "Bureau of Energy Efficiency",
-            "CBAM",
-            "NDC"
-          ]
-        },
-        "scitech": {
-          "label": "Science & Tech",
-          "paper": "GS III · Science & Tech",
-          "topic": "Quantum sensing with diamond defects and India's National Quantum Mission",
-          "why": "Researchers have used laser light to permanently tune silicon-vacancy defects in diamond, a platform for quantum sensors. Quantum technologies are a priority area under India's National Quantum Mission.",
-          "news": [
-            {
-              "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
-              "source": "Phys.org",
-              "url": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html"
-            }
-          ],
-          "mcq": {
-            "q": "Consider the following statements about India's National Quantum Mission:\n1. It was approved by the Union Cabinet in 2023.\n2. It is implemented by the Department of Science and Technology.\n3. It aims to develop intermediate-scale quantum computers.\nWhich of the statements given above are correct?",
-            "options": [
-              "1 only",
-              "1 and 2 only",
-              "2 and 3 only",
-              "1, 2 and 3"
-            ],
-            "answer": 3,
-            "explain": "All three are correct. The Cabinet approved the NQM in April 2023 for 2023-24 to 2030-31; DST implements it; its goals include intermediate-scale quantum computers, quantum communication, sensing and materials."
-          },
-          "mains": {
-            "q": "What are quantum sensors? Discuss their potential applications and India's preparedness in quantum technologies.",
-            "words": 150,
-            "intro": "Quantum sensors exploit fragile quantum states — such as defects in diamond — to measure magnetic fields, time and gravity with extraordinary precision.",
-            "body": [
-              "Principle: colour centres in diamond (nitrogen- or silicon-vacancy) change their optical response with tiny shifts in magnetic or electric fields.",
-              "Applications: brain and heart imaging, GPS-free navigation, mineral and groundwater exploration, and detecting submarines or tunnels.",
-              "National Quantum Mission (2023, about ₹6,000 crore): thematic hubs on computing, communication, sensing and metrology, and materials.",
-              "Strengths: strong academic base, ISRO's quantum key distribution trials, growing start-ups.",
-              "Gaps: fabrication facilities, cryogenics and photonics supply chains, and skilled workforce."
-            ],
-            "conclusion": "Steady funding, industry–academia links and international partnerships (e.g., iCET-type initiatives) can make India a quantum technology producer, not just a user."
-          },
-          "keywords": [
-            "quantum sensing",
-            "NV centre",
-            "National Quantum Mission",
-            "metrology",
-            "deep tech"
-          ]
-        },
-        "security": {
-          "label": "Internal Security",
-          "paper": "GS III · Internal Security & Defence",
-          "topic": "HTT-40 'Ankur' and indigenisation of military aviation",
-          "why": "The IAF scheduled the formal induction of HAL's indigenous HTT-40 basic trainer, named Ankur, at Tambaram on December 22. Defence indigenisation is central to security and Atmanirbhar Bharat questions.",
-          "news": [
-            {
-              "title": "IAF to induct indigenous HTT-40 basic trainer aircraft 'Ankur' in Chennai",
-              "source": "All India Radio",
-              "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
-            }
-          ],
-          "mcq": {
-            "q": "Under the Defence Acquisition Procedure (DAP) 2020, which procurement category has the highest priority?",
-            "options": [
-              "Buy (Indian-IDDM)",
-              "Buy (Global)",
-              "Buy and Make (Indian)",
-              "Buy (Global – Manufacture in India)"
-            ],
-            "answer": 0,
-            "explain": "DAP 2020 gives top priority to 'Buy (Indian-IDDM)' — indigenously designed, developed and manufactured. Global categories are used only when Indian options are unavailable."
-          },
-          "mains": {
-            "q": "Indigenisation of defence production is essential for India's strategic autonomy. Discuss the progress made and the challenges that remain.",
-            "words": 250,
-            "intro": "Long one of the world's largest arms importers, India is pushing to design and build its own platforms, from trainers like HTT-40 to fighters like Tejas.",
-            "body": [
-              "Policy: DAP 2020 with Buy (Indian-IDDM) priority, Positive Indigenisation Lists, 74% FDI via automatic route, and defence corridors in UP and Tamil Nadu.",
-              "Progress: HTT-40 (70 aircraft contracted with HAL in 2023), LCA Tejas, Akash missiles, INS Vikrant; defence exports have risen sharply.",
-              "Training link: an indigenous basic trainer reduces dependence on imports for spares and lets pilots train on locally supported aircraft.",
-              "Challenges: delays and cost overruns, dependence on imported engines and electronics, low R&D spending, and limited private-sector scale.",
-              "Way forward: engine development, iDEX for start-ups, stable orders for private firms, and time-bound DRDO–industry partnerships."
-            ],
-            "conclusion": "Self-reliance in defence is a long game; sustained orders, R&D and accountability for delays will decide whether indigenisation delivers capability on time."
-          },
-          "keywords": [
-            "HTT-40",
-            "DAP 2020",
-            "Buy (Indian-IDDM)",
-            "Positive Indigenisation List",
-            "strategic autonomy"
-          ]
-        },
-        "ethics": {
-          "label": "Ethics",
-          "paper": "GS IV · Ethics theory",
-          "topic": "Epistemic humility: knowing the limits of one's knowledge in public life",
-          "why": "MIT research shows the brain constantly estimates how reliable its own perceptions are. The idea maps onto epistemic humility, a virtue civil servants need when acting under uncertainty.",
-          "news": [
-            {
-              "title": "Study finds the brain knows when its sensory perceptions may be off",
-              "source": "MIT News",
-              "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
-            }
-          ],
-          "mcq": {
-            "q": "The statement \"I know that I know nothing\" is most commonly associated with which thinker?",
-            "options": [
-              "Aristotle",
-              "Immanuel Kant",
-              "Socrates",
-              "Confucius"
-            ],
-            "answer": 2,
-            "explain": "The idea of Socratic wisdom — awareness of one's own ignorance — comes from Plato's account of Socrates in the Apology. Aristotle, Kant and Confucius are associated with other ideas such as the golden mean, the categorical imperative and ren."
-          },
-          "mains": {
-            "q": "What is epistemic humility? Why is it an important virtue for a civil servant?",
-            "words": 150,
-            "intro": "Epistemic humility is the honest recognition that one's knowledge is limited and may be wrong, combined with openness to evidence and other views.",
-            "body": [
-              "Roots: Socratic wisdom; Jain anekantavada (many-sidedness of truth); Popper's fallibilism; Gandhi's 'experiments with truth'.",
-              "In administration it means consulting experts and communities, piloting before scaling, and revising decisions when data change.",
-              "It guards against confirmation bias, groupthink and arrogance of office.",
-              "It must be balanced with decisiveness: in emergencies officers act on best available evidence while staying open to correction.",
-              "Example: disaster or epidemic response where early guidance is updated transparently as evidence improves."
-            ],
-            "conclusion": "A humble administrator is not indecisive but correctable — and correctability is the foundation of trustworthy governance."
-          },
-          "keywords": [
-            "epistemic humility",
-            "anekantavada",
-            "fallibilism",
-            "confirmation bias",
-            "Socratic wisdom"
-          ]
-        },
-        "case": {
-          "label": "Case Study",
-          "paper": "GS IV · Case study",
-          "topic": "Cold wave, limited shelters and competing demands on a District Magistrate",
-          "why": "Cold wave and dense fog alerts are in force across north India. Protecting homeless people during severe cold tests administrative empathy, priorities and use of scarce resources.",
-          "news": [
-            {
-              "title": "Daily weather tracker: Cold wave and dense fog grip northern India",
-              "source": "Down To Earth",
-              "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-cold-wave-and-dense-fog-grip-northern-india-fresh-himalayan-snowfall-likely"
-            }
-          ],
-          "mcq": {
-            "q": "In ethics, the principle that public resources should first serve those who are worst off is most closely associated with:",
-            "options": [
-              "Bentham's felicific calculus",
-              "Rawls's difference principle",
-              "Kant's categorical imperative",
-              "Aristotle's golden mean"
-            ],
-            "answer": 1,
-            "explain": "John Rawls's difference principle allows inequalities only if they benefit the least advantaged. Bentham focused on aggregate happiness, Kant on universalisable duties, and Aristotle on moderation in virtues."
-          },
-          "mains": {
-            "q": "You are District Magistrate of a north Indian district during a severe cold wave. Night shelters are full, and two homeless people have died of exposure. A large state-level cultural festival is scheduled in the district next week, and the venue's heated tents, generators and blankets have been procured from the disaster relief budget's flexible portion with the approval of a senior politician. Local NGOs ask you to divert these to the homeless now; the organisers warn that any shortfall will embarrass the state government. What will you do?",
-            "words": 250,
-            "intro": "The case pits the right to life of the most vulnerable against an official event backed by political pressure, during an active weather emergency.",
-            "body": [
-              "Stakeholders: homeless people and street vendors, NGOs, festival organisers and artists, the state government, the disaster management authority and the public.",
-              "Options: (a) keep resources for the festival; (b) divert everything immediately; (c) divert what is needed now and re-procure for the festival; (d) seek a postponement.",
-              "Chosen course: invoke the District Disaster Management Authority, immediately open temporary shelters using the tents, blankets and heaters, run night rescue drives with police and NGOs, and set up health camps.",
-              "Then report the deaths and the action taken to the state government in writing, request fresh procurement or a scaled-down festival, and keep accounts transparent.",
-              "Values: sanctity of life, compassion, integrity in using disaster funds for their purpose, courage to resist pressure, and accountability."
-            ],
-            "conclusion": "Saving lives comes first; by acting transparently and offering a workable plan for the festival, the DM upholds both duty and the government's credibility."
-          },
-          "keywords": [
-            "right to life",
-            "compassion",
-            "disaster funds",
-            "Rawlsian justice",
-            "political pressure"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "paper": "Essay paper",
-          "topic": "Knowing what you do not know is the beginning of wisdom",
-          "why": "New neuroscience shows the brain tracks how uncertain its own perceptions are, and debates over AI-generated science raise questions about what we really know. Both suggest a timeless essay theme on knowledge, doubt and humility.",
-          "news": [
-            {
-              "title": "Study finds the brain knows when its sensory perceptions may be off",
-              "source": "MIT News",
-              "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
-            },
-            {
-              "title": "Why biologists sense an AI reckoning ahead",
-              "source": "MIT Technology Review",
-              "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
-            }
-          ],
-          "mains": {
-            "q": "Knowing what you do not know is the beginning of wisdom.",
-            "words": 1200,
-            "intro": "Open with a village elder or a seasoned doctor who says 'I am not sure — let us check', and how that admission saved a life while a confident guess would have cost one.",
-            "body": [
-              "Philosophical: Socrates' awareness of ignorance, the Upanishadic 'neti neti', Jain anekantavada, Confucius's 'to know what you know and what you do not know'.",
-              "Scientific: science advances by doubt — falsifiability, peer review, error bars; the brain itself estimates its own uncertainty.",
-              "Governance: policy humility — pilots, evaluation, course correction; dangers of overconfident planning and its costs.",
-              "Technology: AI systems that sound confident but can be wrong; need for human judgement and transparency about uncertainty.",
-              "Personal and social: lifelong learning, listening across divides, and resisting misinformation by checking before sharing.",
-              "Counter-view: endless doubt can paralyse action or slide into cynicism; wisdom combines humility with the courage to decide."
-            ],
-            "conclusion": "Close by returning to the elder or doctor: wisdom is not having all the answers but knowing when to ask — a habit societies, governments and machines must all learn."
-          },
-          "keywords": [
-            "epistemic humility",
-            "doubt",
-            "wisdom",
-            "scientific temper",
-            "uncertainty"
           ]
         }
       }

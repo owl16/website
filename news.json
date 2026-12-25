@@ -1,7 +1,23 @@
 {
   "philosophy": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "title": "Sidgwick's 'The Methods of Ethics' is being retold as rhyming verse",
+        "summary": "Daily Nous highlights Aaron Garrett's project to recast Henry Sidgwick's classic 1874 treatise on egoism, intuitionism and utilitarianism as a poem.",
+        "source": "Daily Nous",
+        "date": "2026-12-23",
+        "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "AI writing versus AI detection: a fresh update from philosophy classrooms",
+        "summary": "A proposal to add an AI-use detector to course software and a professor's test of AI-written philosophy essays revive debate on honesty and assessment.",
+        "source": "Daily Nous",
+        "date": "2026-12-21",
+        "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update",
+        "added": "2026-12-25"
+      },
       {
         "title": "Jason Stanley reflects on his career and the state of philosophy",
         "summary": "In an interview for the 'What Is It Like to Be a Philosopher?' series, Toronto's Jason Stanley discusses his education, his work and where the discipline is heading.",
@@ -25,36 +41,36 @@
         "date": "2026-12-15",
         "added": "2026-12-24",
         "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"
-      },
-      {
-        "title": "Alvin Plantinga, leading philosopher of religion, dies at 94",
-        "summary": "The Notre Dame emeritus professor shaped modern epistemology and philosophy of religion, known for the free-will defence and his account of warrant.",
-        "source": "Daily Nous",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"
-      },
-      {
-        "title": "Faith-based coalition opposes granting legal personhood to AI",
-        "summary": "A multi-faith statement argues that rights and duties of persons should not be extended to AI systems, adding to the debate on moral status.",
-        "source": "National Catholic Bioethics Center",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://www.ncbcenter.org/public-policy-cms/261222"
-      },
-      {
-        "title": "Biologists split over AI-generated scientific conjectures",
-        "summary": "A release of hundreds of AI-produced hypotheses has divided researchers over credit, rigour and what counts as a scientific contribution.",
-        "source": "MIT Technology Review",
-        "date": "2026-12-21",
-        "added": "2026-12-23",
-        "url": "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "title": "RIKEN turns CO2 from ordinary air into a plastic that stiffens on impact",
+        "summary": "A room-temperature mix captures dilute CO2 and forms a recyclable supramolecular plastic stable to about 140 °C; recycling can lock the carbon away as calcium carbonate.",
+        "source": "EurekAlert! (RIKEN)",
+        "date": "2026-12-17",
+        "url": "https://www.eurekalert.org/news-releases/1155575",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Pairing two nickel catalysts lets chemists join more carbon building blocks",
+        "summary": "An Ohio State–Merck team reports in Science that two cooperating nickel catalysts link diverse carbon fragments more efficiently, useful for drug synthesis.",
+        "source": "Phys.org",
+        "date": "2026-12-03",
+        "url": "https://phys.org/news/2026-12-pairing-nickel-catalysts-chemists-kinds.html",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Fresh look at gamma alumina, a workhorse catalyst in fuel refining",
+        "summary": "University of Oklahoma and Phillips 66 researchers revisit how gamma alumina behaves in naphtha reforming, in a study in Nature Catalysis.",
+        "source": "University of Oklahoma",
+        "date": "2026-12-15",
+        "url": "https://www.ou.edu/news/articles/2026/december/ou-researchers-reshape-understanding-of-widely-used-chemical-catalyst",
+        "added": "2026-12-25"
+      },
       {
         "title": "One extra electron makes a copper framework a water-stable catalyst",
         "summary": "A DGIST team added a single electron to some copper ions in a metal-organic framework, making the porous material stable and reusable as a catalyst even in water.",
@@ -77,35 +93,36 @@
         "date": "2026-12-23",
         "added": "2026-12-24",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43228753"
-      },
-      {
-        "title": "New strategy opens access to hard-to-make chiral 3D drug molecules",
-        "summary": "Scripps Research chemists report a catalytic method for building chiral three-dimensional molecules that are prized but difficult to make in drug discovery.",
-        "source": "Scripps Research",
-        "added": "2026-12-24",
-        "url": "https://www.scripps.edu/news-events/news/chiral-3d-molecules-for-drug-discovery/"
-      },
-      {
-        "title": "Ball milling cuts amide synthesis from up to two days to an hour",
-        "summary": "Hokkaido researchers used mechanochemistry to speed up a boron-catalysed amide reaction while using far less solvent.",
-        "source": "Phys.org",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html"
-      },
-      {
-        "title": "Framework catalyst turns nitrate pollution into ammonia",
-        "summary": "A covalent organic framework with single copper sites converted nitrate to ammonia electrochemically with about 92% Faradaic efficiency.",
-        "source": "Phys.org",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "title": "FDA approves lorundrostat, a second aldosterone synthase inhibitor for hypertension",
+        "summary": "Mineralys's Lohypto is cleared as add-on therapy for adults whose blood pressure stays uncontrolled on other drugs; US launch is expected in early 2027.",
+        "source": "Healio",
+        "date": "2026-12-21",
+        "url": "https://www.healio.com/news/cardiology/20261221/lohypto-approved-to-treat-patients-with-uncontrolled-hypertension",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "FDA lets Cablivi treat acquired TTP with or without plasma exchange",
+        "summary": "Sanofi's nanobody caplacizumab gets an expanded adult label after the MAYARI study showed most patients reached remission without plasma exchange.",
+        "source": "Global Genes – RARE Daily",
+        "date": "2026-12-22",
+        "url": "https://globalgenes.org/raredaily/fda-approves-use-of-sanofis-cablivi-without-plasma-exchange-in-adults-with-ultra-rare-clotting-disorder/",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Study finds 217 medicines approved in China since 2023 lack Indian approval",
+        "summary": "The analysis points to a drug-access gap, while noting that CDSCO's public list of new drugs had not been updated since March 2026.",
+        "source": "BioSpectrum Asia",
+        "date": "2026-12-17",
+        "url": "https://biospectrumasia.com/news/25/28820/217-medicines-approved-in-china-since-2023-have-no-approval-record-in-india-study.html",
+        "added": "2026-12-25"
+      },
       {
         "title": "CDSCO tells ethics committees to clear trial protocols in 30 days",
         "summary": "India's drug regulator asked registered ethics committees to review clinical trial and BA/BE protocols within 30 working days and to set up quality systems.",
@@ -129,36 +146,44 @@
         "date": "2026-12-22",
         "added": "2026-12-24",
         "url": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports"
-      },
-      {
-        "title": "AstraZeneca gets CDSCO nod for Datverzo in triple-negative breast cancer",
-        "summary": "AstraZeneca Pharma India received approval to import and sell datopotamab deruxtecan for some patients with advanced triple-negative breast cancer.",
-        "source": "BioSpectrum India",
-        "date": "2026-12-07",
-        "added": "2026-12-24",
-        "url": "https://www.biospectrumindia.com/news/16/28960/astrazeneca-pharma-india-receives-cdsco-approval-for-datopotamab-deruxtecan.html"
-      },
-      {
-        "title": "FDA grants accelerated approval to a new BCMA CAR-T for myeloma",
-        "summary": "Gilead/Kite's anito-cel (Zenddmya) is cleared for relapsed or refractory multiple myeloma, with a confirmatory trial still required.",
-        "source": "PharmExec",
-        "date": "2026-12-21",
-        "added": "2026-12-23",
-        "url": "https://www.pharmexec.com/view/roundup-fda-approves-entyvio-zenddmya"
-      },
-      {
-        "title": "CDSCO asks pharmacies to display narcotics helpline 1933",
-        "summary": "India's drug regulator advised chemists to put up bilingual notices on the helpline to curb drug abuse and diversion of medicines.",
-        "source": "Medical Dialogues",
-        "date": "2026-12-14",
-        "added": "2026-12-23",
-        "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-nationwide-display-of-national-narcotics-helpline-1933-at-pharmacies-185470"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "title": "Supreme Court reaches its full sanctioned strength of 38 judges",
+        "summary": "CJI Surya Kant swore in Justices Ashwani Kumar Mishra and K.M. Nataraj; Parliament raised the strength from 34 to 38 earlier in 2026.",
+        "source": "Bar & Bench",
+        "date": "2026-12-22",
+        "url": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Wildlife board releases ten-year National Action Plan for the gharial",
+        "summary": "The 93rd Standing Committee of the NBWL reviewed 52 projects near protected areas and released the Gharial Action Plan 2026–2036.",
+        "source": "All India Radio News",
+        "date": "2026-12-22",
+        "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "RBI Bulletin: strong growth, but inflation is becoming broad-based",
+        "summary": "The December Bulletin notes 7.9% GDP growth in Q2 FY27 and a wider current account deficit, while warning that price pressures are entrenched.",
+        "source": "Zee Business",
+        "date": "2026-12-24",
+        "url": "https://www.zeebiz.com/market-news/news-rbi-december-2026-bulletin-growth-momentum-continues-but-inflation-risks-rise-key-takeaways-407679",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "DRDO completes deep-dive trials of an indigenous underwater drone",
+        "summary": "NSTL's High Endurance Autonomous Underwater Vehicle showed autonomous navigation and home-grown sonar during three days of trials in the Arabian Sea.",
+        "source": "ANI",
+        "date": "2026-12-25",
+        "url": "https://www.aninews.in/news/national/general-news/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle20261225140535/",
+        "added": "2026-12-25"
+      },
       {
         "title": "Gauhati HC quashes Foreigners Tribunal order over manufactured evidence",
         "summary": "The High Court set aside an opinion declaring an Assam woman a foreigner, finding the tribunal recorded false statements, and sent the case back for a fresh hearing.",
@@ -174,43 +199,36 @@
         "date": "2026-12-22",
         "added": "2026-12-24",
         "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/"
-      },
-      {
-        "title": "PM launches Charan Singh's 125th birth anniversary celebrations",
-        "summary": "On Kisan Diwas at Hapur, the Prime Minister began the celebrations and assured farmers of steady supplies of fertilisers and essentials despite the Gulf conflict.",
-        "source": "News On AIR",
-        "date": "2026-12-23",
-        "added": "2026-12-24",
-        "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
-      },
-      {
-        "title": "Foundation ceremony set for India's first Telecom Manufacturing Zone",
-        "summary": "The bhoomi poojan for the Gwalior zone, backed by ₹493 crore of central support for Phase-I, was scheduled for 24 December.",
-        "source": "Indian Masterminds",
-        "added": "2026-12-24",
-        "url": "https://indianmasterminds.com/news/gwalior-telecom-manufacturing-zone-bhoomipujan-2026-256685/"
-      },
-      {
-        "title": "₹92.5 crore siphoned from Bank of Maharashtra in cyber fraud",
-        "summary": "Hackers made 1,113 unauthorised transfers from two institutional accounts; police say most of the money has been restored.",
-        "source": "All India Radio",
-        "date": "2026-12-20",
-        "added": "2026-12-23",
-        "url": "https://newsonair.gov.in/over-%e2%82%b992-5-crore-siphoned-off-from-bank-of-maharashtra-accounts-in-major-cyber-fraud-involving-57-banks/"
-      },
-      {
-        "title": "IAF sets formal induction of indigenous HTT-40 'Ankur' trainer",
-        "summary": "The HAL-built basic trainer was scheduled for induction at Air Force Station Tambaram on December 22, under a 70-aircraft contract.",
-        "source": "All India Radio",
-        "date": "2026-12-20",
-        "added": "2026-12-23",
-        "url": "https://newsonair.gov.in/iaf-to-induct-indigenous-htt-40-basic-trainer-aircraft-ankur-in-chennai/"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "title": "France brings its 2027 presidential election forward by a week",
+        "summary": "The first round moves to April 11 and the runoff to April 25, so the second round no longer falls the day after the May 1 holiday.",
+        "source": "The Local France",
+        "date": "2026-12-23",
+        "url": "https://thelocal.fr/20261223/france-to-move-dates-of-2027-presidential-election",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Nigerian appeals court upholds voiding of Atiku Abubakar's nomination",
+        "summary": "The ruling deepens doubt over the opposition candidate weeks before the January 2027 vote; his camp says he remains on the ballot and can still appeal.",
+        "source": "Africanews",
+        "date": "2026-12-23",
+        "url": "https://www.africanews.com/2026/12/23/nigeria-court-upholds-bar-on-opposition-presidential-hopeful-atiku-abubakar/",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Iran shuts government offices for a third time in two weeks to save energy",
+        "summary": "Fuel shortages at power plants, war damage and the US naval blockade have forced rolling blackouts that officials say may last until March.",
+        "source": "The National",
+        "date": "2026-12-21",
+        "url": "https://thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain",
+        "added": "2026-12-25"
+      },
       {
         "title": "Israel's new government weighs four-month deadline for Hamas to disarm",
         "summary": "Reports say PM Gadi Eisenkot's government is considering a four-month window for Hamas to give up weapons, with renewed military action if it refuses.",
@@ -232,36 +250,26 @@
         "source": "Kyiv Independent",
         "added": "2026-12-24",
         "url": "https://kyivindependent.com/zelensky-holds-first-talk-with-israels-new-pm-invites-him-to-ukraine/"
-      },
-      {
-        "title": "Indo-German Summit in Gurugram looks to the India–EU trade deal",
-        "summary": "Speakers focused on how the India–EU FTA could open doors in education, healthcare, skills and investment, including job pathways in Germany.",
-        "source": "Devdiscourse (ANI)",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://www.devdiscourse.com/article/international/4024694-indo-german-summit-2026-india-europe-fta-opens-new-doors-for-education-healthcare-and-investment"
-      },
-      {
-        "title": "Trump and Israel's new PM Gadi Eisenkot hold first talks in Florida",
-        "summary": "The Mar-a-Lago meeting on December 22 was set to cover Iran, Gaza, Syria and Lebanon after Eisenkot succeeded Netanyahu.",
-        "source": "Al Jazeera",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
-      },
-      {
-        "title": "EU to send Ukraine €9.85 billion before the end of 2026",
-        "summary": "Zelensky said most of the money will go to defence, drawn from the EU's €90 billion loan agreed earlier in the year.",
-        "source": "Kyiv Independent",
-        "date": "2026-12-20",
-        "added": "2026-12-23",
-        "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "items": [
+      {
+        "title": "Single prefrontal neurons track the best achievable outcome in hard choices",
+        "summary": "Pitt researchers recorded monkeys solving a 'knapsack' puzzle and found neurons that track the best possible result and flag when it improves.",
+        "source": "EurekAlert! (University of Pittsburgh)",
+        "url": "https://www.eurekalert.org/news-releases/1154501",
+        "added": "2026-12-25"
+      },
+      {
+        "title": "Whole-brain blueprint maps more than 25,000 individual mouse neurons",
+        "summary": "A Nature study traces the shapes and long-range wiring of over 25,000 single neurons across the adult mouse brain, a major resource for circuit research.",
+        "source": "Neuroscience News",
+        "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
+        "added": "2026-12-25"
+      },
       {
         "title": "MIT study may explain how adult brains learn new things quickly",
         "summary": "MIT scientists report a rapid form of synaptic plasticity in the adult neocortex, published in Nature, that could underlie fast learning in adults.",
@@ -285,30 +293,6 @@
         "date": "2026-12-21",
         "added": "2026-12-24",
         "url": "https://sciencedaily.com/releases/2026/12/261221073127.htm"
-      },
-      {
-        "title": "The brain tracks how uncertain its own hearing is, MIT study finds",
-        "summary": "Researchers show the brain estimates the reliability of its perceptions when sounds are hard to make out (Nature Human Behaviour).",
-        "source": "MIT News",
-        "date": "2026-12-21",
-        "added": "2026-12-23",
-        "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
-      },
-      {
-        "title": "Prefrontal cortex uses compressed 'summaries' for executive control",
-        "summary": "Picower Institute work suggests the brain stores many items in a highly compressed form, which may help it regulate its own activity.",
-        "source": "News-Medical",
-        "date": "2026-12-22",
-        "added": "2026-12-23",
-        "url": "https://news-medical.net/news/20261222/Study-reveals-how-the-brain-simplifies-information-for-executive-control.aspx"
-      },
-      {
-        "title": "Frequent 'what if' thoughts linked to more severe PTSD symptoms",
-        "summary": "In survivors of sexual assault, vivid counterfactual thinking was tied to symptom severity, though not to the pace of recovery.",
-        "source": "PsyPost",
-        "date": "2026-12-19",
-        "added": "2026-12-23",
-        "url": "https://www.psypost.org/vivid-what-if-thoughts-may-contribute-to-posttraumatic-stress-reactions-study-finds/"
       }
     ]
   }
