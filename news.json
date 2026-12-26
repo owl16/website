@@ -1,7 +1,31 @@
 {
   "philosophy": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "title": "Cheryl Misak wins SSHRC Gold Medal for work on pragmatism",
+        "summary": "The Toronto philosopher gets Canada's top social-science research honour (CA$100,000) for reviving pragmatism and for her work on patient experience in critical care.",
+        "source": "Daily Nous",
+        "date": "2026-12-02",
+        "added": "2026-12-26",
+        "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"
+      },
+      {
+        "title": "Sloan grant of $580,000 keeps a philosophy-of-AI summer school going",
+        "summary": "Katie Creel and John Basl get continued funding for a residential programme that trains PhD students in AI ethics and the philosophy of science of AI.",
+        "source": "Daily Nous",
+        "date": "2026-12-03",
+        "added": "2026-12-26",
+        "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/"
+      },
+      {
+        "title": "Nussbaum wins the Kluge Prize; Edgar Morin dies at 104",
+        "summary": "Philosophy Now's latest news roundup: Martha Nussbaum, known for the capabilities approach, wins the Kluge Prize, and the French thinker Edgar Morin dies.",
+        "source": "Philosophy Now",
+        "date": "",
+        "added": "2026-12-26",
+        "url": "https://philosophynow.org/issues/176/News_October_November_2026"
+      },
       {
         "title": "Sidgwick's 'The Methods of Ethics' is being retold as rhyming verse",
         "summary": "Daily Nous highlights Aaron Garrett's project to recast Henry Sidgwick's classic 1874 treatise on egoism, intuitionism and utilitarianism as a poem.",
@@ -17,36 +41,36 @@
         "date": "2026-12-21",
         "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update",
         "added": "2026-12-25"
-      },
-      {
-        "title": "Jason Stanley reflects on his career and the state of philosophy",
-        "summary": "In an interview for the 'What Is It Like to Be a Philosopher?' series, Toronto's Jason Stanley discusses his education, his work and where the discipline is heading.",
-        "source": "Daily Nous",
-        "date": "2026-12-21",
-        "added": "2026-12-24",
-        "url": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/"
-      },
-      {
-        "title": "APA announces its Fall 2026 prizes and fellowships",
-        "summary": "The American Philosophical Association named winners of its autumn prizes, including the Baumgardt Memorial Fellowship and the John Dewey Lectures.",
-        "source": "Daily Nous",
-        "date": "2026-12-17",
-        "added": "2026-12-24",
-        "url": "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/"
-      },
-      {
-        "title": "Will AI change the demand for university teachers?",
-        "summary": "A piece on whether AI tools will reduce the need for professors, prompted by a Rutgers dispute over whether courses must be taught by humans.",
-        "source": "Daily Nous",
-        "date": "2026-12-15",
-        "added": "2026-12-24",
-        "url": "https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "title": "Iron complex ball-milled with graphite makes ammonia under milder conditions",
+        "summary": "TU Darmstadt and Mainz chemists report that iron is the only active site, that oxygen from air activates it, and that graphite is essential (Materials Horizons).",
+        "source": "chemeurope.com",
+        "date": "2026-12-22",
+        "added": "2026-12-26",
+        "url": "https://www.chemeurope.com/en/news/1190625/gentle-ammonia-synthesis-air-and-electricity-activate-iron.html"
+      },
+      {
+        "title": "Ohio State catalyst system widens the scope of cross-coupling reactions",
+        "summary": "Chemists describe a method that joins an unusually broad range of molecular partners, which could make complex molecules for drugs and materials easier to build.",
+        "source": "Ohio State News",
+        "date": "2026-12-08",
+        "added": "2026-12-26",
+        "url": "https://news.osu.edu/a-simple-method-to-enable-more-complex-chemistry/"
+      },
+      {
+        "title": "Readers pick 2026's top chemistry discoveries",
+        "summary": "Chemistry World's year-end list includes a uranium complex with ten bonds shared across three metal atoms and a new diamond-like form of carbon.",
+        "source": "Chemistry World",
+        "date": "",
+        "added": "2026-12-26",
+        "url": "https://www.chemistryworld.com/news/what-were-your-top-chemical-discoveries-of-2026/4024575.article"
+      },
       {
         "title": "RIKEN turns CO2 from ordinary air into a plastic that stiffens on impact",
         "summary": "A room-temperature mix captures dilute CO2 and forms a recyclable supramolecular plastic stable to about 140 °C; recycling can lock the carbon away as calcium carbonate.",
@@ -70,35 +94,36 @@
         "date": "2026-12-15",
         "url": "https://www.ou.edu/news/articles/2026/december/ou-researchers-reshape-understanding-of-widely-used-chemical-catalyst",
         "added": "2026-12-25"
-      },
-      {
-        "title": "One extra electron makes a copper framework a water-stable catalyst",
-        "summary": "A DGIST team added a single electron to some copper ions in a metal-organic framework, making the porous material stable and reusable as a catalyst even in water.",
-        "source": "Phys.org",
-        "added": "2026-12-24",
-        "url": "https://phys.org/news/2026-12-adding-electron-copper-ions-versatile.html"
-      },
-      {
-        "title": "Aluminium catalyst builds long chains in recyclable sulfur plastics",
-        "summary": "Researchers led by Prof. Plajer report an aluminium catalyst that grows unusually long polymer chains in sulfur-containing, recyclable plastics (Angewandte Chemie).",
-        "source": "Phys.org",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html"
-      },
-      {
-        "title": "64-alloy platinum library screened for selective hydrogenation",
-        "summary": "A JACS study built a library of 64 platinum-based multi-element alloys to find catalysts that hydrogenate one chemical group while leaving others intact.",
-        "source": "PubMed / JACS",
-        "date": "2026-12-23",
-        "added": "2026-12-24",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43228753"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "title": "FDA approves oral GLP-1 pill Foundayo for type 2 diabetes",
+        "summary": "Lilly's orforglipron, approved for weight management in April, is now cleared to improve blood-sugar control in adults with type 2 diabetes, alongside diet and exercise.",
+        "source": "Healio",
+        "date": "2026-12-11",
+        "added": "2026-12-26",
+        "url": "https://www.healio.com/news/endocrinology/20261211/foundayo-approved-for-treatment-of-type-2-diabetes"
+      },
+      {
+        "title": "FDA extends relacorilant review for hypercortisolism to March 2027",
+        "summary": "Corcept says the FDA added 90 days to its review of the resubmitted application, setting a new target date of 17 March 2027 while label talks continue.",
+        "source": "HCPLive",
+        "date": "2026-12-11",
+        "added": "2026-12-26",
+        "url": "https://hcplive.com/view/fda-extends-relacorilant-review-for-hypercortisolism-to-march-2027"
+      },
+      {
+        "title": "CDSCO and states have run risk-based inspections at over 1,400 drug units",
+        "summary": "A government backgrounder says risk-based inspections since December 2022 have covered more than 1,400 manufacturing premises as of 30 November 2026.",
+        "source": "PIB",
+        "date": "2026-12-15",
+        "added": "2026-12-26",
+        "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349673"
+      },
       {
         "title": "FDA approves lorundrostat, a second aldosterone synthase inhibitor for hypertension",
         "summary": "Mineralys's Lohypto is cleared as add-on therapy for adults whose blood pressure stays uncontrolled on other drugs; US launch is expected in early 2027.",
@@ -122,36 +147,44 @@
         "date": "2026-12-17",
         "url": "https://biospectrumasia.com/news/25/28820/217-medicines-approved-in-china-since-2023-have-no-approval-record-in-india-study.html",
         "added": "2026-12-25"
-      },
-      {
-        "title": "CDSCO tells ethics committees to clear trial protocols in 30 days",
-        "summary": "India's drug regulator asked registered ethics committees to review clinical trial and BA/BE protocols within 30 working days and to set up quality systems.",
-        "source": "Medical Dialogues",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols-185906"
-      },
-      {
-        "title": "Rare disease policy widened from 63 to 68 conditions",
-        "summary": "The Health Ministry added five conditions to the National Policy for Rare Diseases, 2021; eligible patients can get up to ₹50 lakh for treatment at Centres of Excellence.",
-        "source": "Digital Health News",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://www.digitalhealthnews.com/centre-adds-five-rare-diseases-to-national-policy-extends-financial-aid-of-up-to-inr-50-lakh"
-      },
-      {
-        "title": "Study reports deaths from infectious diseases are falling",
-        "summary": "STAT's health roundup highlights new research finding that deaths caused by infectious diseases continue to decline.",
-        "source": "STAT",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "title": "Lok Sabha passes three GST amendment bills; officers lose arrest powers",
+        "summary": "The CGST, IGST and UTGST amendment bills remove arrest powers of tax officers and raise the prosecution threshold to Rs 5 crore. They go to the Rajya Sabha next.",
+        "source": "Deccan Herald",
+        "date": "2026-12-24",
+        "added": "2026-12-26",
+        "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"
+      },
+      {
+        "title": "Rajya Sabha passes anti-doping amendment aimed at organised doping",
+        "summary": "The bill adds criminal penalties for organised and commercial doping, with tougher punishment where minors are involved, to align with the revised WADA Code.",
+        "source": "News on AIR",
+        "date": "2026-12-23",
+        "added": "2026-12-26",
+        "url": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/"
+      },
+      {
+        "title": "Gaganyaan's first uncrewed flight moves to 2027; crewed flight in 2028",
+        "summary": "The government told Parliament the G1 mission slips to early 2027 for more safety validation, with India's first crewed flight now aimed at 2028.",
+        "source": "ThePrint",
+        "date": "2026-12-23",
+        "added": "2026-12-26",
+        "url": "https://theprint.in/science/gaganyaan-isro-first-crewed-flight-likely-2028/3135143/"
+      },
+      {
+        "title": "Two Iron Age skeletons found at Malayadipatti in Tenkasi, Tamil Nadu",
+        "summary": "The state archaeology department found two flexed burials about 170 cm deep at a site that has yielded thousands of artefacts. DNA and dating tests are under way.",
+        "source": "Deccan Herald",
+        "date": "2026-12-20",
+        "added": "2026-12-26",
+        "url": "https://deccanherald.com/india/tamil-nadu/two-human-skeletons-estimated-to-be-3000-years-old-found-during-dig-in-tamil-nadus-tenkasi-4262351"
+      },
       {
         "title": "Supreme Court reaches its full sanctioned strength of 38 judges",
         "summary": "CJI Surya Kant swore in Justices Ashwani Kumar Mishra and K.M. Nataraj; Parliament raised the strength from 34 to 38 earlier in 2026.",
@@ -167,44 +200,44 @@
         "date": "2026-12-22",
         "url": "https://newsonair.gov.in/environment-minister-bhupender-yadav-chairs-93rd-meeting-of-standing-committee-of-national-board-for-wildlife/",
         "added": "2026-12-25"
-      },
-      {
-        "title": "RBI Bulletin: strong growth, but inflation is becoming broad-based",
-        "summary": "The December Bulletin notes 7.9% GDP growth in Q2 FY27 and a wider current account deficit, while warning that price pressures are entrenched.",
-        "source": "Zee Business",
-        "date": "2026-12-24",
-        "url": "https://www.zeebiz.com/market-news/news-rbi-december-2026-bulletin-growth-momentum-continues-but-inflation-risks-rise-key-takeaways-407679",
-        "added": "2026-12-25"
-      },
-      {
-        "title": "DRDO completes deep-dive trials of an indigenous underwater drone",
-        "summary": "NSTL's High Endurance Autonomous Underwater Vehicle showed autonomous navigation and home-grown sonar during three days of trials in the Arabian Sea.",
-        "source": "ANI",
-        "date": "2026-12-25",
-        "url": "https://www.aninews.in/news/national/general-news/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicle20261225140535/",
-        "added": "2026-12-25"
-      },
-      {
-        "title": "Gauhati HC quashes Foreigners Tribunal order over manufactured evidence",
-        "summary": "The High Court set aside an opinion declaring an Assam woman a foreigner, finding the tribunal recorded false statements, and sent the case back for a fresh hearing.",
-        "source": "LiveLaw",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-pulls-up-foreigners-tribunal-for-manufacturing-evidence-to-declare-woman-foreigner-563573"
-      },
-      {
-        "title": "SEBI eases FPI disclosures and halves SME IPO minimum application",
-        "summary": "SEBI's board withdrew the 2023 extra-disclosure rules for some foreign investors and cut the minimum SME IPO application from ₹2 lakh to ₹1 lakh.",
-        "source": "News On AIR",
-        "date": "2026-12-22",
-        "added": "2026-12-24",
-        "url": "https://newsonair.gov.in/sebi-approves-series-of-regulatory-reforms-aimed-at-improving-market-access/"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "title": "UN appoints Catherine Pollard as its first woman caretaker chief",
+        "summary": "With the Security Council deadlocked on a successor to Guterres, the General Assembly named the Guyanese official interim Secretary-General for January–February 2027.",
+        "source": "Al Jazeera",
+        "date": "2026-12-23",
+        "added": "2026-12-26",
+        "url": "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+      },
+      {
+        "title": "Russia sets a 24–26 December pause in Ukraine fighting; talks after New Year",
+        "summary": "Moscow announced a short holiday pause, reportedly at US request, plus New Year and Orthodox Christmas pauses, and said trilateral talks could resume in January.",
+        "source": "Al Jazeera",
+        "date": "2026-12-14",
+        "added": "2026-12-26",
+        "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+      },
+      {
+        "title": "Venezuelan opposition negotiator expects a presidential vote in late 2027",
+        "summary": "Dinorah Figuera links the timeline to a new Supreme Court and electoral council; the interim government has not set any election date.",
+        "source": "Rio Times",
+        "date": "2026-12-24",
+        "added": "2026-12-26",
+        "url": "https://www.riotimesonline.com/venezuela-figuera-new-supreme-court-january-vote-late-2027/"
+      },
+      {
+        "title": "AfD forms Germany's first far-right state government since WWII",
+        "summary": "Ulrich Siegmund was elected premier of Saxony-Anhalt on a second ballot, ending the mainstream parties' refusal to let the AfD govern a state.",
+        "source": "Axios",
+        "date": "2026-12-08",
+        "added": "2026-12-26",
+        "url": "https://axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era"
+      },
       {
         "title": "France brings its 2027 presidential election forward by a week",
         "summary": "The first round moves to April 11 and the runoff to April 25, so the second round no longer falls the day after the May 1 holiday.",
@@ -220,42 +253,36 @@
         "date": "2026-12-23",
         "url": "https://www.africanews.com/2026/12/23/nigeria-court-upholds-bar-on-opposition-presidential-hopeful-atiku-abubakar/",
         "added": "2026-12-25"
-      },
-      {
-        "title": "Iran shuts government offices for a third time in two weeks to save energy",
-        "summary": "Fuel shortages at power plants, war damage and the US naval blockade have forced rolling blackouts that officials say may last until March.",
-        "source": "The National",
-        "date": "2026-12-21",
-        "url": "https://thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain",
-        "added": "2026-12-25"
-      },
-      {
-        "title": "Israel's new government weighs four-month deadline for Hamas to disarm",
-        "summary": "Reports say PM Gadi Eisenkot's government is considering a four-month window for Hamas to give up weapons, with renewed military action if it refuses.",
-        "source": "Al Jazeera",
-        "date": "2026-12-20",
-        "added": "2026-12-24",
-        "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
-      },
-      {
-        "title": "Russia confirms ceasefire over Christmas and New Year",
-        "summary": "Moscow's defence ministry confirmed holiday ceasefires in the war with Ukraine; earlier truces have repeatedly broken down on the front lines.",
-        "source": "Kyiv Independent (via Yahoo News)",
-        "added": "2026-12-24",
-        "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-russia-confirms-185411633.html"
-      },
-      {
-        "title": "Zelensky holds first call with Israeli PM Eisenkot",
-        "summary": "Ukraine's president described a good first conversation with Israel's new prime minister and invited him to visit Ukraine.",
-        "source": "Kyiv Independent",
-        "added": "2026-12-24",
-        "url": "https://kyivindependent.com/zelensky-holds-first-talk-with-israels-new-pm-invites-him-to-ukraine/"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "title": "Expectations may make psychedelic therapy trials look better than they are",
+        "summary": "A Stanford survey of 988 people found strong hopes about psilocybin for chronic pain, raising concern that expectancy bias may inflate trial results.",
+        "source": "PsyPost",
+        "date": "2026-12-16",
+        "added": "2026-12-26",
+        "url": "https://www.psypost.org/a-hidden-bias-could-be-making-psychedelic-therapies-look-more-effective-than-they-are-stanford-study-suggests/"
+      },
+      {
+        "title": "Why the same touch can feel different a few seconds apart",
+        "summary": "Researchers in Trieste traced how groups of neurons combine current input with recent sensory history, which shifts what we perceive.",
+        "source": "PsyPost",
+        "date": "2026-12-02",
+        "added": "2026-12-26",
+        "url": "https://www.psypost.org/two-identical-sensations-can-feel-different-seconds-apart-and-neuroscientists-found-a-clue-to-why/"
+      },
+      {
+        "title": "A 1629 shipwreck mutiny read as an early case of corporate psychopathy",
+        "summary": "A historical case study of the Batavia wreck looks at how one manipulative leader exploited a crisis, and what that says about toxic leadership.",
+        "source": "PsyPost",
+        "date": "2026-12-05",
+        "added": "2026-12-26",
+        "url": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/"
+      },
       {
         "title": "Single prefrontal neurons track the best achievable outcome in hard choices",
         "summary": "Pitt researchers recorded monkeys solving a 'knapsack' puzzle and found neurons that track the best possible result and flag when it improves.",
@@ -269,30 +296,6 @@
         "source": "Neuroscience News",
         "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
         "added": "2026-12-25"
-      },
-      {
-        "title": "MIT study may explain how adult brains learn new things quickly",
-        "summary": "MIT scientists report a rapid form of synaptic plasticity in the adult neocortex, published in Nature, that could underlie fast learning in adults.",
-        "source": "MIT News",
-        "date": "2026-12-23",
-        "added": "2026-12-24",
-        "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
-      },
-      {
-        "title": "Depression appears to speed up brain ageing",
-        "summary": "An imaging study of nearly 1,300 people across 11 sites links depression to signs of accelerated brain ageing.",
-        "source": "U.S. News / HealthDay",
-        "date": "2026-12-21",
-        "added": "2026-12-24",
-        "url": "https://www.usnews.com/news/health-news/articles/2026-12-21/depression-appears-to-speed-up-brain-aging-study-finds"
-      },
-      {
-        "title": "Boosting one protein helps the brain clear Alzheimer's plaques",
-        "summary": "Researchers report that raising levels of a single protein helped the brain's own cells clear amyloid plaques linked to Alzheimer's disease.",
-        "source": "ScienceDaily",
-        "date": "2026-12-21",
-        "added": "2026-12-24",
-        "url": "https://sciencedaily.com/releases/2026/12/261221073127.htm"
       }
     ]
   }

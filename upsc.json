@@ -1,6 +1,344 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-26",
+      "papers": {
+        "gs1": {
+          "label": "GS I",
+          "area": "History · Iron Age & heritage",
+          "topic": "Malayadipatti burials and the Iron Age of Tamil Nadu",
+          "why": "Tamil Nadu's archaeology department has found two flexed human burials about 170 cm deep at Malayadipatti in Tenkasi district, at a site that has yielded thousands of artefacts. Together with Keeladi, Adichanallur and Sivagalai, such digs are changing how we date South India's Iron Age and early urban life, a favourite UPSC theme.",
+          "news": [
+            {
+              "title": "Two human skeletons estimated to be 3,000 years old found during dig in Tamil Nadu's Tenkasi",
+              "source": "Deccan Herald",
+              "date": "2026-12-20",
+              "url": "https://deccanherald.com/india/tamil-nadu/two-human-skeletons-estimated-to-be-3000-years-old-found-during-dig-in-tamil-nadus-tenkasi-4262351"
+            },
+            {
+              "title": "Explained: what two 3,000-year-old skeletons found in Tamil Nadu tell us",
+              "source": "Open",
+              "date": "2026-12-21",
+              "url": "https://openthemagazine.com/india/explained-buried-with-knees-folded-what-two-3000-year-old-skeletons-found-in-tamil-nadu-tell-us-about-ancient-life"
+            }
+          ],
+          "points": [
+            "The South Indian Iron Age is marked by iron tools, black-and-red ware (BRW) pottery and varied burials: urns, pit burials, cists and stone circles (megaliths).",
+            "Malayadipatti: two skeletons laid on their sides with knees bent, plus reported finds of gold and copper objects, beads, terracotta, iron implements and BRW; DNA tests (with Madurai Kamaraj University) and scientific dating are pending.",
+            "Adichanallur (Thoothukudi) is a large urn-burial site; Keeladi (Sivaganga) shows an early urban settlement with brick structures and Tamil-Brahmi graffiti.",
+            "In 2025 the Tamil Nadu government released dates suggesting iron use at Sivagalai far earlier than previously thought; such claims need wide peer review before being accepted.",
+            "Tamil-Brahmi inscriptions on pottery point to early literacy and link archaeology with Sangam literature.",
+            "Issues: scientific dating, ASI–state coordination, site protection under the AMASR Act and state laws, and avoiding identity politics in reading the past."
+          ],
+          "facts": [
+            "Black-and-red ware gets its colours from inverted firing: the inside and rim fire black, the outside red.",
+            "Adichanallur is in Thoothukudi district and Keeladi is in Sivaganga district of Tamil Nadu."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "Recent excavations in Tamil Nadu are reshaping our understanding of the Iron Age in South India. Discuss.",
+              "hints": [
+                "Sites: Keeladi, Adichanallur, Sivagalai, Malayadipatti",
+                "Evidence: iron, BRW, burials, Tamil-Brahmi",
+                "Link to Sangam age and urbanisation",
+                "Need for scientific dating and peer review"
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Megalithic and Iron Age burial practices offer a window into ancient social life in peninsular India. Elaborate.",
+              "hints": [
+                "Types of burials and grave goods",
+                "What they reveal: beliefs, status, trade, technology",
+                "Regional variety from Vidarbha to Tamil Nadu",
+                "Limits of the evidence"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Black-and-red ware pottery, often found at Iron Age burial sites of South India, is characterised by: (a) painted grey designs (b) a black interior and rim with a red exterior (c) glazed blue surfaces (d) stamped Roman motifs",
+              "hints": [
+                "Answer: (b). Inverted firing makes the inner side and rim black and the outer side red."
+              ]
+            }
+          ],
+          "keywords": [
+            "Malayadipatti",
+            "Iron Age",
+            "Black-and-red ware",
+            "Tamil-Brahmi",
+            "Keeladi",
+            "Adichanallur"
+          ]
+        },
+        "gs2": {
+          "label": "GS II",
+          "area": "Polity & governance · Tax federalism",
+          "topic": "GST amendment bills: decriminalisation, the Money Bill route and the GST Council",
+          "why": "On 24 December the Lok Sabha passed three bills amending the Central, Integrated and Union Territory GST laws to remove officers' arrest powers and raise the prosecution threshold to Rs 5 crore. They carry out GST Council recommendations and raise questions on trust-based governance, Money Bills and cooperative federalism.",
+          "news": [
+            {
+              "title": "Lok Sabha passes three GST amendment bills to scrap arrest powers of tax officers",
+              "source": "Deccan Herald",
+              "date": "2026-12-24",
+              "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"
+            },
+            {
+              "title": "Lok Sabha passes three GST amendment bills: what changes for taxpayers",
+              "source": "Tax Concept",
+              "date": "2026-12-24",
+              "url": "https://taxconcept.net/gst/lok-sabha-passes-three-gst-amendment-bills-december-24-2026-taxpayer-relief/"
+            }
+          ],
+          "points": [
+            "Main changes reported: no arrest power for tax officers, prosecution only above Rs 5 crore, simpler compliance and refunds; most provisions proposed from 1 April 2027.",
+            "Reported as Money Bills: the Rajya Sabha can only make recommendations within 14 days (Article 109); states must amend their own SGST Acts separately.",
+            "Article 279A (101st Amendment, 2016) created the GST Council with the Union and all states; in Mohit Minerals (2022) the Supreme Court said its recommendations are persuasive, not binding.",
+            "Fits the shift to trust-based regulation: the Jan Vishwas Act, 2023 decriminalised minor offences in dozens of central laws, and a second Jan Vishwas bill followed.",
+            "In Radhika Agarwal (2025) the Supreme Court held that arrests under GST and customs laws must follow safeguards like those under criminal procedure.",
+            "Concerns: weaker deterrence for fake invoicing and input-tax-credit fraud; answers lie in data analytics, e-invoicing and quick civil recovery."
+          ],
+          "facts": [
+            "Article 279A, inserted by the 101st Constitutional Amendment Act, 2016, provides for the GST Council chaired by the Union Finance Minister.",
+            "Under Article 109 the Rajya Sabha must return a Money Bill within 14 days, or it is deemed passed by both Houses."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "Decriminalisation of minor economic offences is essential for ease of doing business, but must not weaken deterrence against tax fraud. Discuss with reference to recent GST amendments.",
+              "hints": [
+                "Trust-based governance and Jan Vishwas",
+                "Removal of arrest powers, Rs 5 crore threshold",
+                "Risk: fake invoices, ITC fraud",
+                "Balance: tech-based enforcement, civil penalties"
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Examine the role of the GST Council as an instrument of cooperative federalism. Has it lived up to that promise?",
+              "hints": [
+                "Article 279A, voting weights",
+                "Mohit Minerals (2022)",
+                "Compensation disputes, consensus culture",
+                "Suggestions: dispute mechanism, more state voice"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Consider the following about a Money Bill: 1. It can be introduced only in the Lok Sabha. 2. The Rajya Sabha can reject it. 3. The President can return it for reconsideration. Which is/are correct? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) 1, 2 and 3",
+              "hints": [
+                "Answer: (a). The Rajya Sabha can only recommend changes, and the President cannot return a Money Bill."
+              ]
+            }
+          ],
+          "keywords": [
+            "GST Council",
+            "Article 279A",
+            "Money Bill",
+            "Decriminalisation",
+            "Jan Vishwas",
+            "Cooperative federalism"
+          ]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Internal security · Cyber crime",
+          "topic": "'Digital arrest' scams: organised cyber fraud and India's response",
+          "why": "An MHA status report to the Supreme Court says more than 21,900 'digital arrest' complaints involving over Rs 647 crore were filed between January and August 2026. Fraudsters pose as police or investigators on video calls to frighten victims, often elderly, into transferring money, and much of the network runs from Southeast Asia.",
+          "news": [
+            {
+              "title": "21,900 digital arrest complaints cost Indians Rs 647 crore in eight months, MHA tells Supreme Court",
+              "source": "The420.in",
+              "date": "",
+              "url": "https://the420.in/digital-arrest-fraud-supreme-court-mha-i4c/"
+            }
+          ],
+          "points": [
+            "There is no such thing as a 'digital arrest' in Indian law; police do not arrest or question people over video calls or demand money to settle cases.",
+            "Modus operandi: fake notices, spoofed numbers, impersonation of police, CBI or customs, and 'mule' bank accounts to move money quickly.",
+            "I4C (Indian Cyber Crime Coordination Centre, under MHA) analysis indicates a large share of these operations originate from Southeast Asian scam centres.",
+            "Response: helpline 1930 and cybercrime.gov.in, the Citizen Financial Cyber Fraud Reporting and Management System, Sanchar Saathi and Chakshu for reporting fraud calls, and blocking of SIMs and devices.",
+            "The Supreme Court asked the CBI to lead a pan-India probe in December 2025 and has pressed banks on due diligence for suspicious transactions.",
+            "Gaps: low awareness, slow fund freezing, cross-border jurisdiction, and trafficking of workers into scam compounds abroad."
+          ],
+          "facts": [
+            "1930 is the national helpline for reporting cyber financial fraud.",
+            "I4C was set up by the Ministry of Home Affairs to coordinate the fight against cyber crime across agencies and states."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "'Digital arrest' scams show how organised crime has adapted to the digital economy. Analyse the challenges and suggest a multi-pronged strategy.",
+              "hints": [
+                "Modus operandi and victims",
+                "Transnational links, mule accounts",
+                "Institutions: I4C, 1930, CFCFRMS, Sanchar Saathi",
+                "Banks' duty, awareness, international cooperation"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Discuss the role of banks and telecom companies in preventing cyber-enabled financial fraud.",
+              "hints": [
+                "Know-your-customer, mule account detection",
+                "Transaction cooling periods, alerts",
+                "SIM verification, spoof call blocking",
+                "Liability and customer protection"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "With reference to cyber fraud in India, the number '1930' refers to: (a) CERT-In incident code (b) national helpline for cyber financial fraud (c) TRAI do-not-disturb code (d) RBI ombudsman number",
+              "hints": [
+                "Answer: (b). 1930 is the helpline for reporting cyber financial fraud, run under I4C."
+              ]
+            }
+          ],
+          "keywords": [
+            "Digital arrest",
+            "I4C",
+            "1930 helpline",
+            "Mule accounts",
+            "Cyber fraud",
+            "Sanchar Saathi"
+          ]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics · Duty of care",
+          "topic": "A bank officer, a frightened customer and a 'digital arrest' call",
+          "why": "Digital arrest scams succeed because victims are scared and isolated, and the last line of defence is often a bank employee. This raises an ethical question: how far should an officer go to protect a customer who insists on making a transfer?",
+          "news": [
+            {
+              "title": "21,900 digital arrest complaints cost Indians Rs 647 crore in eight months, MHA tells Supreme Court",
+              "source": "The420.in",
+              "date": "",
+              "url": "https://the420.in/digital-arrest-fraud-supreme-court-mha-i4c/"
+            }
+          ],
+          "points": [
+            "Duty of care: officials and professionals owe more than rule-following to vulnerable people they serve.",
+            "Autonomy versus protection: respect the customer's right to use their money, but act when there are clear signs of coercion.",
+            "Empathy and calm communication break the fraudster's hold better than lectures.",
+            "Rule of law: follow bank procedures, alert the cyber cell (1930) and record the steps taken.",
+            "Courage: delaying a transaction may annoy the customer or a superior, but preventing harm is the right course.",
+            "Systems thinking: share the pattern with the branch and head office so others are protected."
+          ],
+          "facts": [
+            "Compassion and empathy towards the weaker sections are among the foundational values for civil services listed in UPSC's GS IV syllabus.",
+            "Gandhi's talisman asks us to recall the poorest and weakest person we have seen and ask whether our next step will help them."
+          ],
+          "questions": [
+            {
+              "type": "Case study · 250 words",
+              "q": "You are the manager of a bank branch in a small town. A 72-year-old retired teacher, visibly anxious, asks to break his fixed deposits and transfer Rs 38 lakh to an unknown account 'immediately'. He keeps checking his phone, says officers from a central agency are 'watching on video' and refuses to explain. Bank rules allow the transfer, and he becomes angry when questioned. What are the ethical issues, what options do you have, and what will you do?",
+              "hints": [
+                "Stakeholders: customer, family, bank, police, the fraudsters' other victims",
+                "Options: process as asked; refuse outright; delay politely, talk privately, call family and 1930",
+                "Chosen course: calm private conversation, explain that 'digital arrest' does not exist, place a lawful hold, report to the cyber cell",
+                "Values: duty of care, empathy, integrity, respect for autonomy, courage"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "“Empathy without action is just sentiment.” Explain with reference to public service delivery.",
+              "hints": [
+                "Meaning of empathy and compassion",
+                "Examples: helping the elderly, disabled, victims",
+                "Institutional empathy: grievance systems",
+                "Limits: fairness, rules"
+              ]
+            }
+          ],
+          "keywords": [
+            "Duty of care",
+            "Empathy",
+            "Autonomy",
+            "Vulnerable citizens",
+            "Moral courage"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "area": "Essay · themes of the week",
+          "topic": "Truth, trust, institutions and memory: essay themes from this week",
+          "why": "This week's news offers rich essay material: excavations recovering a buried past, a UN deadlock solved by a stop-gap leader, tax reform built on trust instead of fear, and philosophers honoured for defending truth as the goal of inquiry.",
+          "news": [
+            {
+              "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+              "source": "Al Jazeera",
+              "date": "2026-12-23",
+              "url": "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+            },
+            {
+              "title": "Misak wins SSHRC Gold Medal",
+              "source": "Daily Nous",
+              "date": "2026-12-02",
+              "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"
+            },
+            {
+              "title": "Lok Sabha passes three GST amendment bills to scrap arrest powers of tax officers",
+              "source": "Deccan Herald",
+              "date": "2026-12-24",
+              "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"
+            }
+          ],
+          "points": [
+            "Theme 1: “Truth is what survives honest inquiry” (pragmatism, science, journalism, administration).",
+            "Theme 2: “When consensus fails, institutions must still work” (UN deadlock, coalition politics, constitutional conventions).",
+            "Theme 3: “Fear is a poor instrument of governance” (decriminalisation, trust-based regulation, citizen dignity).",
+            "Theme 4: “The past is never dead; it lies buried, waiting to be read” (archaeology, identity, humility in history).",
+            "Outline method: open with an anecdote, define the idea, explore it across individual, social, political, economic and global levels, add counter-views, and end with a hopeful synthesis.",
+            "Use Indian examples (Keeladi, GST Council, RTI) alongside global ones (UN, scientific method)."
+          ],
+          "facts": [
+            "Tip: write a one-line thesis before you start and check every paragraph against it.",
+            "Tip: a counter-argument paragraph followed by a balanced reply shows maturity of thought."
+          ],
+          "questions": [
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Truth is not what we wish to believe, but what survives honest inquiry.",
+              "hints": [
+                "Science and the method of doubt",
+                "Post-truth politics and misinformation",
+                "Gandhi's experiments with truth",
+                "Administration: data, audits, RTI"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Fear may compel obedience, but only trust builds a nation.",
+              "hints": [
+                "Decriminalisation, Jan Vishwas, GST reforms",
+                "Policing and citizen trust",
+                "Trust in institutions and social capital",
+                "Limits: deterrence for serious crime"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Institutions are tested not when everyone agrees, but when no one does.",
+              "hints": [
+                "UN Secretary-General deadlock",
+                "Constitutional conventions and coalitions",
+                "Federal bargaining in the GST Council",
+                "Designing resilient institutions"
+              ]
+            }
+          ],
+          "keywords": [
+            "Truth",
+            "Trust",
+            "Institutions",
+            "Memory",
+            "Inquiry"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-25",
       "papers": {
@@ -357,361 +695,6 @@
             "circular economy",
             "intergenerational equity",
             "service"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "papers": {
-        "gs1": {
-          "label": "GS I",
-          "area": "Geography – climatology and the Himalaya",
-          "topic": "Chillai Kalan and western disturbances: how winter weather shapes the Himalaya",
-          "why": "Kashmir's 40-day harshest winter spell, Chillai Kalan, began on 21 December with western-disturbance snowfall that disrupted road and rail links and triggered an avalanche near Sonamarg. Winter precipitation decides the region's water supply, rabi crops and hazard risk, making it a strong geography topic.",
-          "news": [
-            {
-              "title": "Chillai Kalan returns home",
-              "source": "Greater Kashmir",
-              "date": "2026-12-21",
-              "url": "https://www.greaterkashmir.com/kashmir/chillai-kalan-returns-home-12931231"
-            },
-            {
-              "title": "Chillai Kalan snowfall, rain disrupt road and rail connectivity across Kashmir",
-              "source": "Greater Kashmir",
-              "date": "2026-12-22",
-              "url": "https://www.greaterkashmir.com/kashmir/chillai-kalan-snowfall-rain-disrupt-road-rail-connectivity-across-kashmir-12935422"
-            }
-          ],
-          "points": [
-            "Chillai Kalan is the 40-day peak of Kashmir's winter from 21 December to about the end of January; it is followed by Chillai Khurd (20 days) and Chillai Bachha (10 days).",
-            "Western disturbances are extratropical low-pressure systems that form over the Mediterranean region and travel east with the subtropical westerly jet stream.",
-            "In winter the westerly jet shifts south of the Himalaya, steering these systems into north-west India and bringing snow to the hills and rain to the plains.",
-            "Winter rain is vital for rabi wheat and mustard; Himalayan snowpack feeds the Jhelum, Indus and other rivers through spring and summer melt.",
-            "Recent winters with poor snowfall raise worries about water shortages, forest fires, hydropower output and faster glacier loss.",
-            "Hazards: avalanches, road closures, cold waves and fog; agencies such as the IMD and the DRDO's avalanche-forecasting establishment issue warnings."
-          ],
-          "facts": [
-            "Western disturbances originate over the Mediterranean region and are carried eastward by the subtropical westerly jet stream.",
-            "Chillai Kalan (40 days) is followed by Chillai Khurd (20 days) and Chillai Bachha (10 days) in Kashmir's traditional winter calendar."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "What are western disturbances? Explain their role in India's winter weather and discuss the implications of changes in their behaviour.",
-              "hints": [
-                "Origin over the Mediterranean; movement with the subtropical westerly jet",
-                "Benefits: rabi crops, snowpack, river flows",
-                "Hazards: avalanches, cold waves, fog, extreme rain",
-                "Climate change: fewer or erratic systems, water stress, need for better forecasting"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Western disturbances that bring winter rain and snow to north-west India originate over which region? (a) Bay of Bengal (b) Mediterranean region (c) Arabian Sea (d) South China Sea",
-              "hints": [
-                "Answer: (b) Mediterranean region — they are extratropical lows carried eastward by the westerly jet stream."
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Why does a weak winter snowfall in Kashmir matter for agriculture and hydropower in the following summer?",
-              "hints": [
-                "Snowpack as natural reservoir",
-                "Spring irrigation for orchards and paddy",
-                "Lower river flows reduce hydropower generation",
-                "Groundwater recharge and drinking water"
-              ]
-            }
-          ],
-          "keywords": [
-            "western disturbances",
-            "Chillai Kalan",
-            "westerly jet",
-            "snowpack",
-            "avalanche"
-          ]
-        },
-        "gs2": {
-          "label": "GS II",
-          "area": "Social justice – health",
-          "topic": "Rare diseases policy expands to 68 conditions: access, cost and the right to health",
-          "why": "The Health Ministry has added five conditions to the National Policy for Rare Diseases, 2021, raising coverage from 63 to 68, with financial support of up to ₹50 lakh per patient at Centres of Excellence. Rare-disease care tests how a welfare state funds very costly treatment for small groups of patients.",
-          "news": [
-            {
-              "title": "Centre adds five rare diseases to national policy, extends financial aid of up to ₹50 lakh",
-              "source": "Digital Health News",
-              "date": "2026-12-22",
-              "url": "https://www.digitalhealthnews.com/centre-adds-five-rare-diseases-to-national-policy-extends-financial-aid-of-up-to-inr-50-lakh"
-            },
-            {
-              "title": "Rare disease policy: five new diseases added, 68 conditions covered",
-              "source": "Amar Ujala",
-              "date": "2026-12-22",
-              "url": "https://amarujala.com/india-news/rare-disease-policy-india-five-new-diseases-added-68-conditions-rs-50-lakh-treatment-2026-12-22"
-            }
-          ],
-          "points": [
-            "The National Policy for Rare Diseases (NPRD), 2021 groups diseases into three categories based on whether one-time cure, long-term treatment or only supportive care is available.",
-            "Financial help of up to ₹50 lakh per patient is given for treatment at notified Centres of Excellence, along with a digital crowdfunding platform for voluntary donations.",
-            "Many rare diseases are genetic and appear in childhood; diagnosis is often delayed because of low awareness and few specialist labs.",
-            "Therapies such as enzyme replacement can cost crores over a lifetime, so the fixed cap often runs out, raising questions about sustainable financing.",
-            "Under the NDCT Rules, 2019, orphan drugs get regulatory relaxations to encourage development and import.",
-            "Way forward: newborn screening, a national registry, domestic manufacture of generic orphan drugs, pooled procurement and more Centres of Excellence."
-          ],
-          "facts": [
-            "Under the New Drugs and Clinical Trials Rules, 2019, an orphan drug is one intended for a condition affecting not more than five lakh persons in India.",
-            "The NPRD, 2021 replaced the 2017 National Policy for Treatment of Rare Diseases, which had been kept in abeyance."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "Treatment of rare diseases tests the limits of public health financing. Critically examine India's approach under the National Policy for Rare Diseases, 2021.",
-              "hints": [
-                "Features: categories, ₹50 lakh support, Centres of Excellence, crowdfunding",
-                "Gaps: cost of lifelong therapy, diagnosis delays, limited centres",
-                "Right to health under Article 21; Article 47",
-                "Reforms: screening, registry, local manufacture, pooled procurement"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Under the New Drugs and Clinical Trials Rules, 2019, an 'orphan drug' is one intended for a condition affecting not more than how many persons in India? (a) 50,000 (b) 1 lakh (c) 5 lakh (d) 10 lakh",
-              "hints": [
-                "Answer: (c) 5 lakh — the NDCT Rules define orphan drugs by this prevalence threshold."
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Should the State fund very high-cost therapies for a few patients when health budgets are limited? Discuss with ethical and constitutional arguments.",
-              "hints": [
-                "Utilitarian view: greatest good with scarce funds",
-                "Rights view: dignity and right to life of every patient",
-                "Rawls: priority to the worst-off",
-                "Practical middle path: caps, cost negotiation, local generics"
-              ]
-            }
-          ],
-          "keywords": [
-            "NPRD 2021",
-            "orphan drugs",
-            "right to health",
-            "Centres of Excellence",
-            "crowdfunding"
-          ]
-        },
-        "gs3": {
-          "label": "GS III",
-          "area": "Economy – industry and manufacturing",
-          "topic": "India's first Telecom Manufacturing Zone at Gwalior: building a domestic telecom supply chain",
-          "why": "The bhoomi poojan for India's first Telecom Manufacturing Zone at Gwalior, Madhya Pradesh, was scheduled for 24 December. Backed by ₹493 crore of central support for Phase-I, it aims to bring telecom equipment, component, optical-fibre and software makers into one cluster.",
-          "news": [
-            {
-              "title": "Gwalior Telecom Manufacturing Zone bhoomi pujan",
-              "source": "Indian Masterminds",
-              "url": "https://indianmasterminds.com/news/gwalior-telecom-manufacturing-zone-bhoomipujan-2026-256685/"
-            },
-            {
-              "title": "DoT signs MoU with Madhya Pradesh for India's first telecom manufacturing zone",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/india-news/dot-signs-mou-with-mp-for-india-s-first-telecom-manufacturing-zone-126073001505_1.html"
-            }
-          ],
-          "points": [
-            "Phase-I covers about 170 acres with five verticals: telecom equipment, components, optical fibre, software and passive infrastructure.",
-            "The Department of Telecommunications and the Madhya Pradesh government signed an MoU, with ₹493 crore of central support for Phase-I infrastructure.",
-            "Clusters cut costs through shared infrastructure, testing labs, supplier networks and skilled labour pools (agglomeration economies).",
-            "The zone builds on the PLI scheme for telecom and networking products and on the push for trusted sources in telecom networks for security reasons.",
-            "Challenges: heavy import dependence for chips and key components, competition from East Asian hubs, and the need for R&D, not just assembly.",
-            "Reported investment estimates vary, from about ₹2,000 crore in the first phase to ₹5,500 crore in pledges; jobs depend on how much is actually invested."
-          ],
-          "facts": [
-            "The Telecommunications Act, 2023 replaced the Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933.",
-            "The PLI scheme for telecom and networking products was approved in 2021 with an outlay of ₹12,195 crore."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "Industrial clusters can help India move up the electronics value chain. Discuss with reference to telecom manufacturing.",
-              "hints": [
-                "Agglomeration benefits and plug-and-play infrastructure",
-                "PLI and design-linked incentives",
-                "Gaps: semiconductors, components, R&D",
-                "Skilling, logistics and export competitiveness"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Why is a trusted domestic telecom supply chain a matter of national security?",
-              "hints": [
-                "Networks carry critical data and services",
-                "Risk of backdoors and supply disruption",
-                "Trusted-source rules for telecom equipment",
-                "5G/6G and strategic autonomy"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "The Telecommunications Act, 2023 replaced which of the following? 1. Indian Telegraph Act, 1885 2. Indian Wireless Telegraphy Act, 1933 3. Information Technology Act, 2000. Select: (a) 1 only (b) 1 and 2 only (c) 2 and 3 only (d) 1, 2 and 3",
-              "hints": [
-                "Answer: (b) 1 and 2 only — the IT Act, 2000 remains in force."
-              ]
-            }
-          ],
-          "keywords": [
-            "Telecom Manufacturing Zone",
-            "PLI",
-            "industrial cluster",
-            "trusted sources",
-            "Telecommunications Act 2023"
-          ]
-        },
-        "gs4": {
-          "label": "GS IV",
-          "area": "Integrity in quasi-judicial work",
-          "topic": "Truth on the record: integrity when deciding a person's citizenship",
-          "why": "The Gauhati High Court found that a Foreigners Tribunal had recorded false statements and used evidence not on the record before declaring a woman a foreigner. When an official's decision can take away a person's citizenship, pressure for quick disposal collides with integrity and fairness.",
-          "news": [
-            {
-              "title": "Gauhati High Court pulls up Foreigners Tribunal for manufacturing evidence",
-              "source": "LiveLaw",
-              "date": "2026-12-22",
-              "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-pulls-up-foreigners-tribunal-for-manufacturing-evidence-to-declare-woman-foreigner-563573"
-            },
-            {
-              "title": "'Farcical exercise': Gauhati High Court flags lack of uniform procedure in Foreigners Tribunals",
-              "source": "LiveLaw",
-              "date": "2026-12-22",
-              "url": "https://www.livelaw.in/high-court/gauhati-high-court/farcical-exercise-gauhati-high-court-flags-lack-of-uniform-procedure-in-assam-foreigners-tribunals-seeks-corrective-steps-563596"
-            }
-          ],
-          "points": [
-            "Values in play: integrity, objectivity, impartiality, compassion and accountability.",
-            "Fabricating or altering evidence breaks natural justice and the Article 21 requirement of a fair, just and reasonable procedure.",
-            "Disposal targets and performance reviews can create perverse incentives; ethical leaders measure quality of decisions, not just speed.",
-            "Consequences of a wrong decision are grave: loss of rights, detention, family separation and possible statelessness.",
-            "Gandhi's talisman — think of the poorest person and ask whether your step will help them — is a useful test for such decisions.",
-            "Systemic fixes: recorded hearings, reasoned orders, legal aid, training and independent review of tribunal members."
-          ],
-          "facts": [
-            "The Second Administrative Reforms Commission's 4th Report (2007) was titled 'Ethics in Governance'.",
-            "The two core rules of natural justice are audi alteram partem (hear the other side) and nemo judex in causa sua (no one should judge their own cause)."
-          ],
-          "questions": [
-            {
-              "type": "Case study · 250 words",
-              "q": "You have just joined as a member of a Foreigners Tribunal with a large backlog, and your performance will be reviewed on the number of disposals. In one case, a poor, unlettered woman's documents show minor spelling differences in her father's name. You suspect a witness statement in the file was never actually recorded. The government counsel urges a quick ex parte opinion because she missed two hearings. What will you do? Discuss the options and the values involved.",
-              "hints": [
-                "Stakeholders: the woman and her family, the State, the tribunal's credibility, the public",
-                "Options: quick ex parte opinion; adjourn and issue fresh notice; inquire into the doubtful record and hear her properly",
-                "Chosen course: proper notice, legal aid, record only genuine evidence, reasoned order, report the irregularity",
-                "Values: integrity, impartiality, compassion, courage of conviction, rule of law"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "‘Efficiency without fairness is not good governance.’ Discuss with examples from quasi-judicial decision-making.",
-              "hints": [
-                "Speed vs justice: backlog pressures",
-                "Natural justice and reasoned orders",
-                "Cost of wrong decisions to citizens and trust",
-                "Balancing with technology, training and monitoring"
-              ]
-            }
-          ],
-          "keywords": [
-            "integrity",
-            "natural justice",
-            "quasi-judicial",
-            "compassion",
-            "accountability"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "area": "Essay themes from the week",
-          "topic": "Fair procedure, farmers, self-reliance and resilience: essay themes from this week",
-          "why": "This week's news — a High Court calling out a tribunal's unfair procedure, Kisan Diwas and the 125th birth anniversary of Chaudhary Charan Singh, a new telecom manufacturing hub and a harsh Kashmir winter — suggests broad essay themes. Each links concrete events to lasting ideas about justice, livelihood, self-reliance and resilience.",
-          "news": [
-            {
-              "title": "Gauhati High Court pulls up Foreigners Tribunal for manufacturing evidence",
-              "source": "LiveLaw",
-              "date": "2026-12-22",
-              "url": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-pulls-up-foreigners-tribunal-for-manufacturing-evidence-to-declare-woman-foreigner-563573"
-            },
-            {
-              "title": "PM inaugurates 125th birth anniversary celebrations of Chaudhary Charan Singh in Hapur",
-              "source": "News On AIR",
-              "date": "2026-12-23",
-              "url": "https://newsonair.gov.in/pm-inaugurates-125th-birth-anniversary-celebrations-of-former-prime-minister-chaudhary-charan-singh-in-hapur-up/"
-            },
-            {
-              "title": "Chillai Kalan snowfall, rain disrupt road and rail connectivity across Kashmir",
-              "source": "Greater Kashmir",
-              "date": "2026-12-22",
-              "url": "https://www.greaterkashmir.com/kashmir/chillai-kalan-snowfall-rain-disrupt-road-rail-connectivity-across-kashmir-12935422"
-            }
-          ],
-          "points": [
-            "Theme 1 — 'Fair procedure is the soul of justice': rule of law, natural justice, how unfair process harms the weakest, courts as guardians.",
-            "Theme 2 — 'The hand that feeds the nation must not go hungry': farmer incomes, land reforms, input costs, climate risk, dignity of rural work.",
-            "Theme 3 — 'Self-reliance is not self-isolation': building domestic capacity while staying open to trade, technology and partnerships.",
-            "Theme 4 — 'Hard winters teach what easy summers cannot': resilience of people, communities and nations facing adversity.",
-            "Structure each essay across dimensions: individual, social, economic, political, ethical, environmental and global.",
-            "Close with a balanced, hopeful vision linked to constitutional values and sustainable development."
-          ],
-          "facts": [
-            "Writing tip: open with a short, concrete scene (a farmer at dawn, a woman waiting outside a tribunal) before moving to the big idea.",
-            "Writing tip: for every claim, give one Indian example and one global or historical example to show depth."
-          ],
-          "questions": [
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Fair procedure is the soul of justice.",
-              "hints": [
-                "Natural justice and rule of law",
-                "Who suffers most from unfair process",
-                "Institutions: courts, tribunals, police",
-                "Technology and transparency as tools"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "The hand that feeds the nation must not go hungry.",
-              "hints": [
-                "Farm incomes and risks",
-                "History: land reforms, Green Revolution",
-                "Climate, markets and policy",
-                "Dignity and future of rural India"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Self-reliance is not self-isolation.",
-              "hints": [
-                "Swadeshi to Atmanirbhar Bharat",
-                "Supply-chain security",
-                "Openness to trade and ideas",
-                "Balance between autonomy and interdependence"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Hard winters teach what easy summers cannot.",
-              "hints": [
-                "Personal resilience",
-                "Community coping with hardship",
-                "National crises as turning points",
-                "Preparing in good times"
-              ]
-            }
-          ],
-          "keywords": [
-            "fair procedure",
-            "farmers",
-            "self-reliance",
-            "resilience",
-            "essay outline"
           ]
         }
       }

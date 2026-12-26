@@ -1,7 +1,30 @@
 {
   "philosophy": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "paper": "GS IV · Ethics (thinkers & truth)",
+        "topic": "Pragmatism and truth in public life: Peirce, James, Dewey and evidence-based administration",
+        "summary": "Cheryl Misak's SSHRC Gold Medal for her work on pragmatism is a reminder that truth is the aim of inquiry, not something we decide to believe. For administrators, pragmatism means treating policies as hypotheses to test against evidence and correcting them openly.",
+        "points": [
+          "Charles S. Peirce: truth is what careful, open-ended inquiry would finally agree on; beliefs are habits of action that must face the test of experience.",
+          "William James judged ideas by their practical difference to life; critics warn this can slide into 'whatever works for me', which Misak's reading resists.",
+          "John Dewey saw democracy as a way of life built on shared inquiry and education, not just elections; he taught B.R. Ambedkar at Columbia.",
+          "Gandhi's 'experiments with truth' share the pragmatist idea of testing convictions in practice while staying committed to truth as the goal.",
+          "Use in administration: pilot schemes, gather feedback, publish data, admit failure, and revise. This is intellectual honesty as a value in public service.",
+          "Risk to avoid: confusing what is convenient with what is true. Integrity means following the evidence even when it is politically awkward."
+        ],
+        "fact": "John Dewey, a founder of American pragmatism, taught B.R. Ambedkar at Columbia University, and Ambedkar acknowledged Dewey's influence on his thinking.",
+        "question": "“Truth is not what we wish to be true, but what survives honest inquiry.” Explain the relevance of this idea for evidence-based governance. (150 words)",
+        "keywords": [
+          "Pragmatism",
+          "Peirce",
+          "Dewey",
+          "Intellectual honesty",
+          "Evidence-based policy"
+        ]
+      },
       {
         "date": "2026-12-25",
         "paper": "GS IV · Ethics (integrity & probity)",
@@ -24,35 +47,35 @@
           "application of mind",
           "transparency"
         ]
-      },
-      {
-        "date": "2026-12-24",
-        "paper": "GS IV · Ethics",
-        "topic": "Integrity and fair procedure in quasi-judicial decision-making",
-        "summary": "On 22 December the Gauhati High Court found that a Foreigners Tribunal had recorded false statements and introduced evidence not on the record before declaring a woman a foreigner. The case shows that when officials decide people's rights, integrity and fair procedure are not optional extras.",
-        "points": [
-          "Integrity means acting the same way whether or not anyone is watching; in quasi-judicial work it means deciding only on the record and the law.",
-          "Natural justice requires a fair hearing (audi alteram partem) and an unbiased decision-maker (nemo judex in causa sua); fabricating evidence breaks both.",
-          "Maneka Gandhi v. Union of India (1978): any procedure that takes away life or personal liberty must be fair, just and reasonable under Article 21.",
-          "Institutional pressure, such as disposal targets or performance reviews, can push officials towards shortcuts; ethical leadership must resist such incentives.",
-          "Kant's view that people must be treated as ends, never merely as means, applies with special force when a decision can lead to detention or statelessness.",
-          "Safeguards: reasoned orders, recorded hearings, legal aid, supervision by higher courts and training in evidence law."
-        ],
-        "fact": "In Maneka Gandhi v. Union of India (1978), the Supreme Court held that the 'procedure established by law' under Article 21 must be fair, just and reasonable, not arbitrary.",
-        "question": "‘Fairness of procedure is as important as the correctness of outcome in quasi-judicial decisions.’ Discuss with examples. (150 words)",
-        "keywords": [
-          "integrity",
-          "natural justice",
-          "quasi-judicial",
-          "Article 21",
-          "procedural fairness"
-        ]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "paper": "GS III · Science & Technology / Agriculture",
+        "topic": "Ammonia chemistry: Haber–Bosch, greener synthesis and India's fertiliser security",
+        "summary": "A German team has shown an iron complex milled with graphite can fix nitrogen into ammonia under milder conditions, part of a global search for less energy-hungry routes. Ammonia underpins urea and other fertilisers, so cleaner synthesis matters for India's food security, import bill and climate goals.",
+        "points": [
+          "Haber–Bosch combines nitrogen and hydrogen over an iron catalyst at about 400–500 °C and very high pressure; it feeds roughly half the world's population through fertiliser.",
+          "It is energy- and carbon-intensive because the hydrogen usually comes from natural gas; the process uses an estimated 1–2% of global energy.",
+          "Greener routes: green hydrogen from electrolysis powered by renewables, electrochemical and mechanochemical (ball-mill) synthesis, and better catalysts working at lower temperature and pressure.",
+          "India depends on imported LNG, urea and ammonia, so price shocks feed into the fertiliser subsidy bill; domestic green ammonia improves energy security.",
+          "The National Green Hydrogen Mission (2023) targets 5 million tonnes of green hydrogen a year by 2030, with green ammonia as a key product and export opportunity.",
+          "Ammonia is also being studied as a carbon-free shipping fuel and as a way to store and transport hydrogen."
+        ],
+        "fact": "Fritz Haber won the Nobel Prize in Chemistry in 1918 for ammonia synthesis, and Carl Bosch shared the 1931 prize for high-pressure chemical methods.",
+        "question": "What is green ammonia? Discuss its significance for India's fertiliser security and decarbonisation goals. (150 words)",
+        "keywords": [
+          "Haber–Bosch",
+          "Green ammonia",
+          "Nitrogen fixation",
+          "Green Hydrogen Mission",
+          "Fertiliser security"
+        ]
+      },
       {
         "date": "2026-12-25",
         "paper": "GS III · Science & Technology / Environment",
@@ -76,35 +99,36 @@
           "single-use plastic",
           "circular economy"
         ]
-      },
-      {
-        "date": "2026-12-24",
-        "paper": "GS III · Science & Technology",
-        "topic": "Metal–organic frameworks (MOFs): porous materials for climate, water and industry",
-        "summary": "A DGIST team has made a copper-based metal–organic framework stable in water by adding one electron to some of its copper ions, turning it into a reusable catalyst. MOFs, which won the 2025 Nobel Prize in Chemistry, are moving from the lab into carbon capture, water harvesting and cleaner chemistry.",
-        "points": [
-          "MOFs are crystals built from metal ions or clusters joined by organic 'linker' molecules, creating a sponge-like structure full of tiny pores.",
-          "Their internal surface area is enormous, so a few grams can hold large amounts of gas; this suits carbon capture, hydrogen storage and gas separation.",
-          "Uses: pulling water from dry desert air, capturing CO2 from flue gas, removing pollutants from water and acting as catalysts.",
-          "A key weakness is that many MOFs break down in moisture; making them water-stable, as in the DGIST work, is vital for real-world use.",
-          "Related covalent organic frameworks (COFs) are made only of light elements; a copper COF from Tohoku and SRM University turns nitrate pollution into ammonia.",
-          "Links for India: National Green Hydrogen Mission (green ammonia), CCUS road map, water stress and nitrate contamination of groundwater."
-        ],
-        "fact": "The 2025 Nobel Prize in Chemistry was awarded to Susumu Kitagawa, Richard Robson and Omar Yaghi for the development of metal–organic frameworks.",
-        "question": "What are metal–organic frameworks? Discuss their potential in tackling India's climate and water challenges. (150 words)",
-        "keywords": [
-          "metal–organic framework",
-          "porous materials",
-          "catalysis",
-          "carbon capture",
-          "Nobel 2025"
-        ]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "paper": "GS II · Health / GS III · Science & Technology",
+        "topic": "GLP-1 drugs, obesity and diabetes: what oral pills mean for India's NCD challenge",
+        "summary": "The US FDA has approved orforglipron (Foundayo), a once-daily GLP-1 pill, for type 2 diabetes after earlier approving it for weight management. Pills that need no injection or cold chain could widen access in countries like India, where diabetes and obesity are rising fast, but cost, misuse and long-term safety need careful regulation.",
+        "points": [
+          "GLP-1 receptor agonists copy a gut hormone that boosts insulin release after meals, slows stomach emptying and reduces appetite.",
+          "Most earlier GLP-1 drugs (such as semaglutide) are injectable peptides; orforglipron is a small molecule taken by mouth, which is easier to make, store and distribute.",
+          "The ICMR-INDIAB study (2023) estimated about 101 million people with diabetes and 136 million with prediabetes in India.",
+          "India runs the National Programme for Prevention and Control of NCDs, with population-based screening for diabetes and hypertension at Ayushman Arogya Mandirs.",
+          "Concerns: high prices, off-label cosmetic use, side effects such as nausea and muscle loss, and the risk that drugs replace diet, exercise and urban planning for active living.",
+          "Regulation: CDSCO approval, price control through NPPA, generic competition and clear prescribing guidelines will decide whether benefits reach the poor."
+        ],
+        "fact": "GLP-1 stands for glucagon-like peptide-1, an incretin hormone released by L-cells of the intestine after a meal.",
+        "question": "Obesity and diabetes are emerging as major public health challenges in India. Can new drug therapies replace preventive approaches? Critically examine. (250 words)",
+        "keywords": [
+          "GLP-1",
+          "Orforglipron",
+          "Diabetes",
+          "Obesity",
+          "NP-NCD",
+          "ICMR-INDIAB"
+        ]
+      },
       {
         "date": "2026-12-25",
         "paper": "GS II · Health / GS III · S&T",
@@ -127,35 +151,36 @@
           "NCDs",
           "primary health care"
         ]
-      },
-      {
-        "date": "2026-12-24",
-        "paper": "GS II · Health / GS III · S&T",
-        "topic": "Regulating clinical trials in India: CDSCO, ethics committees and the NDCT Rules, 2019",
-        "summary": "On 22 December CDSCO asked registered ethics committees to review clinical trial and bioavailability/bioequivalence protocols within 30 working days and to adopt quality management systems. The move aims to speed up trials without weakening the protection of participants.",
-        "points": [
-          "Clinical trials are governed by the New Drugs and Clinical Trials (NDCT) Rules, 2019, framed under the Drugs and Cosmetics Act, 1940.",
-          "CDSCO, headed by the Drugs Controller General of India (DCGI) under the Health Ministry, grants trial permissions; ethics committees must be registered with it.",
-          "The NDCT Rules set faster timelines for drugs discovered and developed in India and allow some local trials to be waived for drugs already approved in certain countries.",
-          "Participant safeguards: informed consent, compensation for trial-related injury or death, and registration of trials on the Clinical Trials Registry–India (CTRI).",
-          "Ethical guidance: ICMR's National Ethical Guidelines for Biomedical and Health Research (2017) and the Declaration of Helsinki.",
-          "Balance needed: speed attracts research investment, but weak ethics review harms vulnerable participants and erodes trust."
-        ],
-        "fact": "Under the NDCT Rules, 2019, an application for a clinical trial of a drug discovered and developed in India is to be decided within 30 working days.",
-        "question": "India wants to become a hub for clinical research. How can it speed up approvals while protecting trial participants? (250 words)",
-        "keywords": [
-          "NDCT Rules 2019",
-          "CDSCO",
-          "ethics committee",
-          "informed consent",
-          "CTRI"
-        ]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "paper": "GS II · Polity (Parliament)",
+        "topic": "Money Bills under Article 110: the Speaker's certificate and the Rajya Sabha's limited role",
+        "summary": "The three GST amendment bills passed by the Lok Sabha on 24 December are reportedly Money Bills, so the Rajya Sabha can only recommend changes within 14 days. The Money Bill route speeds up financial law but has been debated because it can bypass the upper house.",
+        "points": [
+          "Article 110 defines a Money Bill as one dealing only with matters such as taxes, borrowing, the Consolidated Fund and appropriation; the Speaker's decision on whether a bill is a Money Bill is final (Article 110(3)).",
+          "Article 109: a Money Bill starts only in the Lok Sabha; the Rajya Sabha must return it within 14 days, and the Lok Sabha may accept or reject its recommendations.",
+          "A Money Bill needs the President's prior recommendation for introduction, and the President cannot return it for reconsideration.",
+          "In K.S. Puttaswamy (Aadhaar, 2018) the majority upheld the Aadhaar Act as a Money Bill; Justice D.Y. Chandrachud's dissent called its certification a 'fraud on the Constitution'.",
+          "In Rojer Mathew (2019) a five-judge bench referred the scope of Money Bills and judicial review of the Speaker's certificate to a larger bench.",
+          "Balance needed: speed in fiscal law versus bicameral scrutiny and federal voice through the Rajya Sabha."
+        ],
+        "fact": "A Financial Bill under Article 117(1) also starts only in the Lok Sabha, but unlike a Money Bill the Rajya Sabha can amend or reject it.",
+        "question": "The Money Bill provision is meant for financial efficiency, but its use has raised concerns about bypassing the Rajya Sabha. Examine with reference to judicial pronouncements. (250 words)",
+        "keywords": [
+          "Article 110",
+          "Article 109",
+          "Speaker's certificate",
+          "Rajya Sabha",
+          "Puttaswamy",
+          "Rojer Mathew"
+        ]
+      },
       {
         "date": "2026-12-25",
         "paper": "GS II · Governance",
@@ -179,35 +204,35 @@
           "VISTAR",
           "evidence-based policy"
         ]
-      },
-      {
-        "date": "2026-12-24",
-        "paper": "GS II · Polity & Governance",
-        "topic": "Foreigners Tribunals and due process in citizenship decisions",
-        "summary": "On 22 December the Gauhati High Court set aside two Foreigners Tribunal opinions in Assam, citing manufactured evidence in one and calling the other proceeding a 'farcical exercise'. Earlier, in July 2026, the Supreme Court set aside opinions in 27 cases and ordered fresh hearings.",
-        "points": [
-          "Foreigners Tribunals are quasi-judicial bodies that give opinions on whether a person is a foreigner; most cases are in Assam.",
-          "They were set up under the Foreigners (Tribunals) Order, 1964 made under the Foreigners Act, 1946; the Immigration and Foreigners Act, 2025 has since replaced the 1946 Act.",
-          "The burden of proving citizenship lies on the person whose nationality is questioned, which makes fair procedure and proper notice crucial.",
-          "Sarbananda Sonowal v. Union of India (2005) struck down the IMDT Act, 1983; in 2024 a Constitution Bench upheld Section 6A of the Citizenship Act (Assam Accord cut-off).",
-          "Recurring concerns: ex parte orders, notices not properly served, rejection of documents over minor spelling differences and weak legal aid.",
-          "Reforms suggested: uniform procedure, trained members, legal aid through legal services authorities, digitised records and reasoned orders."
-        ],
-        "fact": "In In re Section 6A of the Citizenship Act (2024), the Supreme Court by a 4:1 majority upheld the provision granting citizenship to certain migrants who entered Assam before 25 March 1971.",
-        "question": "Citizenship determination must balance national security with the guarantees of Article 21. Examine with reference to Foreigners Tribunals in Assam. (250 words)",
-        "keywords": [
-          "Foreigners Tribunals",
-          "burden of proof",
-          "Assam Accord",
-          "Section 6A",
-          "due process"
-        ]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "paper": "GS II · International Relations (UN)",
+        "topic": "Choosing the UN Secretary-General: Article 97, the P5 veto and the 2027 caretaker",
+        "summary": "The Security Council failed to agree on a successor to António Guterres in time, so the General Assembly appointed Catherine Pollard as caretaker Secretary-General for January and February 2027. The deadlock shows how the veto shapes even the choice of the UN's chief officer.",
+        "points": [
+          "Article 97 of the UN Charter: the Secretary-General is appointed by the General Assembly on the recommendation of the Security Council, so any P5 member can block a candidate.",
+          "By convention the term is five years and renewable once; there is an informal practice of regional rotation.",
+          "GA resolution 69/321 (2015) made the process more open, with public nominations, candidate statements and interactive dialogues.",
+          "Pollard, from Guyana, is the first woman to lead the UN; the resolution makes her ineligible for the permanent post. She has full powers of the office for her term.",
+          "The episode adds to calls for reform: a single longer term, more Assembly say, and an end to deadlock-driven delays.",
+          "For India: supports a representative, effective UN and reform of the Security Council through the G4 and the Intergovernmental Negotiations."
+        ],
+        "fact": "In 1961, after Dag Hammarskjöld died in a plane crash, U Thant of Burma was appointed Acting Secretary-General before being appointed to the full post.",
+        "question": "The difficulty in appointing the UN Secretary-General reflects the deeper crisis of multilateralism. Discuss. (150 words)",
+        "keywords": [
+          "Article 97",
+          "Secretary-General",
+          "P5 veto",
+          "Catherine Pollard",
+          "UN reform"
+        ]
+      },
       {
         "date": "2026-12-25",
         "paper": "GS II · International Relations",
@@ -231,35 +256,35 @@
           "unilateral sanctions",
           "energy security"
         ]
-      },
-      {
-        "date": "2026-12-24",
-        "paper": "GS II · International Relations",
-        "topic": "Ceasefires, truces and armistices: why pauses in war often fail",
-        "summary": "Russia has confirmed holiday ceasefires in its war with Ukraine over Christmas and New Year, though earlier truces have repeatedly broken down. Understanding the different kinds of pauses in conflict, and why they hold or collapse, is useful for IR answers.",
-        "points": [
-          "A ceasefire is an agreement to stop fighting, often temporary or local; a truce is usually short and limited, such as a holiday or humanitarian pause.",
-          "An armistice is a formal agreement ending active hostilities without settling the political dispute; a peace treaty settles the conflict in law.",
-          "The Korean War ended in the 1953 Armistice Agreement; no peace treaty has been signed, so the two Koreas remain technically at war.",
-          "Ukraine's Minsk I (2014) and Minsk II (2015) ceasefires failed for lack of verification, sequencing disputes and weak enforcement.",
-          "India–Pakistan: a 2003 ceasefire understanding on the LoC, renewed in February 2021, shows that ceasefires can lower violence without solving disputes.",
-          "Ceasefires last longer with clear lines, neutral monitoring, hotlines, sequenced steps towards political talks and costs for violations."
-        ],
-        "fact": "The UN Military Observer Group in India and Pakistan (UNMOGIP) has been deployed since 1949 to observe the ceasefire in Jammu and Kashmir.",
-        "question": "‘A ceasefire is not peace, but peace rarely comes without one.’ Discuss with reference to recent conflicts. (150 words)",
-        "keywords": [
-          "ceasefire",
-          "armistice",
-          "Minsk agreements",
-          "UNMOGIP",
-          "conflict resolution"
-        ]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "items": [
+      {
+        "date": "2026-12-26",
+        "paper": "GS IV · Attitude / Essay",
+        "topic": "Expectations shape outcomes: placebo, the Pygmalion effect and honest evaluation",
+        "summary": "A Stanford survey found that people hoping to join psilocybin trials expect strong benefits, which may inflate results through expectancy bias. The same psychology works in classrooms, offices and public programmes, so leaders must use expectations to motivate without fooling themselves.",
+        "points": [
+          "Placebo and nocebo effects: belief alone can improve or worsen symptoms, which is why drug trials use control groups and blinding.",
+          "Double-blind randomised controlled trials hide who gets the real treatment from both participants and researchers to cut expectancy bias.",
+          "The Pygmalion effect: high expectations from teachers or managers can raise performance; low expectations can trap people (the 'golem' effect).",
+          "The Hawthorne effect: people change behaviour when they know they are being observed, which can distort scheme monitoring.",
+          "For civil servants: set high but fair expectations for teams and citizens, and evaluate schemes with independent data, not hopeful reports.",
+          "Link to attitude: optimism is a strength, but confirmation bias makes us see only success; humility and openness to evidence keep it in check."
+        ],
+        "fact": "Robert Rosenthal and Lenore Jacobson described the Pygmalion effect in their 1968 study 'Pygmalion in the Classroom'.",
+        "question": "How do expectations of a leader influence the performance of a team? Illustrate with examples from public administration. (150 words)",
+        "keywords": [
+          "Expectancy bias",
+          "Placebo",
+          "Pygmalion effect",
+          "Hawthorne effect",
+          "Confirmation bias"
+        ]
+      },
       {
         "date": "2026-12-25",
         "paper": "GS IV · Aptitude / Essay",
@@ -281,29 +306,6 @@
           "cognitive bias",
           "calibration",
           "pre-mortem"
-        ]
-      },
-      {
-        "date": "2026-12-24",
-        "paper": "GS IV · Attitude & emotional intelligence",
-        "topic": "Neuroplasticity and lifelong learning: why a growth mindset matters in public service",
-        "summary": "An MIT study published on 23 December reports a rapid form of plasticity in the adult neocortex that may explain how adults learn quickly, while another study links depression to faster brain ageing. The adult brain keeps changing, so attitude, learning habits and mental health shape performance at every age.",
-        "points": [
-          "Neuroplasticity is the brain's ability to change its connections in response to experience, learning and injury, throughout life.",
-          "Carol Dweck's 'growth mindset' is the belief that abilities can be developed through effort and feedback; a 'fixed mindset' treats them as unchangeable.",
-          "For administrators, a growth mindset helps them adapt to new technology, accept criticism and learn from failure instead of defending mistakes.",
-          "Chronic stress and depression can harm memory and decision-making; mental health support for officers is a performance issue, not only a welfare issue.",
-          "Institutional support: Mission Karmayogi (2020) and the iGOT Karmayogi platform for continuous, role-based learning of civil servants.",
-          "Emotional intelligence (self-awareness, self-regulation, empathy) can be learned and improved, much like any other skill."
-        ],
-        "fact": "Psychologist Donald Hebb proposed in 1949 that connections between neurons strengthen when they are repeatedly active together, a basic idea behind learning and plasticity.",
-        "question": "‘Learning is a lifelong attitude, not a phase of life.’ How can a growth mindset improve the effectiveness of civil servants? (150 words)",
-        "keywords": [
-          "neuroplasticity",
-          "growth mindset",
-          "Mission Karmayogi",
-          "emotional intelligence",
-          "mental health"
         ]
       }
     ]
