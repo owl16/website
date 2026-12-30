@@ -1,700 +1,336 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-30",
   "days": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-30",
       "papers": {
         "gs1": {
           "label": "GS I",
-          "area": "History · Iron Age & heritage",
-          "topic": "Malayadipatti burials and the Iron Age of Tamil Nadu",
-          "why": "Tamil Nadu's archaeology department has found two flexed human burials about 170 cm deep at Malayadipatti in Tenkasi district, at a site that has yielded thousands of artefacts. Together with Keeladi, Adichanallur and Sivagalai, such digs are changing how we date South India's Iron Age and early urban life, a favourite UPSC theme.",
+          "area": "Indian Society · Role of women",
+          "topic": "From women's development to women-led development",
+          "why": "A year-end government review lists the women's reservation laws, the national HPV vaccination drive, more than 3.7 crore 'Lakhpati Didis' and rising female enrolment. UPSC regularly asks how women's empowerment changes society and where gaps remain.",
           "news": [
             {
-              "title": "Two human skeletons estimated to be 3,000 years old found during dig in Tamil Nadu's Tenkasi",
-              "source": "Deccan Herald",
-              "date": "2026-12-20",
-              "url": "https://deccanherald.com/india/tamil-nadu/two-human-skeletons-estimated-to-be-3000-years-old-found-during-dig-in-tamil-nadus-tenkasi-4262351"
-            },
-            {
-              "title": "Explained: what two 3,000-year-old skeletons found in Tamil Nadu tell us",
-              "source": "Open",
-              "date": "2026-12-21",
-              "url": "https://openthemagazine.com/india/explained-buried-with-knees-folded-what-two-3000-year-old-skeletons-found-in-tamil-nadu-tell-us-about-ancient-life"
+              "title": "Women-led development in India: year-end review",
+              "source": "PIB via Drishti IAS",
+              "date": "2026-12-29",
+              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/29-12-2026"
             }
           ],
           "points": [
-            "The South Indian Iron Age is marked by iron tools, black-and-red ware (BRW) pottery and varied burials: urns, pit burials, cists and stone circles (megaliths).",
-            "Malayadipatti: two skeletons laid on their sides with knees bent, plus reported finds of gold and copper objects, beads, terracotta, iron implements and BRW; DNA tests (with Madurai Kamaraj University) and scientific dating are pending.",
-            "Adichanallur (Thoothukudi) is a large urn-burial site; Keeladi (Sivaganga) shows an early urban settlement with brick structures and Tamil-Brahmi graffiti.",
-            "In 2025 the Tamil Nadu government released dates suggesting iron use at Sivagalai far earlier than previously thought; such claims need wide peer review before being accepted.",
-            "Tamil-Brahmi inscriptions on pottery point to early literacy and link archaeology with Sangam literature.",
-            "Issues: scientific dating, ASI–state coordination, site protection under the AMASR Act and state laws, and avoiding identity politics in reading the past."
+            "Shift in approach: from treating women as beneficiaries of welfare to seeing them as leaders of growth (the G20 New Delhi Leaders' Declaration, 2023, used the phrase 'women-led development').",
+            "Political voice: one-third reservation for women in the Lok Sabha and State Assemblies takes effect after the next delimitation; panchayats already show the effect of 33–50% quotas.",
+            "Economic agency: self-help groups under DAY-NRLM, the 'Lakhpati Didi' target, MUDRA and Stand-Up India loans, and women's names on PMAY-G houses build assets and bargaining power.",
+            "Financial inclusion: women hold a majority of Jan Dhan accounts, a base for direct benefit transfers.",
+            "Health: single-dose HPV vaccination, maternity benefits under PMMVY and nutrition under POSHAN 2.0 target the life cycle.",
+            "Gaps: low female labour force participation in quality jobs, unpaid care work, safety in public spaces, and persistent child marriage in some districts."
           ],
           "facts": [
-            "Black-and-red ware gets its colours from inverted firing: the inside and rim fire black, the outside red.",
-            "Adichanallur is in Thoothukudi district and Keeladi is in Sivaganga district of Tamil Nadu."
+            "The Constitution (106th Amendment) Act, 2023 (Nari Shakti Vandan Adhiniyam) inserted Article 330A and Article 332A for women's reservation in the Lok Sabha and State Assemblies.",
+            "The 73rd and 74th Amendments (1992) reserved at least one-third of seats in panchayats and municipalities for women; many States now provide 50%."
           ],
           "questions": [
             {
-              "type": "Mains · 150 words",
-              "q": "Recent excavations in Tamil Nadu are reshaping our understanding of the Iron Age in South India. Discuss.",
+              "type": "Mains · 250 words",
+              "q": "Distinguish between 'women's development' and 'women-led development'. How far have recent policies in India made this shift?",
               "hints": [
-                "Sites: Keeladi, Adichanallur, Sivagalai, Malayadipatti",
-                "Evidence: iron, BRW, burials, Tamil-Brahmi",
-                "Link to Sangam age and urbanisation",
-                "Need for scientific dating and peer review"
+                "Define both: welfare recipient vs agent of change",
+                "Political, economic, financial and health measures with examples",
+                "Gaps: FLFPR, care burden, safety, social norms",
+                "Way forward: care economy, skilling, safe mobility"
               ]
             },
             {
-              "type": "Mains · 250 words",
-              "q": "Megalithic and Iron Age burial practices offer a window into ancient social life in peninsular India. Elaborate.",
+              "type": "Mains · 150 words",
+              "q": "Self-help groups have become the backbone of rural women's empowerment in India. Discuss their achievements and limitations.",
               "hints": [
-                "Types of burials and grave goods",
-                "What they reveal: beliefs, status, trade, technology",
-                "Regional variety from Vidarbha to Tamil Nadu",
-                "Limits of the evidence"
+                "DAY-NRLM scale, bank linkage, Lakhpati Didi",
+                "Social capital, voice in Gram Sabha",
+                "Limits: small loans, market access, elite capture",
+                "Way forward: federations, digital marketing, producer companies"
               ]
             },
             {
               "type": "Prelims",
-              "q": "Black-and-red ware pottery, often found at Iron Age burial sites of South India, is characterised by: (a) painted grey designs (b) a black interior and rim with a red exterior (c) glazed blue surfaces (d) stamped Roman motifs",
+              "q": "Which Articles were inserted by the Constitution (106th Amendment) Act, 2023 to provide reservation for women in the Lok Sabha and State Legislative Assemblies?",
               "hints": [
-                "Answer: (b). Inverted firing makes the inner side and rim black and the outer side red."
+                "Answer: Article 330A (Lok Sabha) and Article 332A (State Assemblies); Article 239AA was amended for Delhi."
               ]
             }
           ],
           "keywords": [
-            "Malayadipatti",
-            "Iron Age",
-            "Black-and-red ware",
-            "Tamil-Brahmi",
-            "Keeladi",
-            "Adichanallur"
+            "women-led development",
+            "Nari Shakti Vandan",
+            "SHGs",
+            "Lakhpati Didi",
+            "care economy",
+            "FLFPR"
           ]
         },
         "gs2": {
           "label": "GS II",
-          "area": "Polity & governance · Tax federalism",
-          "topic": "GST amendment bills: decriminalisation, the Money Bill route and the GST Council",
-          "why": "On 24 December the Lok Sabha passed three bills amending the Central, Integrated and Union Territory GST laws to remove officers' arrest powers and raise the prosecution threshold to Rs 5 crore. They carry out GST Council recommendations and raise questions on trust-based governance, Money Bills and cooperative federalism.",
+          "area": "Polity · Reservation & equality",
+          "topic": "Religious conversion and reservation: SC status, OBC lists and Article 341",
+          "why": "An appeal before the Supreme Court challenges a Madras High Court ruling that struck certain Christian communities and converts off Tamil Nadu's BC/MBC lists for State jobs for want of data. It revives the long-pending question of whether caste-based disadvantage survives conversion.",
           "news": [
             {
-              "title": "Lok Sabha passes three GST amendment bills to scrap arrest powers of tax officers",
-              "source": "Deccan Herald",
-              "date": "2026-12-24",
-              "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"
+              "title": "Conversions and reservation: explained",
+              "source": "The Hindu",
+              "date": "2026-12-28",
+              "url": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece"
             },
             {
-              "title": "Lok Sabha passes three GST amendment bills: what changes for taxpayers",
-              "source": "Tax Concept",
-              "date": "2026-12-24",
-              "url": "https://taxconcept.net/gst/lok-sabha-passes-three-gst-amendment-bills-december-24-2026-taxpayer-relief/"
+              "title": "Religious conversion and reservation in India",
+              "source": "Drishti IAS",
+              "date": "2026-12-28",
+              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/28-12-2026"
             }
           ],
           "points": [
-            "Main changes reported: no arrest power for tax officers, prosecution only above Rs 5 crore, simpler compliance and refunds; most provisions proposed from 1 April 2027.",
-            "Reported as Money Bills: the Rajya Sabha can only make recommendations within 14 days (Article 109); states must amend their own SGST Acts separately.",
-            "Article 279A (101st Amendment, 2016) created the GST Council with the Union and all states; in Mohit Minerals (2022) the Supreme Court said its recommendations are persuasive, not binding.",
-            "Fits the shift to trust-based regulation: the Jan Vishwas Act, 2023 decriminalised minor offences in dozens of central laws, and a second Jan Vishwas bill followed.",
-            "In Radhika Agarwal (2025) the Supreme Court held that arrests under GST and customs laws must follow safeguards like those under criminal procedure.",
-            "Concerns: weaker deterrence for fake invoicing and input-tax-credit fraud; answers lie in data analytics, e-invoicing and quick civil recovery."
+            "Scheduled Castes: under Article 341, the President notifies SCs; Paragraph 3 of the Constitution (Scheduled Castes) Order, 1950 limits SC status to Hindus, later extended to Sikhs (1956) and Buddhists (1990).",
+            "Scheduled Tribes (Article 342) are religion-neutral: a tribal person who converts can keep ST status if tribal customs and community acceptance continue.",
+            "Backward classes (Articles 15(4), 16(4)) depend on social and educational backwardness, not religion; Muslim and Christian groups figure in many OBC lists, but inclusion needs data.",
+            "Key cases: Soosai v. Union of India (1985) upheld Paragraph 3; Indra Sawhney (1992) set the 50% ceiling and creamy layer; Janhit Abhiyan (2022) upheld EWS quota.",
+            "Commissions: Ranganath Misra Commission (2007) favoured delinking SC status from religion; the Justice K.G. Balakrishnan Commission (2022) was set up to examine SC status for converts.",
+            "Way forward: decisions based on quantifiable data, periodic review of lists by backward classes commissions, and caste data from Census 2027."
           ],
           "facts": [
-            "Article 279A, inserted by the 101st Constitutional Amendment Act, 2016, provides for the GST Council chaired by the Union Finance Minister.",
-            "Under Article 109 the Rajya Sabha must return a Money Bill within 14 days, or it is deemed passed by both Houses."
+            "Article 342A, inserted by the 102nd Amendment (2018), gave constitutional status to the National Commission for Backward Classes under Article 338B; the 105th Amendment (2021) restored States' power to prepare their own OBC lists.",
+            "Paragraph 3 of the Constitution (Scheduled Castes) Order, 1950 was amended in 1956 to include Sikhs and in 1990 to include Buddhists."
           ],
           "questions": [
             {
-              "type": "Mains · 150 words",
-              "q": "Decriminalisation of minor economic offences is essential for ease of doing business, but must not weaken deterrence against tax fraud. Discuss with reference to recent GST amendments.",
+              "type": "Mains · 250 words",
+              "q": "Should Scheduled Caste status depend on religion? Examine the constitutional, judicial and social dimensions of the debate.",
               "hints": [
-                "Trust-based governance and Jan Vishwas",
-                "Removal of arrest powers, Rs 5 crore threshold",
-                "Risk: fake invoices, ITC fraud",
-                "Balance: tech-based enforcement, civil penalties"
+                "Article 341 and Paragraph 3 of the 1950 Order",
+                "Soosai (1985), Ranganath Misra Commission, Balakrishnan Commission",
+                "Argument for: caste persists after conversion; argument against: fear of dilution, inducement",
+                "Data-driven solution, Census 2027"
               ]
             },
             {
-              "type": "Mains · 250 words",
-              "q": "Examine the role of the GST Council as an instrument of cooperative federalism. Has it lived up to that promise?",
+              "type": "Mains · 150 words",
+              "q": "\"Reservation must rest on quantifiable data, not assumptions.\" Discuss in the light of recent court rulings on backward class lists.",
               "hints": [
-                "Article 279A, voting weights",
-                "Mohit Minerals (2022)",
-                "Compensation disputes, consensus culture",
-                "Suggestions: dispute mechanism, more state voice"
+                "Indra Sawhney, M. Nagaraj, Jarnail Singh on data",
+                "Madras HC ruling on lack of data",
+                "Role of State Backward Classes Commissions",
+                "Periodic review and exclusion of advanced groups"
               ]
             },
             {
               "type": "Prelims",
-              "q": "Consider the following about a Money Bill: 1. It can be introduced only in the Lok Sabha. 2. The Rajya Sabha can reject it. 3. The President can return it for reconsideration. Which is/are correct? (a) 1 only (b) 1 and 2 (c) 2 and 3 (d) 1, 2 and 3",
+              "q": "Consider: 1. Scheduled Tribe status is lost on conversion to any religion. 2. Scheduled Caste status under the 1950 Order is limited to Hindus, Sikhs and Buddhists. Which is/are correct?",
               "hints": [
-                "Answer: (a). The Rajya Sabha can only recommend changes, and the President cannot return a Money Bill."
+                "Answer: 2 only. ST status is not tied to religion; SC status is limited by Paragraph 3 of the 1950 Order."
               ]
             }
           ],
           "keywords": [
-            "GST Council",
-            "Article 279A",
-            "Money Bill",
-            "Decriminalisation",
-            "Jan Vishwas",
-            "Cooperative federalism"
+            "Article 341",
+            "Paragraph 3",
+            "Soosai case",
+            "Article 342A",
+            "Balakrishnan Commission",
+            "quantifiable data"
           ]
         },
         "gs3": {
           "label": "GS III",
-          "area": "Internal security · Cyber crime",
-          "topic": "'Digital arrest' scams: organised cyber fraud and India's response",
-          "why": "An MHA status report to the Supreme Court says more than 21,900 'digital arrest' complaints involving over Rs 647 crore were filed between January and August 2026. Fraudsters pose as police or investigators on video calls to frighten victims, often elderly, into transferring money, and much of the network runs from Southeast Asia.",
+          "area": "Economy · Banking & monetary policy",
+          "topic": "Tight banking liquidity and the RBI's liquidity toolkit",
+          "why": "Banking system liquidity slipped into a large deficit in December as advance tax and GST payments, a swelling government cash balance and fast loan growth drained funds, pushing short-term rates above the policy rate. Liquidity management is a favourite Prelims and Mains theme.",
           "news": [
             {
-              "title": "21,900 digital arrest complaints cost Indians Rs 647 crore in eight months, MHA tells Supreme Court",
-              "source": "The420.in",
-              "date": "",
-              "url": "https://the420.in/digital-arrest-fraud-supreme-court-mha-i4c/"
+              "title": "Banking liquidity crunch: causes and tools",
+              "source": "Drishti IAS",
+              "date": "2026-12-26",
+              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/26-12-2026"
             }
           ],
           "points": [
-            "There is no such thing as a 'digital arrest' in Indian law; police do not arrest or question people over video calls or demand money to settle cases.",
-            "Modus operandi: fake notices, spoofed numbers, impersonation of police, CBI or customs, and 'mule' bank accounts to move money quickly.",
-            "I4C (Indian Cyber Crime Coordination Centre, under MHA) analysis indicates a large share of these operations originate from Southeast Asian scam centres.",
-            "Response: helpline 1930 and cybercrime.gov.in, the Citizen Financial Cyber Fraud Reporting and Management System, Sanchar Saathi and Chakshu for reporting fraud calls, and blocking of SIMs and devices.",
-            "The Supreme Court asked the CBI to lead a pan-India probe in December 2025 and has pressed banks on due diligence for suspicious transactions.",
-            "Gaps: low awareness, slow fund freezing, cross-border jurisdiction, and trafficking of workers into scam compounds abroad."
+            "Liquidity = surplus or deficit of funds in the banking system, measured by the RBI's net injection or absorption under the Liquidity Adjustment Facility (LAF).",
+            "Drains: quarterly advance tax (mid-December), GST outflows, government cash parked with the RBI, rising currency demand, RBI selling dollars to support the rupee, and loans growing faster than deposits.",
+            "Corridor: Standing Deposit Facility (floor, repo minus 25 bps), policy repo rate, Marginal Standing Facility (ceiling, repo plus 25 bps); the weighted average call rate (WACR) is the operating target.",
+            "Tools to inject: variable rate repo auctions, open market purchases of government bonds, FX buy/sell swaps, CRR cuts and longer-term repos.",
+            "Why it matters: a deficit raises short-term rates and borrowing costs, weakens transmission and can slow credit to MSMEs.",
+            "Structural fix: better government cash management, deposit mobilisation by banks and predictable RBI operations."
           ],
           "facts": [
-            "1930 is the national helpline for reporting cyber financial fraud.",
-            "I4C was set up by the Ministry of Home Affairs to coordinate the fight against cyber crime across agencies and states."
+            "The Standing Deposit Facility, introduced in April 2022, lets the RBI absorb liquidity without giving collateral and forms the floor of the LAF corridor.",
+            "The Marginal Standing Facility rate is set 25 basis points above the policy repo rate."
           ],
           "questions": [
             {
               "type": "Mains · 250 words",
-              "q": "'Digital arrest' scams show how organised crime has adapted to the digital economy. Analyse the challenges and suggest a multi-pronged strategy.",
+              "q": "What causes liquidity deficits in the Indian banking system? Discuss the instruments available to the RBI and their impact on monetary transmission.",
               "hints": [
-                "Modus operandi and victims",
-                "Transnational links, mule accounts",
-                "Institutions: I4C, 1930, CFCFRMS, Sanchar Saathi",
-                "Banks' duty, awareness, international cooperation"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Discuss the role of banks and telecom companies in preventing cyber-enabled financial fraud.",
-              "hints": [
-                "Know-your-customer, mule account detection",
-                "Transaction cooling periods, alerts",
-                "SIM verification, spoof call blocking",
-                "Liability and customer protection"
+                "Drains: tax outflows, govt balances, currency, FX intervention, credit-deposit gap",
+                "LAF corridor: SDF, repo, MSF; WACR target",
+                "Tools: VRR, OMO, swaps, CRR",
+                "Transmission via EBLR and MCLR"
               ]
             },
             {
               "type": "Prelims",
-              "q": "With reference to cyber fraud in India, the number '1930' refers to: (a) CERT-In incident code (b) national helpline for cyber financial fraud (c) TRAI do-not-disturb code (d) RBI ombudsman number",
+              "q": "If the RBI sells US dollars in the foreign exchange market to support the rupee, what is the immediate effect on rupee liquidity in the banking system?",
               "hints": [
-                "Answer: (b). 1930 is the helpline for reporting cyber financial fraud, run under I4C."
+                "Answer: it falls. Banks pay rupees to buy the dollars, so rupees are withdrawn from the system."
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "A widening gap between credit growth and deposit growth poses risks to banks. Examine.",
+              "hints": [
+                "Rising credit-deposit ratio",
+                "Reliance on costly bulk deposits and CDs",
+                "Asset-liability mismatch, liquidity coverage ratio",
+                "Measures: deposit products, digital outreach"
               ]
             }
           ],
           "keywords": [
-            "Digital arrest",
-            "I4C",
-            "1930 helpline",
-            "Mule accounts",
-            "Cyber fraud",
-            "Sanchar Saathi"
+            "LAF",
+            "SDF",
+            "MSF",
+            "WACR",
+            "OMO",
+            "credit-deposit ratio"
           ]
         },
         "gs4": {
           "label": "GS IV",
-          "area": "Ethics · Duty of care",
-          "topic": "A bank officer, a frightened customer and a 'digital arrest' call",
-          "why": "Digital arrest scams succeed because victims are scared and isolated, and the last line of defence is often a bank employee. This raises an ethical question: how far should an officer go to protect a customer who insists on making a transfer?",
+          "area": "Ethics · Public health & persuasion",
+          "topic": "Vaccine hesitancy, consent and the duty to inform",
+          "why": "India's single-dose HPV vaccination drive for adolescent girls depends on parental consent, and rumours can derail it. It raises the ethics of persuasion versus pressure, and of an officer's duty to protect public health while respecting autonomy.",
           "news": [
             {
-              "title": "21,900 digital arrest complaints cost Indians Rs 647 crore in eight months, MHA tells Supreme Court",
-              "source": "The420.in",
-              "date": "",
-              "url": "https://the420.in/digital-arrest-fraud-supreme-court-mha-i4c/"
+              "title": "Women-led development review: HPV vaccination drive",
+              "source": "PIB via Drishti IAS",
+              "date": "2026-12-29",
+              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/29-12-2026"
+            },
+            {
+              "title": "Five minutes with an AI chatbot changed a third of people's minds",
+              "source": "ScienceDaily",
+              "date": "2026-12-24",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
             }
           ],
           "points": [
-            "Duty of care: officials and professionals owe more than rule-following to vulnerable people they serve.",
-            "Autonomy versus protection: respect the customer's right to use their money, but act when there are clear signs of coercion.",
-            "Empathy and calm communication break the fraudster's hold better than lectures.",
-            "Rule of law: follow bank procedures, alert the cyber cell (1930) and record the steps taken.",
-            "Courage: delaying a transaction may annoy the customer or a superior, but preventing harm is the right course.",
-            "Systems thinking: share the pattern with the branch and head office so others are protected."
+            "Autonomy and informed consent are central to medical ethics; for minors, parental consent plus the child's assent is the norm.",
+            "Beneficence and justice: vaccination protects the individual and, through high coverage, reduces disease burden among the poor who lack screening access.",
+            "Persuasion is ethical when it is truthful, respectful and transparent; coercion, inducement or shaming violate dignity and erode trust.",
+            "Trust is built locally: ASHAs, teachers, doctors and community and religious leaders are more persuasive than official notices.",
+            "Misinformation must be countered quickly with facts, open meetings and a clear process for adverse-event reporting (AEFI).",
+            "Values: empathy, compassion, integrity, objectivity and accountability."
           ],
           "facts": [
-            "Compassion and empathy towards the weaker sections are among the foundational values for civil services listed in UPSC's GS IV syllabus.",
-            "Gandhi's talisman asks us to recall the poorest and weakest person we have seen and ask whether our next step will help them."
+            "Adverse events following immunisation (AEFI) in India are monitored through a surveillance system with district AEFI committees.",
+            "Nudge theory (Thaler and Sunstein, 2008) suggests changing defaults and presentation rather than using compulsion."
           ],
           "questions": [
             {
               "type": "Case study · 250 words",
-              "q": "You are the manager of a bank branch in a small town. A 72-year-old retired teacher, visibly anxious, asks to break his fixed deposits and transfer Rs 38 lakh to an unknown account 'immediately'. He keeps checking his phone, says officers from a central agency are 'watching on video' and refuses to explain. Bank rules allow the transfer, and he becomes angry when questioned. What are the ethical issues, what options do you have, and what will you do?",
+              "q": "You are the District Magistrate. Two weeks into the school-based HPV vaccination drive, a viral video falsely claims the vaccine causes infertility. Consent forms drop sharply; a few parents complain that teachers pressured children; the State has asked for 90% coverage by month-end. A local leader offers to 'make parents sign'. What are your options and what will you do?",
               "hints": [
-                "Stakeholders: customer, family, bank, police, the fraudsters' other victims",
-                "Options: process as asked; refuse outright; delay politely, talk privately, call family and 1930",
-                "Chosen course: calm private conversation, explain that 'digital arrest' does not exist, place a lawful hold, report to the cyber cell",
-                "Values: duty of care, empathy, integrity, respect for autonomy, courage"
+                "Stakeholders: girls, parents, teachers, health staff, State, local leader",
+                "Options: push targets, pause and rebuild trust, use the leader's pressure",
+                "Chosen course: stop coercion, fact-check, AEFI transparency, ASHA and doctor outreach, revise timeline honestly",
+                "Values: autonomy, beneficence, honesty, accountability"
               ]
             },
             {
               "type": "Mains · 150 words",
-              "q": "“Empathy without action is just sentiment.” Explain with reference to public service delivery.",
+              "q": "Distinguish between persuasion and manipulation. When is it ethical for the State to 'nudge' citizens?",
               "hints": [
-                "Meaning of empathy and compassion",
-                "Examples: helping the elderly, disabled, victims",
-                "Institutional empathy: grievance systems",
-                "Limits: fairness, rules"
+                "Respect for rational agency",
+                "Transparency test: would it work if disclosed?",
+                "Examples: organ donation defaults, sanitation campaigns",
+                "Limits: no deception, freedom to opt out"
               ]
             }
           ],
           "keywords": [
-            "Duty of care",
-            "Empathy",
-            "Autonomy",
-            "Vulnerable citizens",
-            "Moral courage"
+            "informed consent",
+            "autonomy",
+            "beneficence",
+            "nudge",
+            "trust",
+            "vaccine hesitancy"
           ]
         },
         "essay": {
           "label": "Essay",
-          "area": "Essay · themes of the week",
-          "topic": "Truth, trust, institutions and memory: essay themes from this week",
-          "why": "This week's news offers rich essay material: excavations recovering a buried past, a UN deadlock solved by a stop-gap leader, tax reform built on trust instead of fear, and philosophers honoured for defending truth as the goal of inquiry.",
+          "area": "Essay · Themes from the week",
+          "topic": "Dignity, difference, risk and restraint: essay themes from this week",
+          "why": "This week's news — sanitation workers' safety, debates on conversion and quotas, calls for gender-neutral laws, strikes on Cuba and a fragile New Year truce in Ukraine — points to deep questions about equality, dignity and the limits of power.",
           "news": [
             {
-              "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-              "source": "Al Jazeera",
-              "date": "2026-12-23",
-              "url": "https://aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+              "title": "US strikes in Havana; UN Security Council meets",
+              "source": "Reuters / Euronews",
+              "date": "2026-12-28",
+              "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
             },
             {
-              "title": "Misak wins SSHRC Gold Medal",
-              "source": "Daily Nous",
-              "date": "2026-12-02",
-              "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/"
-            },
-            {
-              "title": "Lok Sabha passes three GST amendment bills to scrap arrest powers of tax officers",
-              "source": "Deccan Herald",
+              "title": "What is a non-foolish risk?",
+              "source": "Aeon",
               "date": "2026-12-24",
-              "url": "https://deccanherald.com/india/lok-sabha-passes-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold-4266344"
+              "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
             }
           ],
           "points": [
-            "Theme 1: “Truth is what survives honest inquiry” (pragmatism, science, journalism, administration).",
-            "Theme 2: “When consensus fails, institutions must still work” (UN deadlock, coalition politics, constitutional conventions).",
-            "Theme 3: “Fear is a poor instrument of governance” (decriminalisation, trust-based regulation, citizen dignity).",
-            "Theme 4: “The past is never dead; it lies buried, waiting to be read” (archaeology, identity, humility in history).",
-            "Outline method: open with an anecdote, define the idea, explore it across individual, social, political, economic and global levels, add counter-views, and end with a hopeful synthesis.",
-            "Use Indian examples (Keeladi, GST Council, RTI) alongside global ones (UN, scientific method)."
+            "Theme 1: \"Equality is not sameness; justice lies in seeing difference.\" (reservations, gender-neutral laws)",
+            "Theme 2: \"The dignity of a society is measured at its sewers, not its skyline.\" (sanitation workers)",
+            "Theme 3: \"Power that cannot restrain itself invites its own limits.\" (use of force, international law)",
+            "Theme 4: \"Not all risks are reckless; not all caution is wise.\" (risk and practical wisdom)",
+            "Outline for any theme: anecdote, meaning of the statement, historical and philosophical view, Indian examples, global examples, counter-view, synthesis and hopeful close.",
+            "Use dimensions: social, economic, political, ethical, technological, international."
           ],
           "facts": [
-            "Tip: write a one-line thesis before you start and check every paragraph against it.",
-            "Tip: a counter-argument paragraph followed by a balanced reply shows maturity of thought."
+            "Tip: start with a concrete scene (a worker entering a manhole, a ceasefire countdown) and return to it in the conclusion.",
+            "Tip: give a fair counter-argument before your synthesis; balance earns more than one-sided rhetoric."
           ],
           "questions": [
             {
               "type": "Essay · 1000–1200 words",
-              "q": "Truth is not what we wish to believe, but what survives honest inquiry.",
+              "q": "Equality is not sameness; justice lies in seeing difference.",
               "hints": [
-                "Science and the method of doubt",
-                "Post-truth politics and misinformation",
-                "Gandhi's experiments with truth",
-                "Administration: data, audits, RTI"
+                "Formal vs substantive equality (Article 14, Ambedkar)",
+                "Reservations, disability rights, gender-neutral laws",
+                "Counter: difference can become a label",
+                "Synthesis: equal dignity, different needs"
               ]
             },
             {
               "type": "Essay · 1000–1200 words",
-              "q": "Fear may compel obedience, but only trust builds a nation.",
+              "q": "The dignity of a society is measured at its sewers, not its skyline.",
               "hints": [
-                "Decriminalisation, Jan Vishwas, GST reforms",
-                "Policing and citizen trust",
-                "Trust in institutions and social capital",
-                "Limits: deterrence for serious crime"
+                "Gandhi and Ambedkar on scavenging",
+                "Laws and court rulings vs ground reality",
+                "Technology and mechanisation",
+                "Close: progress as dignity of the last person"
               ]
             },
             {
               "type": "Essay · 1000–1200 words",
-              "q": "Institutions are tested not when everyone agrees, but when no one does.",
+              "q": "Power that cannot restrain itself invites its own limits.",
               "hints": [
-                "UN Secretary-General deadlock",
-                "Constitutional conventions and coalitions",
-                "Federal bargaining in the GST Council",
-                "Designing resilient institutions"
+                "Kautilya, Ashoka after Kalinga",
+                "UN Charter and the use of force",
+                "Domestic: checks and balances",
+                "Close: restraint as strength"
               ]
             }
           ],
           "keywords": [
-            "Truth",
-            "Trust",
-            "Institutions",
-            "Memory",
-            "Inquiry"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "papers": {
-        "gs1": {
-          "label": "GS I",
-          "area": "Modern Indian History · Personalities",
-          "topic": "Madan Mohan Malaviya at 165: education, the press and moderate nationalism",
-          "why": "December 25 marks the birth anniversaries of Pandit Madan Mohan Malaviya (born 1861) and Atal Bihari Vajpayee, observed as Good Governance Day. Malaviya's career links the moderate phase of the national movement, nation-building through education and the rise of the Indian-language press, all recurring UPSC themes.",
-          "news": [
-            {
-              "title": "Atal Bihari Vajpayee Jayanti 2026 and Good Governance Day",
-              "source": "Vajiram & Ravi",
-              "date": "2026-12-25",
-              "url": "https://vajiramandravi.com/current-affairs/atal-bihari-vajpayee-jayanti-2026/"
-            },
-            {
-              "title": "MP government to observe Good Governance Day on Vajpayee's birth anniversary",
-              "source": "Social News XYZ (IANS)",
-              "date": "2026-12-24",
-              "url": "https://www.socialnews.xyz/2026/12/24/mp-govt-to-observe-good-governance-day-across-state-on-vajpayees-birth-anniversary/"
-            }
-          ],
-          "points": [
-            "Born in Allahabad on 25 December 1861; called 'Mahamana'; presided over the Indian National Congress in 1909 and 1918.",
-            "Founded Banaras Hindu University (1916) to blend modern science and technical education with Indian learning; it became one of Asia's largest residential universities.",
-            "Journalism: edited Hindustan, launched the Hindi weekly Abhyudaya (1907) and the English daily The Leader (1909), and later chaired the Hindustan Times.",
-            "Member of the Imperial Legislative Council (1909–1920); campaigned against the indentured labour system and attended the Second Round Table Conference (1931).",
-            "Helped popularise 'Satyameva Jayate' as a national motto; awarded the Bharat Ratna posthumously (announced 2014) along with Atal Bihari Vajpayee.",
-            "Exam angle: shows the moderates' faith in constitutional methods, education and public opinion as tools of national awakening."
-          ],
-          "facts": [
-            "Banaras Hindu University was founded in 1916 under the Banaras Hindu University Act, 1915.",
-            "Madan Mohan Malaviya and Atal Bihari Vajpayee were both announced for the Bharat Ratna in December 2014."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 150 words",
-              "q": "Assess the role of educational institutions founded by Indians in the late 19th and early 20th centuries in shaping national consciousness.",
-              "hints": [
-                "BHU (Malaviya), Aligarh (Sir Syed), DAV institutions, Fergusson College (Deccan Education Society)",
-                "Modern science plus Indian languages and culture",
-                "Produced leaders, teachers and public opinion",
-                "Limits: elite reach, community lines"
-              ]
-            },
-            {
-              "type": "Mains · 250 words",
-              "q": "The Indian-language press was both a mirror and a maker of the freedom movement. Discuss with examples.",
-              "hints": [
-                "Abhyudaya, Kesari, Amrita Bazar Patrika, Swadesamitran",
-                "Vernacular Press Act, 1878 and resistance to it",
-                "Spread of nationalist ideas to small towns",
-                "Role in Swadeshi and later mass movements"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Which of the following newspapers was founded by Madan Mohan Malaviya? (a) Kesari (b) The Leader (c) Bombay Chronicle (d) Young India",
-              "hints": [
-                "Answer: (b) The Leader — an English daily started from Allahabad in 1909; Kesari was Tilak's, Bombay Chronicle was Pherozeshah Mehta's, Young India was edited by Gandhi."
-              ]
-            }
-          ],
-          "keywords": [
-            "Mahamana",
-            "BHU",
-            "moderates",
-            "vernacular press",
-            "Abhyudaya",
-            "Bharat Ratna"
-          ]
-        },
-        "gs2": {
-          "label": "GS II",
-          "area": "Polity · Judiciary",
-          "topic": "Supreme Court at full strength of 38: judicial capacity, appointments and pendency",
-          "why": "On 22 December 2026 the Supreme Court reached its full sanctioned strength of 38 judges, including the Chief Justice, after Parliament raised the number from 34 earlier this year. The moment invites a closer look at how judges are appointed and whether more judges alone can cut pendency.",
-          "news": [
-            {
-              "title": "Justices Ashwani Kumar Mishra, KM Nataraj take oath; apex court at full strength",
-              "source": "Bar & Bench",
-              "date": "2026-12-22",
-              "url": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
-            },
-            {
-              "title": "Supreme Court reaches full strength of 38, line of CJI succession clear till 2034",
-              "source": "The Week",
-              "date": "2026-12-22",
-              "url": "https://www.theweek.in/news/india/2026/12/22/supreme-court-reaches-full-strength-of-38-line-of-cji-succession-clear-till-2034.amp.html"
-            }
-          ],
-          "points": [
-            "Article 124(1) lets Parliament fix the number of judges by law; it does so through the Supreme Court (Number of Judges) Act, 1956, amended several times (34 in 2019, 38 in 2026).",
-            "Appointments follow the collegium system built by the Second (1993) and Third (1998) Judges cases; the NJAC (99th Amendment) was struck down in 2015.",
-            "Elevation directly from the Bar is permitted under Article 124(3) for a 'distinguished jurist' or an advocate of a High Court for ten years, but is rare.",
-            "More judges help, but pendency also depends on adjournments, vacancies in High Courts and lower courts, government litigation and weak case management.",
-            "Ideas in debate: a revised Memorandum of Procedure, an All India Judicial Service, regional benches or a Court of Appeal, and greater use of technology (e-Courts Phase III).",
-            "Long-term stability: a full bench allows more Constitution Benches to hear pending references."
-          ],
-          "facts": [
-            "The Supreme Court began in 1950 with eight judges (the CJI and seven others) as provided in Article 124(1).",
-            "Article 128 allows retired judges to be requested to sit in the Supreme Court, and Article 127 provides for ad hoc judges."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 150 words",
-              "q": "Increasing the number of judges is necessary but not sufficient to reduce pendency. Discuss.",
-              "hints": [
-                "Vacancies and appointment delays",
-                "Adjournments and procedural delays",
-                "Government as the biggest litigant",
-                "Case management, e-Courts, ADR"
-              ]
-            },
-            {
-              "type": "Mains · 250 words",
-              "q": "Critically examine the collegium system of appointing judges. Is there a case for reviving a reformed judicial appointments commission?",
-              "hints": [
-                "Judges cases 1981, 1993, 1998",
-                "NJAC verdict 2015 and judicial independence",
-                "Concerns: transparency, diversity, delays",
-                "Middle path: MoP reform, secretariat, published criteria"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Who is empowered to increase the number of judges of the Supreme Court of India? (a) The President by order (b) The Chief Justice of India (c) Parliament by law (d) The Union Cabinet",
-              "hints": [
-                "Answer: (c) — Article 124(1) allows Parliament to prescribe a larger number of judges by law; it has done so through the 1956 Act and its amendments."
-              ]
-            }
-          ],
-          "keywords": [
-            "Article 124",
-            "collegium",
-            "NJAC",
-            "pendency",
-            "Memorandum of Procedure",
-            "AIJS"
-          ]
-        },
-        "gs3": {
-          "label": "GS III",
-          "area": "Economy · Inflation & external sector",
-          "topic": "RBI's December Bulletin: high growth, entrenched inflation and a widening current account deficit",
-          "why": "The RBI's December 2026 Bulletin reports 7.9% GDP growth in Q2 FY27 but warns that inflation, above 6% for two months, is becoming broad-based, while the current account deficit widened to 2.0% of GDP. This mix tests the flexible inflation targeting framework and India's external buffers.",
-          "news": [
-            {
-              "title": "RBI December 2026 Bulletin: growth momentum continues, but inflation risks rise",
-              "source": "Zee Business",
-              "date": "2026-12-24",
-              "url": "https://www.zeebiz.com/market-news/news-rbi-december-2026-bulletin-growth-momentum-continues-but-inflation-risks-rise-key-takeaways-407679"
-            },
-            {
-              "title": "Indian economy remains resilient in Q3, but inflationary pressures becoming broad-based: RBI Bulletin",
-              "source": "The Tribune",
-              "date": "2026-12-24",
-              "url": "https://www.tribuneindia.com/news/current-account-deficit/indian-economy-remains-resilient-in-q3-but-inflationary-pressures-becoming-broad-based-rbi-bulletin"
-            }
-          ],
-          "points": [
-            "Flexible inflation targeting: CPI target of 4% with a band of 2–6%, set under Section 45ZA of the RBI Act, 1934 (amended 2016); a six-member MPC sets the repo rate.",
-            "If inflation stays outside the band for three consecutive quarters, the RBI must report to the government on the reasons and remedial steps (Section 45ZN).",
-            "The MPC raised the repo rate by 50 basis points to 6.00% in December; rate hikes cool demand but act with lags and may slow growth.",
-            "'Broad-based' inflation means rising prices beyond food and fuel, visible in core inflation, which raises the risk of wage-price spirals and unanchored expectations.",
-            "A CAD of 2.0% of GDP is usually seen as manageable if financed by stable flows (FDI) rather than volatile portfolio money; high oil prices and a bigger trade deficit are drivers.",
-            "Policy mix: supply-side steps (buffer stocks, import duties, export curbs), fiscal prudence and export promotion alongside monetary tightening."
-          ],
-          "facts": [
-            "The Monetary Policy Committee has six members: three from the RBI including the Governor, and three external members appointed by the Centre.",
-            "India's CPI-based inflation target is 4% with a tolerance band of ±2 percentage points."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "When inflation is driven by supply shocks, monetary tightening alone is a blunt instrument. Discuss in the Indian context.",
-              "hints": [
-                "Food and fuel shocks, imported inflation",
-                "Transmission lags and growth costs",
-                "Role of supply-side and fiscal measures",
-                "Anchoring expectations: credibility of the RBI"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Examine the causes of the widening current account deficit in India and the measures to keep it sustainable.",
-              "hints": [
-                "Oil import bill and trade deficit",
-                "Services exports and remittances as cushions",
-                "FDI vs FPI financing",
-                "Export competitiveness, forex reserves"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Under the RBI Act, 1934, the RBI must report to the Central Government when it fails to meet the inflation target. Failure is defined as inflation outside the tolerance band for: (a) two consecutive months (b) three consecutive months (c) two consecutive quarters (d) three consecutive quarters",
-              "hints": [
-                "Answer: (d) — the Monetary Policy Framework defines failure as average inflation outside the 2–6% band for three consecutive quarters."
-              ]
-            }
-          ],
-          "keywords": [
-            "flexible inflation targeting",
-            "MPC",
-            "repo rate",
-            "core inflation",
-            "current account deficit",
-            "monetary transmission"
-          ]
-        },
-        "gs4": {
-          "label": "GS IV",
-          "area": "Ethics · Good governance & probity",
-          "topic": "Good Governance Day: serving citizens versus chasing targets",
-          "why": "Good Governance Day (25 December) closes Good Governance Week, during which district administrations ran grievance-redressal camps under a 'Prashasan Gaon Ki Ore' style campaign. Such drives can genuinely help citizens, but pressure to report numbers can turn them into box-ticking — a classic ethical tension for officers.",
-          "news": [
-            {
-              "title": "Good Governance Day 2026: date, history and Good Governance Week",
-              "source": "Vajiram & Ravi",
-              "date": "2026-12-25",
-              "url": "https://vajiramandravi.com/current-affairs/good-governance-day-2026/"
-            },
-            {
-              "title": "MP government to observe Good Governance Day across the state",
-              "source": "Social News XYZ (IANS)",
-              "date": "2026-12-24",
-              "url": "https://www.socialnews.xyz/2026/12/24/mp-govt-to-observe-good-governance-day-across-state-on-vajpayees-birth-anniversary/"
-            }
-          ],
-          "points": [
-            "Good governance, as described by the UNDP and the 2nd ARC, rests on accountability, transparency, responsiveness, rule of law, equity and participation.",
-            "Target-driven administration risks 'Goodhart's law': when a measure becomes a target it stops being a good measure (e.g., grievances 'disposed of' without being solved).",
-            "Values at stake: integrity, honesty in reporting, empathy for citizens, courage to tell superiors uncomfortable facts.",
-            "Citizen's Charters, social audits and the Sevottam model help shift focus from outputs (files closed) to outcomes (problems solved).",
-            "Vajpayee's idea of 'raj dharma' — impartial duty of rulers — is often cited as the moral core of good governance."
-          ],
-          "facts": [
-            "Good Governance Day has been observed on 25 December, Atal Bihari Vajpayee's birth anniversary, since 2014.",
-            "The 2nd Administrative Reforms Commission's 12th report was titled 'Citizen Centric Administration – The Heart of Governance'."
-          ],
-          "questions": [
-            {
-              "type": "Case study · 250 words",
-              "q": "You are a District Collector. During Good Governance Week the state has asked every district to report the number of grievances 'resolved' at village camps, and districts will be ranked. Your team has closed 4,000 grievances, but a random check shows that many were closed by simply forwarding them to another office or noting 'beyond jurisdiction'. A top ranking would win your district praise and extra funds. What will you do, and why?",
-              "hints": [
-                "Stakeholders: citizens, your team, the state government, honest reporting",
-                "Options: report as is; quietly improve; report true figures with a correction plan",
-                "Chosen course: report honestly, reopen wrongly closed cases, fix SOPs, explain to superiors",
-                "Values: integrity, accountability, courage, empathy; outcome over output"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "\"Good governance is not a project but a habit.\" Explain with reference to citizen-centric administration.",
-              "hints": [
-                "Institutionalise values not campaigns",
-                "Citizen's Charter, Sevottam, social audit",
-                "Use of technology: CPGRAMS, feedback loops",
-                "Leadership by example"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "What is meant by 'raj dharma'? How is it relevant for public servants today?",
-              "hints": [
-                "Impartial duty of the ruler to all subjects",
-                "Link to constitutional morality and neutrality",
-                "Examples: disaster relief, law and order without bias",
-                "Accountability to the Constitution, not to persons"
-              ]
-            }
-          ],
-          "keywords": [
-            "good governance",
-            "raj dharma",
-            "Goodhart's law",
-            "integrity",
-            "citizen-centric",
-            "Sevottam"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "area": "Essay themes from the week",
-          "topic": "Service, justice, restraint and returning what we take: essay themes from this week",
-          "why": "This week's news offers rich essay material: Good Governance Day and Malaviya's legacy (service through institutions), a Supreme Court at full strength amid heavy pendency (justice delayed), a Kuno cheetah abandoning her cubs (when to intervene in nature), and plastics made from air-borne CO2 (repaying our debt to the planet).",
-          "news": [
-            {
-              "title": "Supreme Court reaches full strength of 38",
-              "source": "Bar & Bench",
-              "date": "2026-12-22",
-              "url": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
-            },
-            {
-              "title": "Kuno cheetah's three cubs go missing; another female adopts the rescued fourth",
-              "source": "Nature World News",
-              "date": "2026-12-07",
-              "url": "https://www.natureworldnews.com/articles/74271/20261207/kuno-cheetah-komg3s-three-cubs-go-missing-another-female-adopts-her-rescued-fourth-cub.htm"
-            },
-            {
-              "title": "RIKEN makes recyclable plastic from CO2 in the air",
-              "source": "EurekAlert!",
-              "date": "2026-12-17",
-              "url": "https://www.eurekalert.org/news-releases/1155575"
-            }
-          ],
-          "points": [
-            "Theme 1 — 'Institutions are the lengthened shadow of individuals': Malaviya and BHU, Vajpayee and rural roads; but institutions must outlive their founders.",
-            "Theme 2 — 'Justice delayed is justice denied, justice hurried is justice buried': balance between speed and fairness; pendency, technology, human judgment.",
-            "Theme 3 — 'Not every problem of nature is ours to solve': humility in conservation, when to intervene (Kuno), ecology vs individual animal welfare.",
-            "Theme 4 — 'What we take from the earth we must learn to return': circular economy, carbon capture, intergenerational equity.",
-            "Outline method: open with a concrete scene, define the idea, explore 5–6 dimensions (political, social, economic, ethical, environmental, global), present counter-views, end with a hopeful synthesis."
-          ],
-          "facts": [
-            "Writing tip: use one story across the essay (e.g., a village grievance camp) and return to it in the conclusion for unity.",
-            "Writing tip: for abstract titles, define key words in the first 150 words so the examiner sees your interpretation clearly."
-          ],
-          "questions": [
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Institutions are the lengthened shadow of individuals, but they must outgrow them.",
-              "hints": [
-                "Founders' vision: Malaviya, Ambedkar, Homi Bhabha",
-                "Personality cults vs rule-bound institutions",
-                "Constitutional bodies and their independence",
-                "Succession and renewal"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Justice hurried is justice buried; justice delayed is justice denied.",
-              "hints": [
-                "Pendency statistics and human cost",
-                "Fast-track courts and risk of error",
-                "Technology and ADR",
-                "Fair process as part of justice"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Not everything in nature needs a human hand.",
-              "hints": [
-                "Rewilding and Project Cheetah",
-                "Conservation by restraint vs active management",
-                "Indigenous practices of coexistence",
-                "Ethics of intervention"
-              ]
-            }
-          ],
-          "keywords": [
-            "institutions",
-            "justice",
+            "equality",
+            "dignity",
             "restraint",
-            "circular economy",
-            "intergenerational equity",
-            "service"
+            "risk",
+            "difference",
+            "justice"
           ]
         }
       }
