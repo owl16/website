@@ -1,6 +1,346 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "papers": {
+        "gs1": {
+          "label": "GS I",
+          "area": "Art & Culture · Ancient History",
+          "topic": "Vaishya Tekri, Ujjain: a giant buried stupa and the Buddhist architecture of the Mauryan age",
+          "why": "The ASI resumed excavation at Vaishya Tekri in Ujjain in December 2026, roughly nine decades after a 1938–39 dig, following a ground-penetrating radar survey. The site is popularly linked to Ashoka and his wife Devi of Vidisha, though scholars note the attribution is not yet proven, making it a live case of how archaeology tests tradition.",
+          "news": [
+            {
+              "title": "ASI resumes Ujjain Buddhist site excavation after 87 years, eyes buried stupa",
+              "source": "Deccan Chronicle",
+              "date": "2026-12-20",
+              "url": "https://www.deccanchronicle.com/nation/asi-resumes-ujjain-buddhist-site-excavation-after-87-years-eyes-buried-stupa-2015561"
+            },
+            {
+              "title": "Vaishya Tekri: Ujjain's ancient stupa returns to the archaeological spotlight",
+              "source": "Outlook Traveller",
+              "date": "2026-12",
+              "url": "https://www.outlooktraveller.com/News/vaishya-tekri-ujjains-ancient-stupa-returns-to-the-archaeological-spotlight-after-90-years"
+            }
+          ],
+          "points": [
+            "Ujjain was the capital of Avanti, one of the sixteen Mahajanapadas, and a hub on routes linking the Gangetic plain to the western ports.",
+            "Buddhist tradition says Ashoka served as viceroy at Ujjain before becoming emperor and married Devi of Vidisha, mother of Mahendra and Sanghamitra.",
+            "Stupa anatomy: anda (dome), harmika (railed box on top), chhatra (umbrella), medhi (raised terrace), vedika (railing), toranas (gateways) and pradakshina path.",
+            "Sanchi's Great Stupa was begun under Ashoka in brick, enlarged in stone under the Shungas, and given carved toranas in the Satavahana period.",
+            "The 1938–39 report estimated Vaishya Tekri's base at about 350 feet — far wider than Sanchi — but this awaits modern confirmation.",
+            "Lesson for answers: separate literary tradition from archaeological evidence; dating needs stratigraphy, inscriptions, coins and scientific methods."
+          ],
+          "facts": [
+            "Sanchi's Buddhist monuments were inscribed as a UNESCO World Heritage Site in 1989.",
+            "The harmika is the railed platform on top of the stupa dome, from which the chhatra (umbrella) rises."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "Trace the evolution of stupa architecture in India from the Mauryan to the Satavahana period, with examples.",
+              "hints": [
+                "Mauryan brick stupas and Ashoka's patronage",
+                "Shunga stone casing and railings at Sanchi and Bharhut",
+                "Satavahana-era carved toranas and Amaravati",
+                "Symbolism: aniconic depiction of the Buddha"
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Archaeology often confirms, corrects or challenges literary traditions about the past. Discuss with reference to recent excavations in India.",
+              "hints": [
+                "Vaishya Tekri: Ashoka tradition vs evidence",
+                "Keeladi and Sangam literature",
+                "Scientific dating: radiocarbon, GPR, DNA",
+                "Need for open data and peer review"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "In a Buddhist stupa, which part is the railed box-like structure on top of the dome? (a) Medhi (b) Harmika (c) Torana (d) Vedika",
+              "hints": [
+                "Answer: (b) Harmika — it sits atop the anda and supports the chhatra; medhi is the base terrace, vedika the railing and torana the gateway."
+              ]
+            }
+          ],
+          "keywords": [
+            "Vaishya Tekri",
+            "Stupa architecture",
+            "Avanti",
+            "Ashoka",
+            "Sanchi",
+            "ASI"
+          ]
+        },
+        "gs2": {
+          "label": "GS II",
+          "area": "International Relations · Trade",
+          "topic": "The India–EU Free Trade Agreement: market access, sensitive sectors and the CBAM challenge",
+          "why": "India and the European Union signed their FTA in Brussels on 16 December 2026, nearly two decades after talks began; the European Parliament still has to vote before it can apply. It is among India's most important trade agreements, but the EU's Carbon Border Adjustment Mechanism (CBAM) could erode tariff gains for Indian steel and aluminium.",
+          "news": [
+            {
+              "title": "India-EU FTA covers €180 billion in annual trade, but carbon costs could erode tariff gains",
+              "source": "Down To Earth",
+              "date": "2026-12",
+              "url": "https://www.downtoearth.org.in/climate-change/india-eu-fta-covers-180-billion-in-annual-trade-but-carbon-costs-could-erode-tariff-gains"
+            },
+            {
+              "title": "India secures EU carbon-rule safeguards, funding alongside landmark trade pact",
+              "source": "Khaleej Times",
+              "date": "2026-12",
+              "url": "https://www.khaleejtimes.com/world/india-secures-eu-carbon-rule-safeguards-funding-alongside-landmark-trade-pact"
+            }
+          ],
+          "points": [
+            "Timeline: talks on a Broad-based Trade and Investment Agreement began in 2007, stalled in 2013, relaunched in 2022, politically concluded in January 2026 and signed in December 2026.",
+            "Gains: reported duty-free access for most Indian exports by value once in force — textiles, leather, gems, pharmaceuticals, engineering goods and services stand to benefit.",
+            "Sensitive sectors: the EU kept tariffs on items such as beef, poultry meat, rice and sugar, showing how farm lines remain the hardest part of any FTA.",
+            "CBAM: in its definitive phase from 2026, it prices embedded carbon in imports of steel, aluminium, cement, fertilisers, electricity and hydrogen — the FTA does not exempt Indian exports.",
+            "Other tracks: separate negotiations on an investment protection agreement and a GI agreement were launched in 2022; the EU–India Trade and Technology Council covers tech and supply chains.",
+            "Way ahead: green steel and carbon pricing at home (Carbon Credit Trading Scheme), MSME compliance support, and using the FTA for supply-chain diversification."
+          ],
+          "facts": [
+            "The EU's CBAM moved from a reporting-only transitional phase (Oct 2023–Dec 2025) to its definitive phase from 1 January 2026.",
+            "India–EU FTA negotiations were first launched in 2007."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "The India–EU FTA opens markets but leaves non-tariff barriers such as CBAM in place. Examine the opportunities and challenges for Indian exporters.",
+              "hints": [
+                "Tariff gains for labour-intensive sectors",
+                "CBAM, deforestation and product standards",
+                "MSME compliance costs",
+                "Green industrial policy as response"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "What is the Carbon Border Adjustment Mechanism? Is it a climate measure or a trade barrier? Discuss from India's perspective.",
+              "hints": [
+                "Carbon leakage logic",
+                "CBDR-RC and UNFCCC principles",
+                "WTO consistency questions",
+                "India's domestic carbon market"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Which of the following sectors is NOT covered by the EU's Carbon Border Adjustment Mechanism in its initial scope? (a) Cement (b) Fertilisers (c) Textiles (d) Aluminium",
+              "hints": [
+                "Answer: (c) Textiles — CBAM initially covers iron and steel, aluminium, cement, fertilisers, electricity and hydrogen."
+              ]
+            }
+          ],
+          "keywords": [
+            "India–EU FTA",
+            "CBAM",
+            "Market access",
+            "Non-tariff barriers",
+            "TTC",
+            "Supply-chain diversification"
+          ]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Disaster Management · Agriculture",
+          "topic": "Drought relief and disaster finance: how SDRF, NDRF and the drought manual work",
+          "why": "On 30 December 2026 the Centre sanctioned ₹3,957.83 crore for Karnataka's Kharif 2026 drought after a high-level committee chaired by the Union Home Minister approved it; the state had sought about ₹22,400 crore. The gap between demands and releases is a recurring federal flashpoint and a staple of GS III disaster management.",
+          "news": [
+            {
+              "title": "Karnataka drought: Centre approves Rs 3,957 crore relief package",
+              "source": "Deccan Herald",
+              "date": "2026-12-30",
+              "url": "https://www.deccanherald.com/india/karnataka/centre-sanctions-rs-3957-crore-drought-aid-for-karnataka-4272909"
+            },
+            {
+              "title": "Hold panel meeting fast, approve drought aid: CM's letter to Amit Shah",
+              "source": "Deccan Herald",
+              "date": "2026-12",
+              "url": "https://www.deccanherald.com/india/karnataka/hold-panel-meeting-fast-approve-drought-aid-cm-shivakumars-letter-to-amit-shah-4271753"
+            }
+          ],
+          "points": [
+            "Drought types: meteorological (rainfall deficit), hydrological (surface and groundwater), agricultural (soil moisture and crop stress) and socio-economic.",
+            "Declaration: states declare drought using the Manual for Drought Management (2016, updated 2020) — rainfall deviation, dry spells, vegetation indices, soil moisture and crop sown area.",
+            "Funding: the Disaster Management Act, 2005 provides for the NDRF (Section 46) and SDRF (Section 48); states first use SDRF, and NDRF tops up severe disasters after a central team's assessment.",
+            "The Centre contributes 75% of SDRF for most states and 90% for north-eastern and Himalayan states.",
+            "Relief norms pay input subsidy per hectare for crop loss, not full compensation, so states often top up from their own budgets.",
+            "Resilience: crop diversification, micro-irrigation (PMKSY), watershed works, PMFBY insurance claims on time, and drought-proofing through MGNREGA works."
+          ],
+          "facts": [
+            "The NDRF is constituted under Section 46 and the SDRF under Section 48 of the Disaster Management Act, 2005.",
+            "The High-Level Committee that approves NDRF assistance to states is chaired by the Union Home Minister."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "Drought relief in India is reactive and inadequate. Critically examine the disaster finance architecture and suggest a shift towards drought resilience.",
+              "hints": [
+                "SDRF/NDRF norms and delays",
+                "Finance Commission's mitigation funds",
+                "Crop insurance gaps",
+                "Watershed and water budgeting"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Differentiate between meteorological, hydrological and agricultural drought. Why can an area face agricultural drought despite near-normal rainfall?",
+              "hints": [
+                "Timing and distribution of rain",
+                "Soil moisture and dry spells",
+                "Groundwater depletion",
+                "Cropping choices"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Consider: 1. NDRF is constituted under the Disaster Management Act, 2005. 2. The Centre bears the full cost of SDRF for all states. Which is/are correct? (a) 1 only (b) 2 only (c) Both (d) Neither",
+              "hints": [
+                "Answer: (a) 1 only — the Centre's share in SDRF is 75% for general states and 90% for NE and Himalayan states, not 100%."
+              ]
+            }
+          ],
+          "keywords": [
+            "Drought",
+            "SDRF",
+            "NDRF",
+            "Drought Manual",
+            "Fiscal federalism",
+            "Drought proofing"
+          ]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics in public administration",
+          "topic": "Rejected forest rights claims: targets, due process and the voice of the Gram Sabha",
+          "why": "In a Rajya Sabha debate on tribal rights on 29 December 2026, a member cited figures that over 18 lakh of about 54 lakh forest rights claims had been rejected, and members questioned implementation of the Forest Rights Act and PESA. Mass rejections without reasons raise ethical questions of fairness, empathy towards the vulnerable and the duty to give reasons.",
+          "news": [
+            {
+              "title": "Opposition MPs flag Chhattisgarh Assembly incident, allege denial of tribal rights in Rajya Sabha debate",
+              "source": "The Kashmir Images",
+              "date": "2026-12-29",
+              "url": "https://thekashmirimages.com/2026/12/29/opposition-mps-flag-chhattisgarh-assembly-incident-allege-denial-of-tribal-rights-in-rajya-sabha-debate/"
+            }
+          ],
+          "points": [
+            "The FRA, 2006 recognises individual and community forest rights; the Gram Sabha initiates the process, followed by sub-divisional and district-level committees.",
+            "Ethical issues: rejection without hearing violates natural justice (audi alteram partem) and the duty to give reasons.",
+            "Evidence rules: the FRA rules allow varied proof, including elders' statements; insisting only on documents disadvantages oral cultures.",
+            "Values: justice, empathy and compassion for the weakest, impartiality, and courage to resist pressure for quick 'disposal' targets.",
+            "Conflict of interest: forest and revenue departments may see recognised rights as loss of control — the officer must act as a neutral arbiter.",
+            "Good practice: written reasons, appeals, help desks, use of satellite imagery as supporting evidence, and periodic review of rejected claims."
+          ],
+          "facts": [
+            "Audi alteram partem ('hear the other side') is a core principle of natural justice that applies to administrative decisions.",
+            "Under the Forest Rights Act, 2006, the Gram Sabha is the authority that initiates determination of forest rights."
+          ],
+          "questions": [
+            {
+              "type": "Case study · 250 words",
+              "q": "You are the Sub-Divisional Officer chairing a forest rights committee. Your district is under pressure to 'clear the backlog' before a review meeting. You find hundreds of claims recommended by Gram Sabhas being rejected by forest officials for 'lack of documents', even where elders and village maps support occupation. Rejecting them meets the target; reviewing them properly will take months and annoy seniors. What will you do? Identify the stakeholders, ethical issues and your course of action.",
+              "hints": [
+                "Stakeholders: forest dwellers, Gram Sabhas, forest department, district administration, conservation interests",
+                "Issues: natural justice, rule of law vs targets, empathy, integrity",
+                "Options: rubber-stamp, defer everything, or reasoned review with timelines",
+                "Chosen course: transparent re-verification camps, written reasons, inform seniors honestly with a realistic plan"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "'Speed without fairness is not efficiency.' Discuss in the context of welfare and rights delivery.",
+              "hints": [
+                "Target-driven administration",
+                "Natural justice and reasoned orders",
+                "Exclusion errors",
+                "Citizen charters and grievance redress"
+              ]
+            }
+          ],
+          "keywords": [
+            "Natural justice",
+            "Forest Rights Act",
+            "Empathy",
+            "Reasoned orders",
+            "Gram Sabha",
+            "Administrative integrity"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "area": "Essay themes from this week's news",
+          "topic": "Peace, trade, memory and care: essay themes from the year's last week",
+          "why": "Short truces in Ukraine, an emergency UN debate on Cuba, a long-awaited India–EU trade deal, a buried stupa in Ujjain and drought relief in Karnataka all raise timeless questions. They suggest essays on peace and justice, interdependence, our inheritance from the past and caring for the vulnerable.",
+          "news": [
+            {
+              "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+              "source": "US News (Reuters)",
+              "date": "2026-12-30",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+            },
+            {
+              "title": "UN Security Council airs condemnations but takes no action on Cuba strike",
+              "source": "ITV News",
+              "date": "2026-12-29",
+              "url": "https://www.itv.com/news/2026-12-29/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it"
+            }
+          ],
+          "points": [
+            "Theme 1 — 'A truce buys time; only justice buys peace': ceasefires vs settlements, Ashoka after Kalinga, Versailles vs the Marshall Plan.",
+            "Theme 2 — 'Nations that trade together rarely go to war — or do they?': the India–EU deal, interdependence and its limits (1914, sanctions).",
+            "Theme 3 — 'The past is not dead; it is buried and waiting': archaeology, identity, and the duty to read evidence honestly.",
+            "Theme 4 — 'A society is judged by how it treats those who have the least': drought-hit farmers, forest dwellers, the homeless in winter.",
+            "Structure: anecdote → thesis → dimensions (political, economic, social, ethical, environmental, personal) → counter-view → synthesis → hopeful conclusion.",
+            "Use Indian thought: Gandhi on non-violence as strength, the Gita on duty, Ambedkar on constitutional morality, Tagore on the narrow walls of nationalism."
+          ],
+          "facts": [
+            "Writing tip: open with a concrete image (a soldier's New Year call home during a truce) and return to it in the conclusion for a circular structure.",
+            "Writing tip: give every dimension one Indian and one global example; balance beats a one-sided argument."
+          ],
+          "questions": [
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "A truce buys time; only justice buys peace.",
+              "hints": [
+                "Negative vs positive peace (Johan Galtung)",
+                "Kalinga and Ashoka's dhamma",
+                "Post-war orders: Versailles vs Marshall Plan",
+                "Domestic peace: justice for marginalised groups"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Interdependence is the new name of security.",
+              "hints": [
+                "Trade deals and supply chains",
+                "Weaponised interdependence and sanctions",
+                "Climate, pandemics as shared threats",
+                "India's multi-alignment"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "The measure of a civilisation is how it treats its weakest members.",
+              "hints": [
+                "Gandhi's talisman",
+                "Constitutional DPSPs",
+                "Disaster relief and dignity",
+                "Individual compassion vs institutional justice"
+              ]
+            }
+          ],
+          "keywords": [
+            "Positive peace",
+            "Justice",
+            "Interdependence",
+            "Heritage",
+            "Compassion",
+            "Antyodaya"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "papers": {

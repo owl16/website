@@ -1,7 +1,31 @@
 {
   "philosophy": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "paper": "GS IV · Ethics",
+        "topic": "Killer robots and moral responsibility: ethics of lethal autonomous weapons",
+        "summary": "Lethal autonomous weapon systems (LAWS) can select and attack targets without a human decision at the moment of force. States meeting under the CCW in Geneva agreed in November 2026 only to 'elaborate' an instrument by 2028, not to negotiate a binding treaty, keeping alive the ethical question of who answers for a machine's killing.",
+        "points": [
+          "Responsibility gap: if a machine errs, blame is diffused among programmer, commander and state; ethics demands someone remain answerable.",
+          "Deontology: delegating a decision to kill to an algorithm treats human life as a data point and offends human dignity.",
+          "Consequentialist case for LAWS (fewer soldier deaths, faster defence) must be weighed against escalation, arms races and misuse by non-state actors.",
+          "IHL principles of distinction, proportionality and precaution need contextual judgement that current AI cannot reliably supply.",
+          "'Meaningful human control' is the widely used standard: humans should set limits, supervise and be able to abort.",
+          "For administrators: the same logic applies to algorithmic decisions on welfare, policing or credit — automation must not erase accountability."
+        ],
+        "fact": "The Convention on Certain Conventional Weapons (CCW) was adopted in 1980; its Group of Governmental Experts has discussed LAWS since 2017.",
+        "question": "'Automation can transfer a task but not a responsibility.' Discuss with reference to autonomous weapons and algorithmic governance. (150 words)",
+        "keywords": [
+          "LAWS",
+          "Responsibility gap",
+          "Meaningful human control",
+          "Human dignity",
+          "IHL",
+          "CCW"
+        ]
+      },
       {
         "date": "2026-12-30",
         "paper": "GS IV · Ethics",
@@ -28,8 +52,32 @@
     ]
   },
   "chemistry": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "paper": "GS III · Science & Technology",
+        "topic": "Biomineralisation and AI-designed proteins: nature's way of making materials",
+        "summary": "Living things build bones, teeth and shells by using proteins to control how minerals crystallise (biomineralisation). In December 2026 researchers reported computer-designed proteins that direct the growth of hydroxyapatite, zinc oxide and hematite, opening a route to low-energy manufacturing of medical and electronic materials.",
+        "points": [
+          "Biomineralisation: organisms control nucleation, shape and orientation of crystals at body temperature and normal pressure.",
+          "Hydroxyapatite, a calcium phosphate, is the main mineral of bone and tooth enamel; templated growth could aid bone repair and dental care.",
+          "Designed interfaces produced hematite (Fe2O3) where magnetite (Fe3O4) normally forms, showing proteins can pick which mineral phase grows.",
+          "Zinc oxide is a wide-bandgap semiconductor used in sensors, LEDs and UV filters; room-temperature synthesis could cut energy use.",
+          "Builds on computational protein design, recognised by the 2024 Chemistry Nobel to David Baker (shared with Demis Hassabis and John Jumper for structure prediction).",
+          "India link: fits the BioE3 policy's focus on biomanufacturing and smart proteins, and the National Quantum and Semiconductor Missions' need for new materials."
+        ],
+        "fact": "The 2024 Nobel Prize in Chemistry was awarded half to David Baker for computational protein design and half to Demis Hassabis and John Jumper for protein structure prediction.",
+        "question": "What is biomineralisation? Discuss how protein design and AI can transform materials manufacturing, with potential applications for India. (150 words)",
+        "keywords": [
+          "Biomineralisation",
+          "Hydroxyapatite",
+          "Protein design",
+          "Hematite",
+          "BioE3",
+          "Green manufacturing"
+        ]
+      },
       {
         "date": "2026-12-30",
         "paper": "GS III · Science & Technology",
@@ -56,8 +104,32 @@
     ]
   },
   "pharma": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "paper": "GS II · Health / GS III",
+        "topic": "Orphan drugs and market exclusivity: rewarding innovation without pricing out patients",
+        "summary": "About 30 rare disease drugs were approved by the US FDA in 2026, while the EMA refused one medicine because a rival held orphan market exclusivity. Orphan incentives spur research for small patient groups but can create monopolies and very high prices — a central challenge for India's rare disease policy.",
+        "points": [
+          "Orphan status rewards developers for diseases that affect few people: tax credits, fee waivers and years of market exclusivity.",
+          "US Orphan Drug Act (1983) gives 7 years' exclusivity; the EU gives 10 years, which is why a second similar drug can be refused.",
+          "India: New Drugs and Clinical Trials Rules, 2019 define an orphan drug as one for a condition affecting not more than 5 lakh people in India; local trial waivers can speed access.",
+          "National Policy for Rare Diseases, 2021 offers financial support of up to ₹50 lakh per patient for treatment at notified Centres of Excellence.",
+          "Problems: therapies can cost crores a year, budgets run out, diagnosis is late, and few firms manufacture locally.",
+          "Way forward: domestic R&D and repurposed drugs, pooled procurement, crowdfunding portals, newborn screening, and outcome-based pricing."
+        ],
+        "fact": "Under the National Policy for Rare Diseases, 2021, patients can get financial support of up to ₹50 lakh for treatment at a notified Centre of Excellence.",
+        "question": "Market exclusivity encourages orphan drug innovation but often makes treatment unaffordable. How should India balance the two? (250 words)",
+        "keywords": [
+          "Orphan drugs",
+          "Market exclusivity",
+          "NPRD 2021",
+          "NDCT Rules 2019",
+          "Centres of Excellence",
+          "Access to medicines"
+        ]
+      },
       {
         "date": "2026-12-30",
         "paper": "GS II · Health",
@@ -85,8 +157,32 @@
     ]
   },
   "civil": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "paper": "GS II · Polity & Federalism",
+        "topic": "Inter-state river water disputes: Article 262 and the Mahanadi tribunal",
+        "summary": "The Odisha–Chhattisgarh dispute over the Mahanadi returned to Parliament in December 2026, with Odisha MPs protesting in the Parliament premises. Such disputes show the limits of India's tribunal-based system, where adjudication often takes decades.",
+        "points": [
+          "Article 262 lets Parliament provide for adjudication of inter-state river disputes and bar the jurisdiction of courts; Parliament enacted the Inter-State River Water Disputes Act, 1956.",
+          "Water is a State subject (Entry 17, List II) but subject to Entry 56 of List I on regulation of inter-state rivers.",
+          "The Mahanadi Water Disputes Tribunal was set up in 2018; Odisha objects to upstream barrages in Chhattisgarh, citing reduced lean-season flow into Hirakud.",
+          "Other tribunals: Cauvery, Krishna, Godavari, Narmada, Ravi–Beas, Vansadhara and Mahadayi; the Supreme Court modified the Cauvery award in 2018.",
+          "Problems: long delays, weak data, non-compliance with awards and political use of water before elections.",
+          "Reforms: a single permanent tribunal (proposed by a 2019 amendment Bill), river basin authorities, shared real-time data and negotiated settlements."
+        ],
+        "fact": "The Mahanadi Water Disputes Tribunal was constituted in 2018 to settle the dispute between Odisha and Chhattisgarh.",
+        "question": "Why do inter-state river water disputes in India remain unresolved for decades? Suggest institutional reforms. (250 words)",
+        "keywords": [
+          "Article 262",
+          "ISRWD Act 1956",
+          "Mahanadi",
+          "Cooperative federalism",
+          "River basin management",
+          "Hirakud"
+        ]
+      },
       {
         "date": "2026-12-30",
         "paper": "GS II · Social Justice",
@@ -114,8 +210,32 @@
     ]
   },
   "politics": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "paper": "GS II · International Relations",
+        "topic": "Russia–Ukraine peace diplomacy and India's strategic autonomy",
+        "summary": "Short holiday truces and talk of new US-brokered negotiations in January 2027 show diplomacy moving, but Moscow says it wants a comprehensive settlement rather than a ceasefire. India's stance of dialogue, balanced ties and humanitarian support tests its strategic autonomy.",
+        "points": [
+          "India has called for dialogue and diplomacy, respect for sovereignty and territorial integrity, and has mostly abstained on UN votes condemning Russia.",
+          "'This is not an era of war' — PM Modi's message to President Putin at the SCO summit in Samarkand (2022) — is a frequently cited line.",
+          "Interests: defence supplies and discounted crude from Russia; deepening partnerships with the US and Europe, including the India–EU FTA.",
+          "Costs of war for India: higher energy, fertiliser and food prices, and sanctions risk for banks and shipping.",
+          "Possible role: humanitarian aid to Ukraine, communication channel to both sides, and support for food and nuclear safety arrangements.",
+          "Strategic autonomy means issue-based choices, not neutrality; credibility depends on consistency with the UN Charter."
+        ],
+        "fact": "Truces in war differ: a ceasefire pauses fighting, an armistice is a formal agreement to end hostilities, and only a peace treaty settles the underlying dispute.",
+        "question": "Examine how India has balanced its relations with Russia and the West during the Russia–Ukraine conflict. (250 words)",
+        "keywords": [
+          "Strategic autonomy",
+          "Russia–Ukraine",
+          "Ceasefire",
+          "Multi-alignment",
+          "Energy security",
+          "UN Charter"
+        ]
+      },
       {
         "date": "2026-12-30",
         "paper": "GS II · International Relations",
@@ -143,8 +263,32 @@
     ]
   },
   "mind": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "date": "2026-12-31",
+        "paper": "GS IV · Emotional intelligence / Essay",
+        "topic": "Compassion fatigue and burnout among frontline responders",
+        "summary": "Rescue teams at mine disasters, relief officials in drought districts and health workers face repeated exposure to suffering. Psychology describes the resulting exhaustion as compassion fatigue or burnout — a risk to wellbeing and to the quality of public service.",
+        "points": [
+          "Compassion fatigue: emotional exhaustion and reduced capacity to empathise after prolonged exposure to others' trauma.",
+          "Burnout (WHO's ICD-11 calls it an occupational phenomenon) has three signs: exhaustion, cynicism or detachment, and reduced efficacy.",
+          "Empathy vs compassion: research suggests feeling another's pain (empathic distress) drains, while compassion — caring with a wish to help — is more sustainable.",
+          "EI skills that protect: self-awareness, emotional regulation, peer support and healthy boundaries.",
+          "Institutional duty: debriefing, counselling, rotation, rest and supervisors who model care; Mission Karmayogi can build these skills.",
+          "Ethics link: a burnt-out officer risks apathy and rude conduct towards citizens; caring for carers is part of good governance."
+        ],
+        "fact": "The WHO's ICD-11 classifies burnout as an occupational phenomenon, not a medical condition.",
+        "question": "What is compassion fatigue? How can emotional intelligence and institutional support help civil servants who work in disasters? (150 words)",
+        "keywords": [
+          "Compassion fatigue",
+          "Burnout",
+          "Emotional intelligence",
+          "Empathy vs compassion",
+          "Resilience",
+          "Mission Karmayogi"
+        ]
+      },
       {
         "date": "2026-12-30",
         "paper": "GS IV · Emotional Intelligence",

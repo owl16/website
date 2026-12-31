@@ -1,6 +1,703 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "subjects": {
+        "history": {
+          "label": "History",
+          "paper": "GS I · History",
+          "topic": "Tribal uprisings in colonial India: land, forests and resistance",
+          "why": "A Rajya Sabha debate on tribal rights on 29 December 2026 centred on land, forests and self-governance, the same issues that drove tribal revolts under British rule. UPSC regularly asks how colonial land and forest policies provoked these movements and what laws they left behind.",
+          "news": [
+            {
+              "title": "Opposition MPs allege denial of tribal rights in Rajya Sabha debate",
+              "source": "The Kashmir Images",
+              "url": "https://thekashmirimages.com/2026/12/29/opposition-mps-flag-chhattisgarh-assembly-incident-allege-denial-of-tribal-rights-in-rajya-sabha-debate/"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following pairs:\n1. Santhal Hul — Sidhu and Kanhu\n2. Ulgulan — Birsa Munda\n3. Rampa Rebellion (1922–24) — Alluri Sitarama Raju\nHow many of the pairs given above are correctly matched?",
+            "options": [
+              "Only one",
+              "Only two",
+              "All three",
+              "None"
+            ],
+            "answer": 2,
+            "explain": "All three are correct: Sidhu and Kanhu Murmu led the Santhal Hul of 1855–56, Birsa Munda led the Ulgulan of 1899–1900 in Chotanagpur, and Alluri Sitarama Raju led the Rampa rebellion in the Godavari hills in 1922–24."
+          },
+          "mains": {
+            "q": "Colonial land revenue and forest policies were the root cause of tribal uprisings in the 19th and early 20th centuries. Discuss.",
+            "words": 250,
+            "intro": "Tribal communities lived by shifting cultivation, forest use and community land control; colonial rule turned these resources into revenue and state property, provoking some of the fiercest resistance to the Raj.",
+            "body": [
+              "Land alienation: Permanent Settlement and new revenue systems brought outside landlords, moneylenders and traders (dikus) into tribal areas — the Kol rising (1831–32) and Santhal Hul (1855–56) targeted them.",
+              "Forest laws: the Indian Forest Acts of 1865 and 1878 made forests state property and restricted shifting cultivation and grazing, fuelling the Rampa and Bastar (1910) revolts.",
+              "Breakdown of community tenure: the Mundas' khuntkatti system was eroded, leading to Birsa Munda's Ulgulan (1899–1900), which mixed religious reform with agrarian demands.",
+              "Missionary and administrative intrusion threatened culture and leadership; movements such as the Tana Bhagat (1914) combined social reform with refusal of rent.",
+              "Legacy: protective laws such as the Chotanagpur Tenancy Act, 1908 and later the Santhal Parganas Tenancy Act, 1949; post-independence Fifth and Sixth Schedules, PESA (1996) and FRA (2006).",
+              "Other factors: famine, forced labour (begar) and police excesses also mattered, so land and forests were the core, not the only, cause."
+            ],
+            "conclusion": "Recognising this history explains why today's debates on forest rights and self-rule matter; honouring tribal heroes, as with Janjatiya Gaurav Divas, should go with secure rights over land and forests."
+          },
+          "keywords": [
+            "Santhal Hul",
+            "Ulgulan",
+            "Forest Acts",
+            "Dikus",
+            "CNT Act 1908",
+            "Janjatiya Gaurav Divas"
+          ]
+        },
+        "culture": {
+          "label": "Art & Culture",
+          "paper": "GS I · Art & Culture",
+          "topic": "Geographical Indications: protecting India's crafts, foods and know-how",
+          "why": "A Geographical Indications amendment bill was listed on the Rajya Sabha's agenda during the December 2026 Winter Session. GI tags link products to places and traditional skills, making them a recurring Prelims and Mains topic on culture and rural livelihoods.",
+          "news": [
+            {
+              "title": "Rajya Sabha to debate tribal rights and inclusive development; GI amendment bill 2026 on agenda",
+              "source": "Zee Business",
+              "url": "https://www.zeebiz.com/india/news-rajya-sabha-tribal-rights-debate-gi-amendment-bill-2026-407775"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to Geographical Indications (GI) in India, consider the following statements:\n1. GI registration is governed by the Geographical Indications of Goods (Registration and Protection) Act, 1999.\n2. A GI registration is valid for 10 years and can be renewed.\n3. Darjeeling Tea was the first product to receive a GI tag in India.\nWhich of the statements given above are correct?",
+            "options": [
+              "1, 2 and 3",
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only"
+            ],
+            "answer": 0,
+            "explain": "All three are correct. The 1999 Act came into force in 2003 and the GI Registry is in Chennai; registration lasts 10 years and is renewable indefinitely; Darjeeling Tea was registered first, in 2004–05."
+          },
+          "mains": {
+            "q": "Geographical Indications can turn cultural heritage into livelihoods. Examine their potential and the reasons why many GI products in India have not benefited artisans.",
+            "words": 150,
+            "intro": "A Geographical Indication certifies that a product's quality or reputation comes from its place of origin — such as Darjeeling tea, Banarasi sarees or Channapatna toys — protecting both heritage and producers.",
+            "body": [
+              "Legal basis: GI Act, 1999 (in force 2003), meeting India's obligations under Articles 22–24 of the WTO TRIPS Agreement.",
+              "Potential: premium prices, protection against imitation, tourism branding, and recognition of community knowledge rather than individual inventors.",
+              "Gaps: few registered authorised users, weak marketing, poor enforcement against fakes, and benefits captured by traders rather than artisans.",
+              "Global limits: TRIPS gives stronger 'additional protection' only to wines and spirits (Article 23), a long-standing grievance of India and other developing countries.",
+              "Way forward: link GI with ODOP and e-commerce, quality labs, artisan cooperatives, and GI protection in trade agreements such as the India–EU GI talks."
+            ],
+            "conclusion": "A GI tag is the start, not the end: only branding, enforcement and fair value chains can make heritage a living source of income."
+          },
+          "keywords": [
+            "Geographical Indication",
+            "GI Act 1999",
+            "TRIPS",
+            "Darjeeling Tea",
+            "ODOP",
+            "Traditional knowledge"
+          ]
+        },
+        "geography": {
+          "label": "Geography",
+          "paper": "GS I · Geography & disasters",
+          "topic": "The Mahanadi basin: rivers, dams and an upstream–downstream conflict",
+          "why": "The Odisha–Chhattisgarh dispute over Mahanadi waters flared again in December 2026, with Odisha MPs protesting and a tribunal hearing under way. Knowing the basin's physical geography — source, tributaries, Hirakud and the delta — is essential for both Prelims mapping and Mains answers on water conflicts.",
+          "news": [
+            {
+              "title": "BJP backed Chhattisgarh over Mahanadi water dispute with Odisha: BJD",
+              "source": "ThePrint",
+              "url": "https://theprint.in/india/bjp-backed-chhattisgarh-over-mahanadi-water-dispute-with-odisha-bjd/3132100/"
+            }
+          ],
+          "mcq": {
+            "q": "Which of the following are tributaries of the Mahanadi?\n1. Seonath\n2. Hasdeo\n3. Ib\n4. Indravati\nSelect the correct answer using the code given below:",
+            "options": [
+              "1 and 2 only",
+              "2, 3 and 4 only",
+              "1, 2, 3 and 4",
+              "1, 2 and 3 only"
+            ],
+            "answer": 3,
+            "explain": "Seonath, Hasdeo and Ib are tributaries of the Mahanadi. The Indravati rises in Odisha's Kalahandi region but flows west into Chhattisgarh to join the Godavari, so it is not a Mahanadi tributary."
+          },
+          "mains": {
+            "q": "Describe the physical features of the Mahanadi basin. How do upstream water projects affect downstream regions, and how can such conflicts be managed?",
+            "words": 250,
+            "intro": "The Mahanadi rises near Sihawa in Chhattisgarh's Dhamtari district and flows east through Odisha to the Bay of Bengal, draining one of peninsular India's major basins.",
+            "body": [
+              "Physiography: upper basin in the Chhattisgarh plain, middle course through Odisha's hills, and a fertile delta around Cuttack before reaching the sea near Paradip.",
+              "Tributaries: Seonath, Hasdeo, Mand and Jonk join in Chhattisgarh; the Ib and Tel join in Odisha.",
+              "Hirakud Dam near Sambalpur (completed in the 1950s) is among the world's longest earthen dams, built for flood control, irrigation and power.",
+              "Upstream effects: barrages and industrial withdrawals in Chhattisgarh can reduce lean-season flow, while the delta faces both floods in the monsoon and salinity and sediment loss in dry months.",
+              "Governance: the Mahanadi Water Disputes Tribunal (2018) adjudicates under the Inter-State River Water Disputes Act, 1956; shared gauge data and joint flood forecasting are lacking.",
+              "Management: basin-level planning, guaranteed environmental flows, coordinated dam operations, and benefit-sharing (e.g., power or irrigation) rather than fixed volumes."
+            ],
+            "conclusion": "Treating the river as one ecological unit, not two state shares, is the most durable path to peace between upstream and downstream users."
+          },
+          "keywords": [
+            "Mahanadi",
+            "Hirakud",
+            "Seonath",
+            "Upstream–downstream",
+            "Environmental flows",
+            "MWDT"
+          ]
+        },
+        "society": {
+          "label": "Indian Society",
+          "paper": "GS I · Indian Society",
+          "topic": "Urban homelessness and the winter cold: who is left out of the city",
+          "why": "Dense fog and near 5°C temperatures in Delhi at the end of December 2026 put a spotlight on people who sleep in the open. Homelessness links urbanisation, migration, poverty and social exclusion — core GS I themes.",
+          "news": [
+            {
+              "title": "Dec 30 highlights: Parliament session ends; Delhi braces for 5°C as fog persists",
+              "source": "Outlook India",
+              "url": "https://outlookindia.com/national/breaking-news-india-live-updates-parliament-winter-session-tobacco-board-amendment-banking-reforms-bill-himachal-suv-accident-imd-weather-alert-today-dec-30"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to homelessness in India, consider the following statements:\n1. The Census of India counts 'houseless households' as those not living in buildings or census houses.\n2. Article 21 has been interpreted by the Supreme Court to include the right to shelter.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "1 only",
+              "Both 1 and 2",
+              "2 only",
+              "Neither 1 nor 2"
+            ],
+            "answer": 1,
+            "explain": "Both are correct. The Census treats households living in the open, on pavements or under flyovers as houseless; and the Supreme Court, in cases such as Chameli Singh (1996), held that the right to shelter is part of the right to life under Article 21."
+          },
+          "mains": {
+            "q": "Homelessness in Indian cities is a product of both economic and social exclusion. Discuss, and suggest measures for an inclusive urban policy.",
+            "words": 150,
+            "intro": "Every winter, deaths from cold among people sleeping in the open remind us that rapid urbanisation has not delivered shelter to all.",
+            "body": [
+              "Economic causes: seasonal migration, informal low-wage jobs, high urban rents and evictions from slums without rehabilitation.",
+              "Social causes: caste and disability-based exclusion, abandonment of the elderly, family breakdown, mental illness and addiction.",
+              "Invisibility: lack of address excludes the homeless from ration cards, voter lists, bank accounts and health schemes.",
+              "Policy: shelters for urban homeless under national urban livelihood programmes, the Supreme Court's monitoring of shelters (E.R. Kumar case), PMAY-Urban and rental housing schemes.",
+              "Way forward: year-round shelters with services, Housing First approaches, portable entitlements (One Nation One Ration Card), and cold-wave action plans with NGOs."
+            ],
+            "conclusion": "A city's progress should be judged not by its skyline but by whether its poorest residents have a safe place to sleep."
+          },
+          "keywords": [
+            "Urban homelessness",
+            "Right to shelter",
+            "Migration",
+            "Social exclusion",
+            "Cold wave",
+            "Inclusive cities"
+          ]
+        },
+        "polity": {
+          "label": "Polity",
+          "paper": "GS II · Polity & Constitution",
+          "topic": "Parliament's shrinking sittings: sessions, adjournment sine die and prorogation",
+          "why": "The Winter Session of 2026 ran for just seven sittings between 21 and 30 December before both Houses were adjourned sine die. Fewer sitting days raise concern about scrutiny of laws and budgets, and the procedural terms involved are frequent Prelims questions.",
+          "news": [
+            {
+              "title": "Parliament Winter Session: Lok Sabha crosses 141% productivity, Rajya Sabha records 119%",
+              "source": "Deccan Herald",
+              "url": "https://deccanherald.com/india/winter-session-saw-more-than-100-productivity-4273052"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements:\n1. Adjournment sine die is done by the presiding officer of the House.\n2. Prorogation of a House causes all pending Bills to lapse.\n3. The Constitution requires that the gap between two sessions of Parliament should not exceed six months.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "Statements 1 and 3 are correct: the Speaker or Chairman adjourns a House sine die, and Article 85 sets the six-month maximum gap. Statement 2 is wrong: prorogation, done by the President, does not lapse pending Bills; only dissolution of the Lok Sabha does that."
+          },
+          "mains": {
+            "q": "The declining number of sitting days weakens Parliament's role as the forum of accountability. Examine, and suggest reforms.",
+            "words": 250,
+            "intro": "Parliament holds the executive to account through debate, questions and committee scrutiny; all of these need time, yet sitting days have fallen sharply since the early decades of the Republic.",
+            "body": [
+              "Constitutional frame: Article 85 only fixes a maximum six-month gap between sessions; there is no minimum number of sitting days, and the executive effectively decides the calendar.",
+              "Trend: the first Lok Sabhas sat over 120 days a year on average, while recent years have often seen well under 70; the 2026 Winter Session had only seven sittings.",
+              "Consequences: Bills passed with little debate, fewer Bills referred to committees, shortened Question Hours and pressure to pass budgets through guillotine.",
+              "High productivity figures can mislead: they measure use of scheduled time, not whether enough time was scheduled.",
+              "Reforms: the NCRWC (2002) suggested at least 120 days for the Lok Sabha and 100 for the Rajya Sabha; a fixed annual calendar, mandatory committee scrutiny of most Bills and an opposition day are other ideas.",
+              "Members' responsibility: fewer disruptions, better attendance and use of tools such as Private Members' business and Short Duration Discussions."
+            ],
+            "conclusion": "A Parliament that sits more and deliberates better is the surest guarantee that laws reflect the will and scrutiny of the people's representatives."
+          },
+          "keywords": [
+            "Article 85",
+            "Sine die",
+            "Prorogation",
+            "Sitting days",
+            "NCRWC",
+            "Legislative scrutiny"
+          ]
+        },
+        "governance": {
+          "label": "Governance",
+          "paper": "GS II · Governance & institutions",
+          "topic": "From sanction to spending: implementation gaps in PM E-DRIVE's charging network",
+          "why": "On 29 December 2026 the Heavy Industries Ministry sanctioned ₹1,177 crore for 11,864 public EV chargers under PM E-DRIVE; earlier reports had found sanctioned money for chargers largely unspent. The gap between announcements and delivery is a classic governance theme.",
+          "news": [
+            {
+              "title": "Ministry of Heavy Industries sanctions Rs 1,177 crore for 11,864 EV chargers under PM E-Drive",
+              "source": "Autocar Professional",
+              "url": "https://autocarpro.in/news/ministry-of-heavy-industries-sanctions-rs-1177-crore-for-11864-ev-chargers-under-pm-e-drive-136875"
+            },
+            {
+              "title": "₹689 crore approved for EV charging network under PM E-DRIVE, but no funds spent yet",
+              "source": "Business Today",
+              "url": "https://www.businesstoday.in/latest/economy/story/rs689-crore-approved-for-ev-charging-network-under-pm-e-drive-but-no-funds-spent-yet-544488-2026-07-22"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to India's schemes for electric mobility, consider the following statements:\n1. FAME-I was launched in 2015.\n2. PM E-DRIVE was launched in 2024 and supports public charging infrastructure.\nWhich of the statements given above is/are correct?",
+            "options": [
+              "Both 1 and 2",
+              "1 only",
+              "2 only",
+              "Neither 1 nor 2"
+            ],
+            "answer": 0,
+            "explain": "Both are correct. FAME-I began in 2015 and FAME-II in 2019; PM E-DRIVE succeeded them in 2024 and includes funds for public EV chargers along with demand incentives."
+          },
+          "mains": {
+            "q": "Government schemes in India often suffer from a gap between sanction and actual spending. Discuss the causes with reference to EV charging infrastructure, and suggest remedies.",
+            "words": 150,
+            "intro": "Charging stations are the backbone of EV adoption, yet funds sanctioned for public chargers under PM E-DRIVE reportedly went largely unspent for months — a familiar pattern in Indian scheme delivery.",
+            "body": [
+              "Causes: land allotment delays, slow power connections from DISCOMs, unclear viability for operators, and multi-agency coordination between states, OMCs and the Centre.",
+              "Design issues: reimbursement-based release after installation and complex guidelines delay the first rupee.",
+              "Capacity: urban local bodies and state nodal agencies lack technical staff to plan locations based on traffic and grid data.",
+              "Remedies: single-window clearances, standardised land lease terms, time-bound DISCOM connections, milestone-based advance releases and public dashboards.",
+              "Accountability: outcome budgeting, third-party audits of chargers actually working, and social audits by users."
+            ],
+            "conclusion": "Measuring chargers working, not crores sanctioned, will align the scheme with its goal of clean mobility."
+          },
+          "keywords": [
+            "PM E-DRIVE",
+            "Implementation gap",
+            "Outcome budgeting",
+            "EV charging",
+            "Cooperative federalism",
+            "FAME"
+          ]
+        },
+        "rights": {
+          "label": "Human Rights & Social Justice",
+          "paper": "GS II · Human Rights & Social Justice",
+          "topic": "Right to life at the workplace: mine safety after the Kulti disaster",
+          "why": "The 13 December 2026 explosion at the Chinakuri No. 3 mine in Kulti, West Bengal, killed at least 50 workers according to reports by 20 December, with methane build-up suspected; the mine was owned by a public sector company but run by a private operator. It raises questions of workers' rights, outsourced risk and enforcement of safety law.",
+          "news": [
+            {
+              "title": "Dozens of workers die in West Bengal coal mine explosion",
+              "source": "Mongabay India",
+              "url": "https://india.mongabay.com/short-article/2026/12/dozens-of-workers-die-in-west-bengal-coal-mine-explosion/"
+            },
+            {
+              "title": "2026 Kulti coal mine disaster",
+              "source": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+            }
+          ],
+          "mcq": {
+            "q": "Which of the following constitutional provisions directly relate to safe and humane conditions of work?\n1. Article 24\n2. Article 39(e)\n3. Article 42\nSelect the correct answer using the code given below:",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 3,
+            "explain": "All three apply: Article 24 bars children under 14 from work in factories, mines and hazardous jobs; Article 39(e) directs the State to protect workers' health and strength; Article 42 calls for just and humane conditions of work."
+          },
+          "mains": {
+            "q": "Frequent mine disasters show that the right to life of workers remains poorly protected in India. Examine the legal framework and suggest reforms.",
+            "words": 250,
+            "intro": "Mining is among India's most hazardous occupations; the Kulti explosion of December 2026, with dozens dead, recalls earlier tragedies such as Chasnala (1975).",
+            "body": [
+              "Constitutional basis: Article 21 as interpreted to include safe working conditions, along with Articles 24, 39(e) and 42.",
+              "Law: the Occupational Safety, Health and Working Conditions Code, 2020 subsumed the Mines Act, 1952; the Directorate General of Mines Safety (DGMS) inspects and enforces.",
+              "Gaps: outsourcing to private operators blurs responsibility; contract workers get less training and are often not on records; inspections are too few for the number of mines.",
+              "Technical risks: methane and coal dust explosions need continuous gas monitoring, ventilation and stone dusting — failures are usually preventable.",
+              "Justice for victims: compensation (in Kulti, about ₹97 lakh per deceased worker's family was announced), criminal accountability and rehabilitation of families.",
+              "Reforms: principal-employer liability for outsourced work, real-time gas sensors linked to DGMS, more inspectors, worker safety committees and whistle-blower protection."
+            ],
+            "conclusion": "Coal will power India for decades; making every shift a safe one is both a constitutional duty and a test of the just transition."
+          },
+          "keywords": [
+            "Right to life",
+            "OSH Code 2020",
+            "DGMS",
+            "Contract labour",
+            "Methane",
+            "Just transition"
+          ]
+        },
+        "ir": {
+          "label": "International Relations",
+          "paper": "GS II · International Relations",
+          "topic": "India–Canada relations: from rupture to a security and trade reset",
+          "why": "During the Prime Minister's December 2026 visit, India and Canada signed a defence cooperation pact and a General Security of Information Agreement, and Canada announced the conclusion of negotiations on a Comprehensive Economic Partnership Agreement. This marks a sharp turnaround from the diplomatic crisis of 2023–24.",
+          "news": [
+            {
+              "title": "India, Canada sign defense cooperation and classified information pacts",
+              "source": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/13/india-canada-sign-defense-cooperation-and-classified-information-pacts/"
+            }
+          ],
+          "mcq": {
+            "q": "Consider the following statements about India–Canada relations:\n1. Canada is home to one of the largest Indian diasporas in the world.\n2. India and Canada are both members of the G7.\n3. Canada is a source of uranium for India's civil nuclear programme.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "1 and 3 only",
+              "2 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 1,
+            "explain": "Statements 1 and 3 are correct: Canada has a large Indian-origin population, and a 2015 deal with Cameco supplies uranium to India. Statement 2 is wrong: Canada is a G7 member but India is not, though India is often invited to G7 summits as an outreach partner."
+          },
+          "mains": {
+            "q": "Discuss the factors behind the deterioration and recent revival of India–Canada relations. What are the areas of convergence that can sustain the partnership?",
+            "words": 250,
+            "intro": "India and Canada share democratic values, a large diaspora and complementary economies, yet their ties fell to a historic low in 2023–24 before a reset culminating in agreements signed in December 2026.",
+            "body": [
+              "Deterioration: Canada's 2023 allegations of Indian involvement in a killing on Canadian soil, which India rejected, led to expulsion of diplomats in 2024 and suspension of trade talks.",
+              "Underlying irritant: India's concern over extremist and separatist activity by fringe groups in Canada and the need for law-enforcement cooperation.",
+              "Revival: restoration of high commissioners in 2025, ministerial dialogue, and in December 2026 a defence cooperation pact, an information security agreement and a concluded CEPA negotiation.",
+              "Convergence: critical minerals and uranium, clean energy, Indian students and skilled workers, agri-food (pulses, potash), and the Indo-Pacific.",
+              "Challenges: diaspora politics, visa and student-fraud issues, and the need to build trust through security cooperation that respects sovereignty and the rule of law."
+            ],
+            "conclusion": "Institutional mechanisms and a trade agreement can insulate the relationship from shocks, turning a fragile thaw into a durable partnership."
+          },
+          "keywords": [
+            "India–Canada",
+            "CEPA",
+            "GSOIA",
+            "Diaspora",
+            "Critical minerals",
+            "Uranium"
+          ]
+        },
+        "economy": {
+          "label": "Economy",
+          "paper": "GS III · Economy",
+          "topic": "Banking health and the gold-loan boom: reading the RBI's Financial Stability Report",
+          "why": "The RBI's December 2026 Financial Stability Report put banks' gross NPA ratio at a multi-decade low of 1.6% in September 2026 with a capital ratio of 17.6%, but flagged that bad loans in NBFCs' gold-loan books nearly doubled in a quarter. Asset quality, stress tests and shadow-bank risks are core GS III banking topics.",
+          "news": [
+            {
+              "title": "RBI Financial Stability Report: India's financial system resilient even as AI financing and cyber threats pose risks",
+              "source": "ETV Bharat",
+              "url": "https://www.etvbharat.com/en/business/rbi-financial-stability-report-rising-global-debt-ai-financing-and-cyber-threats-pose-risks-even-as-domestic-financial-system-stays-resilient-enn26123005268"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the RBI's Financial Stability Report (FSR), consider the following statements:\n1. It is published twice a year.\n2. It reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC).\n3. It is a statutory report required under the Banking Regulation Act, 1949.\nWhich of the statements given above are correct?",
+            "options": [
+              "1, 2 and 3",
+              "2 and 3 only",
+              "1 and 2 only",
+              "1 and 3 only"
+            ],
+            "answer": 2,
+            "explain": "The FSR is published every June and December and reflects the FSDC Sub-Committee's assessment, so 1 and 2 are correct. Statement 3 describes the Report on Trend and Progress of Banking in India, which is statutory under Section 36(2) of the Banking Regulation Act."
+          },
+          "mains": {
+            "q": "Indian banks' asset quality is at a multi-decade best, yet new risks are emerging in the financial system. Analyse.",
+            "words": 250,
+            "intro": "After the twin balance-sheet crisis of the 2010s, Indian banks have repaired their books: the December 2026 FSR reports a gross NPA ratio of 1.6% and capital adequacy of 17.6%.",
+            "body": [
+              "Drivers of the clean-up: Asset Quality Review (2015), Insolvency and Bankruptcy Code (2016), recapitalisation of public sector banks, and stronger provisioning.",
+              "Stress tests: the RBI's scenarios show banks would stay above minimum capital even under severe stress, which builds confidence.",
+              "Emerging risk 1 — gold loans: rapid growth and rising defaults in NBFC gold-loan portfolios, sensitive to gold price swings and lax appraisal.",
+              "Emerging risk 2 — unsecured retail credit and microfinance stress, and the growing interlinkage between banks and NBFCs.",
+              "Emerging risk 3 — cyber attacks, AI-related model and fraud risks, and concentration in a few technology service providers.",
+              "Policy response: risk weights on consumer credit, harmonised gold-loan norms, Scale-Based Regulation of NBFCs, and stronger cyber resilience frameworks."
+            ],
+            "conclusion": "Good times are when buffers should be built; the lesson of the last NPA cycle is that vigilance must not fade with success."
+          },
+          "keywords": [
+            "Financial Stability Report",
+            "Gross NPA",
+            "CRAR",
+            "Gold loans",
+            "Stress test",
+            "NBFC regulation"
+          ]
+        },
+        "environment": {
+          "label": "Environment",
+          "paper": "GS III · Environment & Ecology",
+          "topic": "Ramsar wetlands: India's 103 sites and the gap between designation and protection",
+          "why": "India's Ramsar count reached 103 in 2026, and on 23 December the NGT directed Uttar Pradesh to decide by March 2027 whether to propose the Dhanauri wetland for Ramsar status. Wetlands are a perennial Prelims favourite and a Mains topic on conservation governance.",
+          "news": [
+            {
+              "title": "NGT directs Uttar Pradesh to decide Ramsar status for Dhanauri wetland by March 2027",
+              "source": "Down To Earth",
+              "url": "https://www.downtoearth.org.in/environment/daily-court-digest-major-environment-orders-december-29-2026"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to the Ramsar Convention, consider the following statements:\n1. It was signed in Ramsar, Iran, in 1971.\n2. The Montreux Record lists Ramsar sites where changes in ecological character have occurred or are likely.\n3. Chilika Lake was the first Indian site ever placed on the Montreux Record.\nWhich of the statements given above are correct?",
+            "options": [
+              "1 and 2 only",
+              "2 and 3 only",
+              "1 and 3 only",
+              "1, 2 and 3"
+            ],
+            "answer": 0,
+            "explain": "Statements 1 and 2 are correct. Statement 3 is wrong: Keoladeo National Park and Loktak Lake were placed on the Montreux Record in 1990, before Chilika was added in 1993; Chilika was removed in 2002 after restoration."
+          },
+          "mains": {
+            "q": "Ramsar designation has expanded rapidly in India, but many wetlands continue to degrade. Examine the reasons and suggest measures for effective wetland governance.",
+            "words": 150,
+            "intro": "Wetlands store water, recharge aquifers, buffer floods and support fisheries and migratory birds; India now has 103 Ramsar sites, yet encroachment and pollution persist.",
+            "body": [
+              "Framework: Ramsar Convention (India party since 1982), Wetlands (Conservation and Management) Rules, 2017, state wetland authorities, and the Amrit Dharohar initiative for Ramsar sites.",
+              "Threats: urban encroachment, sewage and solid waste, invasive species, siltation, and altered water flows from dams and roads.",
+              "Governance gaps: many wetlands are not notified under the 2017 Rules, boundaries are unclear, and management plans lack funds and community involvement.",
+              "Good practice: Chilika's restoration through a dedicated authority and fisher participation led to its removal from the Montreux Record.",
+              "Measures: time-bound notification, integrated management plans, wise-use principle, payment for ecosystem services, and courts and NGT monitoring as seen with Dhanauri."
+            ],
+            "conclusion": "A Ramsar tag should be a commitment to stewardship, not a certificate; protection on the ground is the true measure of success."
+          },
+          "keywords": [
+            "Ramsar Convention",
+            "Montreux Record",
+            "Wetland Rules 2017",
+            "Wise use",
+            "Amrit Dharohar",
+            "NGT"
+          ]
+        },
+        "scitech": {
+          "label": "Science & Tech",
+          "paper": "GS III · Science & Tech",
+          "topic": "India's first home-grown quantum chip and the National Quantum Mission",
+          "why": "Andhra Pradesh planned to unveil what was described as India's first domestically designed quantum chip, a 10-qubit superconducting processor, at Amaravati on 21 December 2026. It is a milestone for the National Quantum Mission and a likely Prelims and Mains theme.",
+          "news": [
+            {
+              "title": "India to unveil its first domestically designed quantum chip in Amaravati",
+              "source": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/"
+            }
+          ],
+          "mcq": {
+            "q": "With reference to quantum computing, consider the following statements:\n1. A qubit can exist in a superposition of 0 and 1.\n2. Entanglement allows the states of two qubits to be correlated regardless of distance.\n3. Decoherence, the loss of quantum behaviour due to interaction with the environment, is a key engineering challenge.\nHow many of the statements given above are correct?",
+            "options": [
+              "Only one",
+              "Only two",
+              "None",
+              "All three"
+            ],
+            "answer": 3,
+            "explain": "All three are correct. Superposition and entanglement give quantum computers their power, while decoherence destroys quantum states — which is why superconducting qubits are cooled close to absolute zero in dilution refrigerators."
+          },
+          "mains": {
+            "q": "What are the objectives of India's National Quantum Mission? Discuss the strategic and economic significance of building indigenous quantum hardware.",
+            "words": 150,
+            "intro": "Quantum technologies use superposition and entanglement to compute, communicate and sense in ways classical systems cannot; India's National Quantum Mission (NQM) aims to build domestic capability.",
+            "body": [
+              "NQM: approved in 2023 with an outlay of about ₹6,000 crore for 2023–24 to 2030–31; it targets quantum computers of 50–1,000 physical qubits in about eight years.",
+              "Four thematic hubs: quantum computing, communication, sensing and metrology, and materials and devices, hosted at leading institutions.",
+              "Strategic value: secure communication (quantum key distribution), resistance to future decryption threats, precision navigation and defence sensing.",
+              "Economic value: drug and materials discovery, logistics optimisation and a domestic supply chain for cryogenics, control electronics and chips — areas where India now largely imports.",
+              "Challenges: scarce talent, costly fabrication, cryogenic equipment, and need for industry–academia–startup links and global partnerships (e.g., iCET-type initiatives)."
+            ],
+            "conclusion": "Indigenous chips such as the Amaravati processor are early steps; sustained funding and talent will decide whether India becomes a quantum producer, not just a user."
+          },
+          "keywords": [
+            "National Quantum Mission",
+            "Qubit",
+            "Superconducting processor",
+            "Quantum key distribution",
+            "Decoherence",
+            "Technology sovereignty"
+          ]
+        },
+        "security": {
+          "label": "Internal Security",
+          "paper": "GS III · Internal Security",
+          "topic": "Cross-border links to insurgency in Manipur: the Myanmar factor",
+          "why": "In December 2026 the NIA filed charge sheets in major Manipur cases and opened a probe into alleged supply of arms, ammunition and explosives by Myanmar-based ethnic armed groups to insurgents in India. The porous India–Myanmar border is central to Northeast security questions.",
+          "news": [
+            {
+              "title": "NIA probes anti-India elements' role in Manipur terror incidents",
+              "source": "Awaz The Voice",
+              "url": "https://www.awazthevoice.in/india-news/nia-probes-anti-india-elements-role-in-manipur-terror-incidents-71626.html"
+            },
+            {
+              "title": "NIA charge sheets 10 for abduction of 18 Naga civilians, killing of six in Manipur",
+              "source": "The Hawk",
+              "url": "https://www.thehawk.in/news/states-and-uts/manipur/nia-charge-sheets-10-for-abduction-of-18-naga-civilians-killing-of-six-in-manipur"
+            }
+          ],
+          "mcq": {
+            "q": "Which one of the following Indian States does NOT share a border with Myanmar?",
+            "options": [
+              "Mizoram",
+              "Tripura",
+              "Nagaland",
+              "Arunachal Pradesh"
+            ],
+            "answer": 1,
+            "explain": "Tripura borders Bangladesh, not Myanmar. The four states along the roughly 1,643 km India–Myanmar border are Arunachal Pradesh, Nagaland, Manipur and Mizoram."
+          },
+          "mains": {
+            "q": "The porous India–Myanmar border complicates internal security in the Northeast. Discuss the challenges and evaluate the measures taken to address them.",
+            "words": 250,
+            "intro": "The India–Myanmar border runs about 1,643 km through hilly, forested terrain inhabited by communities with kin on both sides, making it hard to police.",
+            "body": [
+              "Challenges: movement of insurgents and safe havens in Myanmar's Sagaing region; arms and drug trafficking from the Golden Triangle; and Myanmar's civil war since the 2021 coup.",
+              "Manipur dimension: ethnic violence since May 2023, looted weapons, and NIA investigations pointing to cross-border supply chains for arms and explosives.",
+              "Free Movement Regime: allowed residents to cross a short distance without visas; in 2024 the Centre announced it would scrap the FMR and fence the entire border.",
+              "Measures: Assam Rifles as the border guarding force, NIA prosecutions under UAPA, AFSPA in disturbed areas, surrender policies and border infrastructure.",
+              "Concerns: fencing divides kin communities and is hard in rugged terrain; heavy security measures can alienate locals without political dialogue.",
+              "Way forward: smart fencing with biometric passes for residents, intelligence sharing with Myanmar, development of border villages, and reconciliation among Manipur's communities."
+            ],
+            "conclusion": "Lasting security in the Northeast needs both a well-managed border and political trust among the communities who live along it."
+          },
+          "keywords": [
+            "India–Myanmar border",
+            "Free Movement Regime",
+            "Assam Rifles",
+            "NIA",
+            "Arms trafficking",
+            "Manipur"
+          ]
+        },
+        "ethics": {
+          "label": "Ethics",
+          "paper": "GS IV · Ethics theory",
+          "topic": "Michael Sandel on justice, markets and the tyranny of merit",
+          "why": "A December 2026 Harvard Gazette long read on Michael Sandel's AI ethics course shows his Socratic method still shaping public debate. His ideas on the moral limits of markets and meritocracy are useful for GS IV questions on justice, public service and the common good.",
+          "news": [
+            {
+              "title": "Claude, meet Socrates",
+              "source": "Harvard Gazette",
+              "url": "https://news.harvard.edu/gazette/story/2026/12/claude-meet-socrates/"
+            }
+          ],
+          "mcq": {
+            "q": "Which of the following books was written by Michael Sandel?\n1. What Money Can't Buy: The Moral Limits of Markets\n2. The Tyranny of Merit\n3. A Theory of Justice\nSelect the correct answer using the code given below:",
+            "options": [
+              "1 only",
+              "2 and 3 only",
+              "1 and 2 only",
+              "1, 2 and 3"
+            ],
+            "answer": 2,
+            "explain": "Sandel wrote 'What Money Can't Buy' (2012) and 'The Tyranny of Merit' (2020). 'A Theory of Justice' (1971) was written by John Rawls, whose liberalism Sandel critiqued from a communitarian standpoint."
+          },
+          "mains": {
+            "q": "'Some things money should not buy.' In the light of Michael Sandel's ideas, discuss the moral limits of markets in public life.",
+            "words": 150,
+            "intro": "Michael Sandel argues that when markets enter areas such as education, health or civic duty, they can corrupt the values those goods are meant to express.",
+            "body": [
+              "Two objections: fairness (market choices are not free when people are desperate) and corruption (putting a price on something can degrade it, e.g., paying children to read).",
+              "Examples: selling organs, paid queue-jumping for public services, or vote-buying violate equality and civic dignity.",
+              "Meritocracy critique: treating success as purely self-earned breeds arrogance among winners and humiliation among others, ignoring luck and social support.",
+              "Relevance to civil servants: public goods must be distributed by need and rights, not ability to pay; humility and the common good should guide policy.",
+              "Balance: markets are efficient for many goods; the ethical task is to decide where they belong through democratic deliberation."
+            ],
+            "conclusion": "A good society uses markets as tools, not as a substitute for moral judgement about what we owe one another."
+          },
+          "keywords": [
+            "Michael Sandel",
+            "Moral limits of markets",
+            "Meritocracy",
+            "Common good",
+            "Communitarianism",
+            "Civic virtue"
+          ]
+        },
+        "case": {
+          "label": "Case Study",
+          "paper": "GS IV · Case study",
+          "topic": "Distributing limited drought relief under political pressure",
+          "why": "The Centre sanctioned ₹3,957.83 crore for Karnataka's 2026 drought, far less than the roughly ₹22,400 crore the state sought, so district officials must ration relief. Allocating scarce resources fairly under pressure is a classic GS IV case study.",
+          "news": [
+            {
+              "title": "Karnataka drought: Centre approves Rs 3,957 crore relief package",
+              "source": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/karnataka/centre-sanctions-rs-3957-crore-drought-aid-for-karnataka-4272909"
+            }
+          ],
+          "mcq": {
+            "q": "In public administration ethics, allocating scarce resources first to those in greatest need is most closely associated with which principle?",
+            "options": [
+              "Rawls' difference principle",
+              "Ethical egoism",
+              "Divine command theory",
+              "Social Darwinism"
+            ],
+            "answer": 0,
+            "explain": "John Rawls' difference principle permits inequalities only if they benefit the least advantaged, supporting priority for the neediest. Ethical egoism centres self-interest, divine command theory grounds morality in religious authority, and Social Darwinism rejects aid to the weak."
+          },
+          "mains": {
+            "q": "You are the Deputy Commissioner of a drought-hit district. The relief funds released cover only about a third of the assessed crop losses. A local legislator demands that relief first go to villages in his constituency and that some farmers not on the verified list be included. Farmer groups threaten protests over delays, and your field staff report that some loss assessments were inflated. What are the ethical issues involved? What course of action will you take?",
+            "words": 250,
+            "intro": "This case pits fairness and the rule of law against political pressure, urgency and limited resources, in a situation where every delay hurts distressed farmers.",
+            "body": [
+              "Stakeholders: small and marginal farmers, landless labourers, the legislator, farmer unions, field staff, the state government and taxpayers.",
+              "Ethical issues: impartiality vs political favour, justice to the most vulnerable, integrity of loss assessment, transparency, and compassion under time pressure.",
+              "Options: (a) follow the legislator — quick but unjust and illegal; (b) wait for full funds — fair on paper but cruel in practice; (c) prioritise by verified need with transparent criteria — the best course.",
+              "Chosen course: release first instalments to small and marginal farmers and the worst-hit villages based on verified data; publish beneficiary lists village-wise; re-verify suspected inflated claims through joint teams within a fixed time.",
+              "Engagement: meet the legislator and farmer groups, explain criteria and the timeline, invite them to grievance camps; inform the state government of the shortfall and seek additional funds; start MGNREGA works, fodder and drinking water supply immediately.",
+              "Values: impartiality, objectivity, accountability, empathy and courage of conviction."
+            ],
+            "conclusion": "Transparent, need-based rationing with open communication protects both the vulnerable and the credibility of the administration, while long-term drought-proofing reduces such dilemmas in future."
+          },
+          "keywords": [
+            "Impartiality",
+            "Distributive justice",
+            "Rawls",
+            "Transparency",
+            "Political pressure",
+            "Drought relief"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "paper": "Essay paper",
+          "topic": "A truce buys time; only justice buys peace",
+          "why": "As 2026 ends, short holiday ceasefires in the Russia–Ukraine war sit alongside talk of new negotiations, while the UN Security Council failed to act after strikes on Cuba. The gap between a pause in violence and a just, lasting peace makes a strong philosophical essay theme.",
+          "news": [
+            {
+              "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+              "source": "US News (Reuters)",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says"
+            },
+            {
+              "title": "UN Security Council airs condemnations but takes no action on Cuba strike",
+              "source": "ITV News",
+              "url": "https://www.itv.com/news/2026-12-29/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it"
+            }
+          ],
+          "mains": {
+            "q": "A truce buys time; only justice buys peace.",
+            "words": 1200,
+            "intro": "Open with the image of a soldier on a frontline calling home on New Year's Eve during a 48-hour truce — the guns are silent, but nobody believes the war is over.",
+            "body": [
+              "Meaning: distinguish negative peace (absence of violence) from positive peace (presence of justice) — Johan Galtung's idea of structural violence.",
+              "History: the Treaty of Versailles imposed a punishing peace that fed resentment, while post-1945 reconstruction and reconciliation in Western Europe built lasting peace; Ashoka's turn to dhamma after Kalinga.",
+              "Society: communal or caste tensions calmed by curfews return unless grievances of dignity and opportunity are addressed; truth and reconciliation in South Africa as a model.",
+              "Polity and institutions: courts, rights and fair representation are a nation's peace infrastructure; the UN's weakness when great powers block action.",
+              "Economy and environment: inequality, resource conflicts and climate stress (e.g., water disputes) can reignite violence after ceasefires.",
+              "Counter-view: truces save lives and create space for diplomacy; perfect justice may be unattainable, so pragmatic compromise has moral value — synthesis: truce as a means, justice as the end."
+            ],
+            "conclusion": "Return to the soldier: the truce gave him one call home; only a peace built on justice will let him go home for good. End with Martin Luther King Jr.'s line that true peace is not merely the absence of tension but the presence of justice."
+          },
+          "keywords": [
+            "Positive peace",
+            "Justice",
+            "Galtung",
+            "Reconciliation",
+            "Ceasefire",
+            "Gandhi"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "subjects": {

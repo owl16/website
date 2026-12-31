@@ -1,7 +1,31 @@
 {
   "philosophy": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "title": "Philosophy Now column: autonomous weapons talks and the ethics of Bentham's head",
+        "summary": "The magazine's latest news roundup covers states debating rules for lethal autonomous weapons and a UCL imaging study of Bentham's preserved head that raised questions about studying human remains.",
+        "source": "Philosophy Now",
+        "date": "2026-12-01",
+        "url": "https://philosophynow.org/issues/177/News_December_2026_January_2027",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Michael Sandel brings Socratic questioning to a Harvard course on AI ethics",
+        "summary": "A Harvard Gazette long read follows Sandel's students as they argue over what limits, if any, society should set on artificial intelligence.",
+        "source": "Harvard Gazette",
+        "date": "2026-12-14",
+        "url": "https://news.harvard.edu/gazette/story/2026/12/claude-meet-socrates/",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Riyadh philosophy conference closes with sessions on AI and ethics",
+        "summary": "The sixth Riyadh International Philosophy Conference examined the cultural roots of global AI ethics guidelines and questioned some of their principles.",
+        "source": "Saudi Press Agency",
+        "date": "2026-12-14",
+        "url": "https://www.spa.gov.sa/en/N2754651",
+        "added": "2026-12-31"
+      },
       {
         "title": "Alvin Plantinga, leading philosopher of religion, dies at 94",
         "summary": "The Notre Dame professor emeritus, known for 'reformed epistemology' and his free-will reply to the problem of evil, has died.",
@@ -25,20 +49,36 @@
         "date": "2026-12-21",
         "added": "2026-12-30",
         "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/"
-      },
-      {
-        "title": "Two philosophers in first class of Humboldt Research Professors",
-        "summary": "Germany's Humboldt Foundation named 24 inaugural research professors under a new scheme; two are philosophers.",
-        "source": "Daily Nous",
-        "date": "2026-12-22",
-        "added": "2026-12-30",
-        "url": "https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "title": "AI-designed proteins steer the growth of bone mineral and metal oxides",
+        "summary": "Two Science papers from the Institute for Protein Design show custom proteins that template hydroxyapatite, zinc oxide and hematite, even confining growth inside protein nanocages.",
+        "source": "GeekWire",
+        "date": "2026-12-24",
+        "url": "https://www.geekwire.com/2026/nobel-winning-uw-lab-designs-proteins-that-could-help-repair-bones-and-make-computer-chips",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Molecularly programmed catalyst turns nitrate pollution into ammonia",
+        "summary": "Chemists tuned the molecular surroundings of a metal catalyst, not just the metal, to convert nitrate in water into ammonia more selectively.",
+        "source": "Phys.org",
+        "date": "2026-12",
+        "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Captured reactions reveal how 'forever chemicals' break apart under heat",
+        "summary": "NJIT and University of Missouri researchers observed short-lived steps in the thermal breakdown of PFAS, pointing to a weak spot that could improve destruction methods.",
+        "source": "ScienceDaily",
+        "date": "2026-12-18",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+        "added": "2026-12-31"
+      },
       {
         "title": "All-nickel Prussian blue analogue, once thought impossible, is made",
         "summary": "A Kyushu University team built a Prussian blue analogue with nickel at every metal site; it conducted protons better than known analogues.",
@@ -62,20 +102,36 @@
         "date": "2026-12-29",
         "added": "2026-12-30",
         "url": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html"
-      },
-      {
-        "title": "JWST spots a new class of carbon molecules in infrared",
-        "summary": "Infrared data from the James Webb telescope reveal carbon-based molecules not seen before at these wavelengths, shedding light on dying stars.",
-        "source": "Phys.org",
-        "date": "2026-12-28",
-        "added": "2026-12-30",
-        "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "title": "FDA ends 2026 with a record 61 novel drug approvals",
+        "summary": "The US regulator cleared more completely new medicines in 2026 than in any previous year, according to an end-of-year tally.",
+        "source": "Connecticut Public (NPR)",
+        "date": "2026-12-30",
+        "url": "https://www.ctpublic.org/2026-12-30/with-61-novel-drug-approvals-2026-was-a-record-year-for-the-fda",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Rare disease approvals roughly triple, many the first therapy for their condition",
+        "summary": "About 30 rare disease drugs won FDA approval in 2026, and around half were the first treatment ever approved for that disease.",
+        "source": "CNBC",
+        "date": "2026-12-30",
+        "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "EMA committee backs ten new medicines, refuses one over orphan exclusivity",
+        "summary": "The CHMP recommended ten medicines, including a first EU therapy for FOP and an mRNA flu vaccine, but refused pimicotinib because a rival holds orphan market exclusivity.",
+        "source": "Indian Pharma Post",
+        "date": "2026-12-11",
+        "url": "https://www.indianpharmapost.com/regulatory/lite/ema-recommends-10-new-drugs-for-approval-22639",
+        "added": "2026-12-31"
+      },
       {
         "title": "FDA accepts filings for Merck–Moderna cancer vaccine and psilocybin therapy",
         "summary": "The US regulator will review a personalised mRNA cancer vaccine and Compass Pathways' psilocybin treatment, both potential first-of-kind approvals.",
@@ -99,20 +155,44 @@
         "date": "2026-12-23",
         "added": "2026-12-30",
         "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/"
-      },
-      {
-        "title": "AstraZeneca drops volrustomig after Phase 3 futility result",
-        "summary": "A futility analysis in head and neck cancer led AstraZeneca to abandon the bispecific antibody it once valued highly.",
-        "source": "BioSpace",
-        "date": "2026-12-22",
-        "added": "2026-12-30",
-        "url": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "title": "Centre sanctions ₹3,957.83 crore drought relief for Karnataka",
+        "summary": "A high-level committee chaired by the Union Home Minister cleared the aid for Kharif 2026 drought; the state had sought about ₹22,400 crore under the NDRF.",
+        "source": "Deccan Herald",
+        "date": "2026-12-30",
+        "url": "https://www.deccanherald.com/india/karnataka/centre-sanctions-rs-3957-crore-drought-aid-for-karnataka-4272909",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Winter Session ends after seven sittings; Lok Sabha productivity about 141%",
+        "summary": "Both Houses were adjourned sine die on 30 December; the official release says seven Bills were passed by both Houses in one of the shortest sessions in years.",
+        "source": "Deccan Herald",
+        "date": "2026-12-30",
+        "url": "https://deccanherald.com/india/winter-session-saw-more-than-100-productivity-4273052",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "PM E-DRIVE: ₹1,177 crore sanctioned for 11,864 public EV chargers",
+        "summary": "The Heavy Industries Ministry approved charger proposals across 14 states, three UTs and three oil marketing companies after earlier sanctions saw little spending.",
+        "source": "Autocar Professional",
+        "date": "2026-12-29",
+        "url": "https://autocarpro.in/news/ministry-of-heavy-industries-sanctions-rs-1177-crore-for-11864-ev-chargers-under-pm-e-drive-136875",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "RBI Financial Stability Report: bank bad loans at multi-decade low of 1.6%",
+        "summary": "Banks' gross NPA ratio fell to 1.6% in September 2026, but the RBI flagged rising stress in NBFC gold loans, AI-related risks and cyber threats.",
+        "source": "ETV Bharat",
+        "date": "2026-12-30",
+        "url": "https://www.etvbharat.com/en/business/rbi-financial-stability-report-rising-global-debt-ai-financing-and-cyber-threats-pose-risks-even-as-domestic-financial-system-stays-resilient-enn26123005268",
+        "added": "2026-12-31"
+      },
       {
         "title": "Supreme Court appeal revives debate on conversion and reservation",
         "summary": "An appeal against a Madras HC ruling striking certain Christian groups off Tamil Nadu's BC/MBC job lists puts religion-linked quota rules in focus.",
@@ -128,28 +208,36 @@
         "date": "2026-12-29",
         "added": "2026-12-30",
         "url": "https://www.thehindu.com/news/national/tamil-nadu/gulf-of-mannar-marine-national-park-among-indias-best-managed-marine-protected-areas/article71858850.ece"
-      },
-      {
-        "title": "Blast at illegal coal mine in Meghalaya; rescuers search for trapped",
-        "summary": "An explosion at an illegal mine in East Jaintia Hills again exposes rat-hole mining despite the NGT's 2014 ban.",
-        "source": "The Hindu",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
-      },
-      {
-        "title": "Government reviews women-led development: quotas, health and SHGs",
-        "summary": "A year-end PIB review covers the women's reservation laws, the HPV vaccination drive and over 3.7 crore 'Lakhpati Didis'.",
-        "source": "PIB via Drishti IAS",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/29-12-2026"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "title": "UN Security Council hears condemnation of US strike on Cuba but takes no action",
+        "summary": "At an emergency meeting, several members criticised the strike on a Havana naval shipyard while the US defended it; the Council ended without a vote.",
+        "source": "ITV News",
+        "date": "2026-12-29",
+        "url": "https://www.itv.com/news/2026-12-29/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Kremlin says new US-brokered Russia–Ukraine talks could come in January",
+        "summary": "After a Putin–Trump call, a Kremlin aide said Moscow wants a comprehensive settlement rather than a short ceasefire, as a second holiday truce began.",
+        "source": "US News (Reuters)",
+        "date": "2026-12-30",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Rajya Sabha debates tribal rights, forest claims and PESA",
+        "summary": "Opposition members raised rejected forest rights claims and displacement; the Leader of the House rejected their account of the government's record.",
+        "source": "The Kashmir Images",
+        "date": "2026-12-29",
+        "url": "https://thekashmirimages.com/2026/12/29/opposition-mps-flag-chhattisgarh-assembly-incident-allege-denial-of-tribal-rights-in-rajya-sabha-debate/",
+        "added": "2026-12-31"
+      },
       {
         "title": "US strikes military sites in Havana; UN Security Council meets",
         "summary": "US warplanes hit Cuban military facilities; Russia, Mexico and France condemned the strikes and the UNSC held an emergency meeting.",
@@ -173,20 +261,36 @@
         "date": "2026-12-29",
         "added": "2026-12-30",
         "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
-      },
-      {
-        "title": "China widens export licensing to robots and robotics software",
-        "summary": "From 29 December, China requires licences for some legged robots and parts, extending controls that already hit rare earths.",
-        "source": "Legacy IAS",
-        "date": "2026-12-26",
-        "added": "2026-12-30",
-        "url": "https://www.legacyias.com/current-affairs-26-december-2026/"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "items": [
+      {
+        "title": "MIT finds a one-shot learning mechanism in the adult neocortex",
+        "summary": "Long electrical 'plateau potentials' in layer-5 neurons let mouse brains rewire after a single experience; blocking them stopped learning.",
+        "source": "MIT News",
+        "date": "2026-12-23",
+        "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "Timing brain stimulation to ongoing activity makes responses more reliable",
+        "summary": "Stimulating the brain at moments chosen from its own rhythm cut response variability by up to about a quarter, a step towards more consistent therapies.",
+        "source": "ScienceDaily",
+        "date": "2026-12-08",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+        "added": "2026-12-31"
+      },
+      {
+        "title": "The amygdala helps filter which memories we keep",
+        "summary": "Recordings from more than 100 patients suggest the amygdala tags emotionally significant moments so that they are more likely to be stored long term.",
+        "source": "ScienceDaily",
+        "date": "2026-12-02",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+        "added": "2026-12-31"
+      },
       {
         "title": "Twenty minutes of meditation sharpens the brain's error alarm",
         "summary": "A short meditation session strengthened brain activity linked to noticing mistakes, hinting mindfulness may cut everyday errors.",
@@ -210,14 +314,6 @@
         "date": "2026-12-29",
         "added": "2026-12-30",
         "url": "https://www.psypost.org/part-of-the-reason-cigarette-smoking-runs-in-families-is-genetic-nurture/"
-      },
-      {
-        "title": "Five minutes with an AI chatbot changed a third of people's minds",
-        "summary": "A short chatbot chat led nearly one in three people to drop a false belief, especially when they thought it was a human expert.",
-        "source": "ScienceDaily",
-        "date": "2026-12-24",
-        "added": "2026-12-30",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
       }
     ]
   }
