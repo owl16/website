@@ -1,7 +1,31 @@
 {
   "philosophy": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "date": "2027-01-01",
+        "paper": "GS IV · Ethics",
+        "topic": "Just war theory: when, if ever, is the use of force morally justified?",
+        "summary": "The US strikes on Cuba and an open letter by international lawyers calling them unlawful have revived an old question: what makes the use of force just? Just war theory offers a structured way to judge the decision to go to war, the conduct of war and the peace that follows, and it is a useful frame for GS IV answers on international ethics.",
+        "points": [
+          "Jus ad bellum (right to go to war): just cause, legitimate authority, right intention, last resort, proportionality and a reasonable chance of success.",
+          "Jus in bello (right conduct in war): distinction between combatants and civilians, proportionality of harm and military necessity; codified largely in the Geneva Conventions.",
+          "Jus post bellum (justice after war): fair terms of peace, reconstruction and accountability, so that a ceasefire becomes a durable settlement.",
+          "Roots: Augustine and Aquinas in Christian thought, Grotius in early international law, and Michael Walzer's 'Just and Unjust Wars' (1977) in modern debate; India's epics describe rules of dharmayuddha, and Kautilya distinguishes the righteous conqueror (dharmavijayi) from greedy and demonic ones.",
+          "Pre-emption versus prevention: striking an imminent threat is widely seen as defensible; striking a distant or speculative one is not, because it erodes the rule against aggression.",
+          "Gandhian critique: non-violence treats means as inseparable from ends and asks whether force can ever produce lasting peace."
+        ],
+        "fact": "The 'Caroline test', from the 1837 Caroline incident, says self-defence must be 'instant, overwhelming, leaving no choice of means, and no moment for deliberation'.",
+        "question": "‘Pre-emptive force may sometimes be prudent, but is it ever just?’ Discuss with reference to just war theory. (150 words)",
+        "keywords": [
+          "Jus ad bellum",
+          "Jus in bello",
+          "Pre-emption",
+          "Proportionality",
+          "Dharmayuddha",
+          "Caroline test"
+        ]
+      },
       {
         "date": "2026-12-31",
         "paper": "GS IV · Ethics",
@@ -25,35 +49,36 @@
           "IHL",
           "CCW"
         ]
-      },
-      {
-        "date": "2026-12-30",
-        "paper": "GS IV · Ethics",
-        "topic": "Risk, prudence and practical wisdom (phronesis) in public decisions",
-        "summary": "A new essay asks what separates a wise risk from a foolish one. For a civil servant this is a daily question: every policy carries uncertain outcomes, and ethics lies in how risks are judged, shared and owned rather than in avoiding them altogether.",
-        "points": [
-          "Aristotle's phronesis (practical wisdom): the capacity to see what a particular situation demands; rules alone cannot settle hard cases.",
-          "Doctrine of the mean: courage lies between rashness (foolish risk) and cowardice (refusing all risk); 'policy paralysis' is the bureaucratic form of cowardice.",
-          "Ulrich Beck's 'Risk Society' (1986): modern societies increasingly manage risks they themselves create, from industrial pollution to new technologies.",
-          "Precautionary principle (Rio Declaration, 1992, Principle 15): lack of full scientific certainty should not delay cost-effective measures against serious or irreversible harm.",
-          "Fair distribution of risk: ethical failure often lies in pushing risk onto those without a voice (workers, tribal communities, future generations).",
-          "Good practice: record reasons, consult those affected, pilot before scaling, and accept accountability for honest errors made in good faith."
-        ],
-        "fact": "The precautionary principle appears as Principle 15 of the 1992 Rio Declaration on Environment and Development.",
-        "question": "\"An administrator who takes no risks also takes no responsibility.\" Discuss with reference to practical wisdom in public service. (150 words)",
-        "keywords": [
-          "phronesis",
-          "doctrine of the mean",
-          "risk society",
-          "precautionary principle",
-          "accountability"
-        ]
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "date": "2027-01-01",
+        "paper": "GS III · Science & Technology",
+        "topic": "Chirality and asymmetric catalysis: why the 'handedness' of molecules matters for medicines",
+        "summary": "December's catalysis papers from Scripps Research and others focus on making just one mirror-image form of a molecule. This matters because the two forms of a chiral drug can act very differently in the body, so controlling chirality is central to drug safety and to India's ambitions in bulk-drug manufacturing.",
+        "points": [
+          "A chiral molecule cannot be superimposed on its mirror image, like a left and right hand; the two forms are called enantiomers.",
+          "Enantiomers share most physical properties but interact differently with chiral biological targets such as enzymes and receptors, so one may heal while the other is inactive or harmful.",
+          "The thalidomide tragedy of the late 1950s and early 1960s made regulators insist on studying each enantiomer of a chiral drug.",
+          "Asymmetric catalysis uses a small amount of a chiral catalyst to make mostly one enantiomer, avoiding wasteful separation of mixtures.",
+          "'Chiral switches' turn older racemic drugs into single-enantiomer versions, such as esomeprazole from omeprazole and levocetirizine from cetirizine.",
+          "For India, the 'pharmacy of the world', efficient chiral synthesis supports cheaper APIs and the goals of the PLI scheme for bulk drugs."
+        ],
+        "fact": "The 2001 Nobel Prize in Chemistry went to Knowles, Noyori and Sharpless for chirally catalysed reactions; the 2021 prize went to List and MacMillan for asymmetric organocatalysis.",
+        "question": "What is chirality? Explain why asymmetric synthesis matters for drug safety and for India's pharmaceutical self-reliance. (150 words)",
+        "keywords": [
+          "Chirality",
+          "Enantiomers",
+          "Asymmetric catalysis",
+          "Thalidomide",
+          "Organocatalysis",
+          "API"
+        ]
+      },
       {
         "date": "2026-12-31",
         "paper": "GS III · Science & Technology",
@@ -77,35 +102,36 @@
           "BioE3",
           "Green manufacturing"
         ]
-      },
-      {
-        "date": "2026-12-30",
-        "paper": "GS III · Science & Technology",
-        "topic": "Prussian blue analogues: from an old pigment to sodium-ion batteries",
-        "summary": "Researchers have made an all-nickel Prussian blue analogue that conducts protons well. Prussian blue analogues (PBAs) are open-framework materials now used as cathodes in sodium-ion batteries, which could reduce India's dependence on imported lithium.",
-        "points": [
-          "Prussian blue is iron hexacyanoferrate; first made in Berlin in the early 1700s and long used as a pigment.",
-          "PBAs replace iron with other metals (nickel, manganese, cobalt); their open cubic framework lets ions such as Na+ and K+ move in and out easily.",
-          "Sodium-ion batteries: sodium is abundant and cheap; they work better in cold, can be shipped at zero charge, but have lower energy density than lithium-ion.",
-          "Suitable for grid storage and two-wheelers, which matters for India's renewable energy integration.",
-          "Policy link: PLI scheme for Advanced Chemistry Cell (ACC) battery storage (2021) is technology-neutral and can cover sodium-ion cells.",
-          "Medical use: Prussian blue is an antidote that binds radioactive caesium and thallium in the gut."
-        ],
-        "fact": "Prussian blue is on the WHO Model List of Essential Medicines as an antidote for thallium and radioactive caesium poisoning.",
-        "question": "Sodium-ion batteries could complement lithium-ion in India's energy transition. Examine their advantages and limitations. (150 words)",
-        "keywords": [
-          "Prussian blue analogue",
-          "sodium-ion battery",
-          "cathode",
-          "ACC PLI",
-          "energy storage"
-        ]
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "date": "2027-01-01",
+        "paper": "GS II · Health / GS III · Economy",
+        "topic": "Regulating drug prices: US Medicare negotiation and India's DPCO model",
+        "summary": "On 1 January 2027 Medicare's negotiated prices for 15 more drugs took effect in the US. India has controlled prices of essential medicines for decades, and comparing the two systems helps answer a recurring UPSC question: how to make medicines affordable without choking supply and innovation.",
+        "points": [
+          "US model: the Inflation Reduction Act, 2022 lets Medicare negotiate prices for selected high-spend drugs; the first 10 prices took effect in 2026 and 15 more from 1 January 2027.",
+          "India's legal base: the Drugs (Prices Control) Order, 2013, issued under the Essential Commodities Act, 1955; the National Pharmaceutical Pricing Authority (NPPA) fixes and enforces ceiling prices.",
+          "Scheduled formulations are those in the National List of Essential Medicines (NLEM 2022 has 384 medicines); ceiling prices are market-based, using the average price of brands with at least 1% market share.",
+          "Ceiling prices are revised yearly in line with the Wholesale Price Index; other drugs may raise prices by up to 10% a year.",
+          "Supporting tools: trade-margin rationalisation (used for cancer drugs and devices such as stents and knee implants), Jan Aushadhi generic stores and price monitoring.",
+          "Trade-offs: tight controls can lead to shortages, lower quality or firms exiting products; DPCO 2013 exempts certain new patented drugs for five years to protect innovation."
+        ],
+        "fact": "The National Pharmaceutical Pricing Authority (NPPA) was set up in 1997 under the Department of Pharmaceuticals.",
+        "question": "Price control on essential medicines improves access but may hurt supply and innovation. Critically examine with reference to the Drugs (Prices Control) Order, 2013. (250 words)",
+        "keywords": [
+          "DPCO 2013",
+          "NPPA",
+          "NLEM",
+          "Ceiling price",
+          "Trade margin",
+          "Jan Aushadhi"
+        ]
+      },
       {
         "date": "2026-12-31",
         "paper": "GS II · Health / GS III",
@@ -129,36 +155,36 @@
           "Centres of Excellence",
           "Access to medicines"
         ]
-      },
-      {
-        "date": "2026-12-30",
-        "paper": "GS II · Health",
-        "topic": "HPV vaccination and India's goal of eliminating cervical cancer",
-        "summary": "A year-end government review highlights the national HPV vaccination drive launched in 2026 for girls around 14 years, using a single dose. Cervical cancer is largely preventable, making this one of the most cost-effective public-health investments.",
-        "points": [
-          "Persistent infection with high-risk HPV types, mainly 16 and 18, causes most cervical cancers.",
-          "WHO global strategy (2020) sets 90-70-90 targets for 2030: 90% girls vaccinated by 15, 70% women screened, 90% of those with disease treated.",
-          "WHO's advisory group SAGE (2022) said a single dose gives protection comparable to two doses, easing cost and logistics.",
-          "India's indigenous quadrivalent vaccine Cervavac was developed by Serum Institute of India with DBT–BIRAC support.",
-          "Challenges: vaccine hesitancy and misinformation, reaching out-of-school girls, need for consent, and weak screening coverage for adult women.",
-          "Way forward: school-based delivery, ASHA outreach, U-WIN digital records, and linking vaccination with screening (VIA, HPV DNA tests) under NP-NCD."
-        ],
-        "fact": "WHO's elimination threshold for cervical cancer is fewer than 4 cases per 100,000 women per year.",
-        "question": "\"Cervical cancer is the most preventable cancer, yet it remains a leading killer of Indian women.\" Discuss the role of HPV vaccination and screening. (250 words)",
-        "keywords": [
-          "HPV",
-          "Cervavac",
-          "90-70-90",
-          "single-dose",
-          "vaccine hesitancy",
-          "cervical cancer"
-        ]
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "date": "2027-01-01",
+        "paper": "GS II · Polity & Governance",
+        "topic": "Appointing High Court Chief Justices: the Collegium system and the Memorandum of Procedure",
+        "summary": "On 31 December 2026 the Centre notified new Chief Justices for five High Courts on the Supreme Court Collegium's advice. The episode is a good revision point for how judges are appointed in India and the long debate on transparency and delay in that process.",
+        "points": [
+          "Article 217: High Court judges are appointed by the President after consultation with the Chief Justice of India, the Governor and, for judges other than the Chief Justice, the High Court's Chief Justice.",
+          "The Second (1993) and Third (1998) Judges Cases gave primacy to the judiciary through the collegium; the NJAC created by the 99th Amendment was struck down in 2015 (Fourth Judges Case).",
+          "By convention, a High Court Chief Justice is appointed from outside the state, to keep the office free of local influence.",
+          "Article 222 allows transfer of judges between High Courts; Article 223 lets the President appoint an acting Chief Justice when the post is vacant.",
+          "The Memorandum of Procedure, which guides the steps and timelines of appointments, is still not finalised between the government and the judiciary.",
+          "Issues: delays in notifying recommendations, segregation of names from a collegium list, lack of published reasons, and low diversity on the bench."
+        ],
+        "fact": "Article 223 empowers the President to appoint an acting Chief Justice of a High Court when the office is vacant or the Chief Justice is unable to act.",
+        "question": "The collegium system has protected judicial independence but not transparency. Critically examine, with suggestions for reform. (150 words)",
+        "keywords": [
+          "Article 217",
+          "Collegium",
+          "Memorandum of Procedure",
+          "NJAC",
+          "Judges Cases",
+          "Article 223"
+        ]
+      },
       {
         "date": "2026-12-31",
         "paper": "GS II · Polity & Federalism",
@@ -182,36 +208,36 @@
           "River basin management",
           "Hirakud"
         ]
-      },
-      {
-        "date": "2026-12-30",
-        "paper": "GS II · Social Justice",
-        "topic": "NAMASTE: dignity and safety for sanitation workers",
-        "summary": "Recent updates on the NAMASTE scheme show its expansion from sewer and septic-tank workers to waste pickers. It aims to end hazardous manual cleaning and deaths in sewers by mechanising work and giving workers safety gear, insurance and enterprise support.",
-        "points": [
-          "NAMASTE (National Action for Mechanised Sanitation Ecosystem) began in 2023–24 as a central sector scheme of the Ministry of Social Justice with the Ministry of Housing and Urban Affairs; NSKFDC implements it.",
-          "It subsumed the Self-Employment Scheme for Rehabilitation of Manual Scavengers (SRMS) and later extended to waste pickers.",
-          "Legal base: Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 bans hazardous cleaning without protective gear.",
-          "Safai Karamchari Andolan v. Union of India (2014): Supreme Court ordered compensation for sewer deaths; Balram Singh v. Union of India (2023) raised it to Rs 30 lakh.",
-          "Components: profiling of workers, PPE and training, Ayushman Bharat health cover, capital subsidy for sanitation machinery, Emergency Response Sanitation Units in cities.",
-          "Gaps: contractors still send workers into tanks, caste stigma persists, and data on informal workers is weak."
-        ],
-        "fact": "In Balram Singh v. Union of India (2023), the Supreme Court raised compensation for sewer deaths to Rs 30 lakh.",
-        "question": "Despite a 2013 law, deaths in sewers and septic tanks continue in India. Analyse the reasons and assess the NAMASTE scheme. (250 words)",
-        "keywords": [
-          "NAMASTE",
-          "manual scavenging",
-          "PEMSR Act 2013",
-          "NSKFDC",
-          "waste pickers",
-          "dignity of labour"
-        ]
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "date": "2027-01-01",
+        "paper": "GS II · International Relations",
+        "topic": "Prisoners of war and international humanitarian law: the Third Geneva Convention",
+        "summary": "Russia and Ukraine exchanged another 700 prisoners of war as a US-brokered New Year truce began. Prisoner exchanges are among the few steps warring sides still take together, and they rest on a body of international humanitarian law that UPSC expects aspirants to know.",
+        "points": [
+          "The Third Geneva Convention (1949) defines who is a prisoner of war and sets rules for humane treatment, food, medical care, communication with families and release.",
+          "POWs may be questioned but cannot be coerced; they must not be used as human shields or exposed to public curiosity.",
+          "They must be released and repatriated without delay after active hostilities end; seriously sick or wounded POWs may be repatriated even during the war.",
+          "The International Committee of the Red Cross (ICRC) has a right to visit POWs and often acts as a neutral go-between in exchanges.",
+          "India example: after the 1971 war, about 93,000 Pakistani POWs were held and later repatriated following the Simla Agreement (1972) and the Delhi Agreement (1973).",
+          "India has ratified all four Geneva Conventions and implements them through the Geneva Conventions Act, 1960."
+        ],
+        "fact": "India enacted the Geneva Conventions Act in 1960 to give domestic effect to the four Geneva Conventions of 1949.",
+        "question": "How does international humanitarian law protect prisoners of war? Examine its effectiveness in present-day conflicts. (150 words)",
+        "keywords": [
+          "Third Geneva Convention",
+          "Prisoners of war",
+          "ICRC",
+          "IHL",
+          "Repatriation",
+          "Simla Agreement"
+        ]
+      },
       {
         "date": "2026-12-31",
         "paper": "GS II · International Relations",
@@ -235,36 +261,36 @@
           "Energy security",
           "UN Charter"
         ]
-      },
-      {
-        "date": "2026-12-30",
-        "paper": "GS II · International Relations",
-        "topic": "Use of force and the UN Charter: Article 2(4), self-defence and the Security Council",
-        "summary": "US strikes on military sites in Cuba and the emergency UN Security Council meeting that followed raise a classic question: when is the use of force lawful? The UN Charter answers narrowly, and India's own stance has long favoured sovereignty and peaceful settlement.",
-        "points": [
-          "Article 2(4): members must refrain from the threat or use of force against the territorial integrity or political independence of any state.",
-          "Only two clear exceptions: self-defence against an armed attack (Article 51) and force authorised by the Security Council under Chapter VII (Articles 39–42).",
-          "Customary limits on self-defence: necessity and proportionality (the Caroline test, 1837); anticipatory self-defence remains contested.",
-          "ICJ, Nicaragua v. United States (1986): the Court held that US support to the Contras and mining of harbours breached the prohibition on force and non-intervention.",
-          "Veto problem: when a P5 member is involved, the Council is often blocked; 'Uniting for Peace' (1950) lets the General Assembly step in.",
-          "India's approach: respect for sovereignty, dialogue and diplomacy, and calls for Security Council reform."
-        ],
-        "fact": "Article 51 of the UN Charter requires states using self-defence to immediately report the measures to the Security Council.",
-        "question": "The prohibition on the use of force is the cornerstone of the UN Charter, yet it is often bypassed. Examine with recent examples and India's position. (250 words)",
-        "keywords": [
-          "Article 2(4)",
-          "Article 51",
-          "Chapter VII",
-          "Nicaragua case",
-          "Uniting for Peace",
-          "sovereignty"
-        ]
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "date": "2027-01-01",
+        "paper": "GS IV · Attitude & Emotional Intelligence",
+        "topic": "Habits, self-control and New Year resolutions: the psychology of lasting change",
+        "summary": "The new year brings a wave of resolutions, most of which fade within weeks. Psychology explains why change is hard and what makes it last, lessons that apply directly to the character and self-discipline expected of civil servants.",
+        "points": [
+          "Habits form through a cue, routine and reward loop; with repetition, behaviour shifts from deliberate control to automatic patterns involving the basal ganglia.",
+          "The 'fresh start effect': dates such as New Year or a birthday give people a sense of a clean slate, raising motivation to begin new goals.",
+          "Implementation intentions ('If X happens, I will do Y') make follow-through far more likely than vague goals.",
+          "Self-efficacy (Bandura): belief in one's ability to succeed, built through small wins, predicts persistence more than willpower alone.",
+          "Environment design, such as removing temptations and making good choices easy, works better than relying only on self-control.",
+          "For administrators: integrity, punctuality and empathy are habits, not one-time decisions; routines protect values under pressure."
+        ],
+        "fact": "A 2009 UCL study (Lally and colleagues) found new habits took a median of about 66 days to become automatic, with wide individual variation.",
+        "question": "‘Character is habit long continued.’ Examine the relevance of this idea for building integrity in public service. (150 words)",
+        "keywords": [
+          "Habit loop",
+          "Fresh start effect",
+          "Implementation intentions",
+          "Self-efficacy",
+          "Self-regulation",
+          "Character"
+        ]
+      },
       {
         "date": "2026-12-31",
         "paper": "GS IV · Emotional intelligence / Essay",
@@ -287,30 +313,6 @@
           "Empathy vs compassion",
           "Resilience",
           "Mission Karmayogi"
-        ]
-      },
-      {
-        "date": "2026-12-30",
-        "paper": "GS IV · Emotional Intelligence",
-        "topic": "Mindfulness, self-compassion and learning from one's mistakes",
-        "summary": "New studies link brief meditation to stronger brain signals of error awareness, and therapy-linked gains to higher self-compassion. Together they show that noticing mistakes without self-punishment is a skill that can be trained, which is central to emotional intelligence in administration.",
-        "points": [
-          "Error awareness: the brain produces quick electrical signals after a mistake (error-related negativity); conscious recognition follows. Mindfulness appears to strengthen this monitoring.",
-          "Self-awareness is the first pillar in Daniel Goleman's model of emotional intelligence, followed by self-regulation, motivation, empathy and social skills.",
-          "Kristin Neff's self-compassion has three parts: self-kindness, common humanity and mindfulness; it differs from self-pity and from self-esteem.",
-          "Self-compassion predicts owning up to mistakes; harsh self-criticism tends to produce denial, blame-shifting and burnout.",
-          "Administrative use: a culture where officers report errors early (like aviation's safety reporting) prevents small lapses becoming disasters.",
-          "Caution: many meditation and psychedelic studies are small or lack placebo controls, so effects should not be overstated."
-        ],
-        "fact": "Daniel Goleman popularised emotional intelligence in his 1995 book 'Emotional Intelligence'.",
-        "question": "\"Admitting a mistake is a mark of strength, not weakness, in public life.\" Discuss with the help of the concepts of self-awareness and self-compassion. (150 words)",
-        "keywords": [
-          "mindfulness",
-          "error awareness",
-          "self-compassion",
-          "Goleman",
-          "self-regulation",
-          "just culture"
         ]
       }
     ]

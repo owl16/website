@@ -1,6 +1,328 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "papers": {
+        "gs1": {
+          "label": "GS I",
+          "area": "Geography · Climatology & disasters",
+          "topic": "Cold waves, dense fog and western disturbances: north India's winter hazards",
+          "why": "The IMD has warned of cold-wave spells, very dense fog and a fresh western disturbance across north India into the first week of January 2027, while a red avalanche alert shut schools and over 300 roads in Himachal Pradesh. Winter weather links physical geography with disaster management, agriculture and public health, a favourite combination for UPSC.",
+          "news": [
+            {
+              "title": "New Year's first weekend: IMD issues rain and dense fog alert",
+              "source": "Business Today",
+              "date": "2026-12-31",
+              "url": "https://www.businesstoday.in/india/story/new-years-first-weekend-planning-a-jan-2-3-getaway-imd-issues-rain-dense-fog-alert-576592-2026-12-31"
+            },
+            {
+              "title": "Himachal: 339 roads closed, schools shut after avalanche alert in Lahaul and Spiti",
+              "source": "The Tribune",
+              "date": "2026-12-30",
+              "url": "https://www.tribuneindia.com/news/himachal/himachal-339-roads-closed-schools-shut-following-avalanche-alert-in-lahaul-and-spiti/"
+            }
+          ],
+          "points": [
+            "IMD criteria (plains): a cold wave is declared when the minimum temperature is 10°C or less and 4.5–6.4°C below normal (severe: more than 6.4°C below), or when the actual minimum falls to 4°C or less (severe: 2°C or less).",
+            "Causes: cold, dry north-westerly winds after a western disturbance passes, clear skies that allow strong night-time radiative cooling, and fresh snow cover over the Himalaya.",
+            "Western disturbances are extra-tropical low-pressure systems from the Mediterranean region, carried east by the subtropical westerly jet; they bring winter rain and snow that rabi wheat and Himalayan water supplies depend on.",
+            "Radiation fog forms on calm, clear, humid nights; the Indo-Gangetic Plain's high aerosol load supplies condensation nuclei and makes fog thicker and longer-lasting, disrupting flights, trains and road traffic.",
+            "Avalanches occur mostly on slopes of about 30–45°; DRDO's Defence Geoinformatics Research Establishment issues avalanche warnings for the Western Himalaya.",
+            "Impacts: deaths among the homeless and outdoor workers, respiratory illness, crop frost damage and accidents; responses include state cold-wave action plans, night shelters, fog-safe devices on trains and CAT III landing systems at airports."
+          ],
+          "facts": [
+            "Frost and cold wave, and avalanche, are among the notified disasters eligible for assistance from the SDRF and NDRF.",
+            "Western disturbances originate over the Mediterranean region and are steered eastward by the subtropical westerly jet stream."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 150 words",
+              "q": "What are western disturbances? Explain their role in India's winter weather and in rabi agriculture.",
+              "hints": [
+                "Origin over the Mediterranean; movement with the subtropical westerly jet",
+                "Winter rain and snow in north-west India; Himalayan snowpack",
+                "Benefit to wheat and mustard; risk of hailstorms and unseasonal rain",
+                "Changing frequency and intensity with climate change"
+              ]
+            },
+            {
+              "type": "Mains · 250 words",
+              "q": "Cold waves kill quietly and receive far less attention than heatwaves. Examine the causes and impacts of cold waves in India and suggest a governance framework to manage them.",
+              "hints": [
+                "IMD criteria; meteorological causes",
+                "Vulnerable groups: homeless, elderly, outdoor workers, livestock",
+                "Notified disaster under SDRF; NDMA guidelines; state cold-wave action plans",
+                "Night shelters, early warning, health-system readiness, urban planning"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "Consider the following statements:\n1. Western disturbances are tropical cyclones that form over the Arabian Sea.\n2. Radiation fog forms most readily on clear, calm nights.\n3. Cold wave is a notified disaster eligible for SDRF assistance.\nWhich of the statements given above are correct?\n(a) 1 and 2 only (b) 2 and 3 only (c) 1 and 3 only (d) 1, 2 and 3",
+              "hints": [
+                "Answer: (b) 2 and 3 only — western disturbances are extra-tropical systems from the Mediterranean region, not Arabian Sea cyclones."
+              ]
+            }
+          ],
+          "keywords": [
+            "Cold wave",
+            "Western disturbance",
+            "Radiation fog",
+            "Subtropical westerly jet",
+            "Avalanche",
+            "SDRF"
+          ]
+        },
+        "gs2": {
+          "label": "GS II",
+          "area": "Polity · Elections & federalism",
+          "topic": "The new Delimitation Commission: redrawing constituencies and the federal balance",
+          "why": "On 30 December 2026 the Centre notified a Delimitation Commission headed by former Supreme Court judge Satish Chandra Sharma, with the Chief Election Commissioner as ex-officio member and a two-year term. Delimitation decides how many seats each state gets and where constituency lines run, touching representation, federalism, reservation and women's quota all at once.",
+          "news": [
+            {
+              "title": "Centre appoints former SC judge Satish Chandra Sharma to head Delimitation Commission",
+              "source": "The Hans India",
+              "date": "2026-12-30",
+              "url": "https://www.thehansindia.com/news/national/centre-appoints-former-supreme-court-judge-satish-chandra-sharma-to-head-delimitation-commission-1157889"
+            },
+            {
+              "title": "Why the Delimitation Commission has triggered fears of bias",
+              "source": "The Federal",
+              "url": "https://thefederal.com/delimitationdebate/delimitation-commission-narendra-modi-268102"
+            }
+          ],
+          "points": [
+            "Constitutional basis: Article 82 (readjustment of Lok Sabha seats after each census) and Article 170 (Assembly seats); Parliament enacts a Delimitation Act and the Commission is set up under it.",
+            "Earlier commissions worked in 1952, 1963, 1973 and 2002; their orders have the force of law and Article 329(a) restricts courts from questioning laws on delimitation.",
+            "The 42nd Amendment (1976) froze the allocation of seats among states on the 1971 Census; the 84th Amendment (2001) extended the freeze until the first census after 2026, and the 87th Amendment (2003) allowed boundaries within states to be redrawn on the 2001 Census.",
+            "Federal concern: states that controlled population growth, largely in the south, fear losing relative weight; options debated include keeping state shares fixed while enlarging the House, or weighted formulas.",
+            "Linked reforms: reserved SC/ST seats are re-identified during delimitation (Articles 330 and 332), and women's reservation under the 106th Amendment (2023) takes effect after delimitation based on the first census after its commencement.",
+            "Credibility depends on perceived neutrality, public hearings in each state, transparent criteria and associate members from Parliament and Assemblies being heard."
+          ],
+          "facts": [
+            "The 84th Constitutional Amendment (2001) froze the inter-state allocation of Lok Sabha seats on the basis of the 1971 Census until the first census after 2026.",
+            "Four Delimitation Commissions have functioned before: in 1952, 1963, 1973 and 2002."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "Delimitation after the 2027 Census could reward population growth and penalise states that achieved demographic transition. Critically examine the options for balancing equal representation with federal fairness.",
+              "hints": [
+                "One person, one vote vs federal balance",
+                "Population trends across states; TFR divergence",
+                "Options: freeze shares, enlarge House, weighted formula, strengthen Rajya Sabha",
+                "Need for consensus through an inter-state dialogue"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Discuss the constitutional and legal framework for delimitation in India and the safeguards that ensure its independence.",
+              "hints": [
+                "Articles 82, 170, 327, 329(a)",
+                "Delimitation Acts and earlier commissions",
+                "Composition: judge as chair, CEC, associate members",
+                "Public hearings, gazette notification, finality of orders"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "With reference to delimitation in India, consider the following statements:\n1. The 84th Amendment froze the allocation of Lok Sabha seats among states until the first census after 2026.\n2. Orders of the Delimitation Commission can be modified by the Lok Sabha by a simple resolution.\nWhich of the statements given above is/are correct?\n(a) 1 only (b) 2 only (c) Both 1 and 2 (d) Neither 1 nor 2",
+              "hints": [
+                "Answer: (a) 1 only — the Commission's orders have the force of law; the Lok Sabha or an Assembly may discuss them but cannot modify them."
+              ]
+            }
+          ],
+          "keywords": [
+            "Delimitation Commission",
+            "Article 82",
+            "84th Amendment",
+            "Federalism",
+            "Reserved constituencies",
+            "Women's reservation"
+          ]
+        },
+        "gs3": {
+          "label": "GS III",
+          "area": "Internal Security · Left-Wing Extremism",
+          "topic": "No district now 'LWE-affected': consolidating the gains against Maoist insurgency",
+          "why": "Home Ministry data released on 30 December 2026 say no district is now classed as affected by Left-Wing Extremism, with 885 Maoists surrendering and 59 killed during the year. The harder task now is to prevent a relapse by addressing the governance gaps that let the insurgency grow.",
+          "news": [
+            {
+              "title": "No district now affected by Left Wing Extremism; 885 Naxals surrendered, 59 killed in 2026: Govt data",
+              "source": "ANI",
+              "date": "2026-12-30",
+              "url": "https://www.aninews.in/news/national/general-news/no-district-now-affected-by-left-wing-extremism-885-naxals-surrendered-59-killed-in-2026-govt-data20261230183333/"
+            }
+          ],
+          "points": [
+            "Year-end official data: 885 surrenders, 229 arrests and 59 Maoists killed in 2026; five security personnel and six civilians died in Maoist-related violence during the year.",
+            "Strategy: the SAMADHAN doctrine (2017) combined smart leadership, aggressive strategy, motivation and training, actionable intelligence, dashboards, technology, action plans and choking financing.",
+            "Development track: Road Connectivity Project for LWE areas, mobile towers, Aspirational Districts Programme, Eklavya schools, banking and postal outreach in remote areas.",
+            "Security track: forward operating bases in former strongholds such as Abujhmarh and south Bastar, coordinated state–central operations, and surrender-cum-rehabilitation policies.",
+            "Root causes to address: land alienation, displacement by mining, weak implementation of PESA (1996) and the Forest Rights Act (2006), and distrust of the police.",
+            "Risks ahead: remnant cadres regrouping across state borders, urban support networks, and a security vacuum if camps are withdrawn before civil administration is firmly established."
+          ],
+          "facts": [
+            "SAMADHAN, the Home Ministry's multi-pronged strategy against Left-Wing Extremism, was announced in 2017.",
+            "The CPI (Maoist) was formed in 2004 by the merger of the People's War Group and the Maoist Communist Centre of India."
+          ],
+          "questions": [
+            {
+              "type": "Mains · 250 words",
+              "q": "With Left-Wing Extremism sharply reduced, the challenge shifts from clearing territory to holding and building it. Discuss the measures needed to prevent a resurgence.",
+              "hints": [
+                "Clear–hold–build approach",
+                "PESA, FRA, minor forest produce rights, grievance redress",
+                "Policing reforms, local recruitment, intelligence",
+                "Rehabilitation of surrendered cadres; monitoring remnants"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "Explain how development deficits and governance gaps contributed to the spread of Left-Wing Extremism in central India.",
+              "hints": [
+                "Land alienation and displacement",
+                "Absence of state services and roads",
+                "Exploitation by intermediaries; forest laws",
+                "Weak local self-government"
+              ]
+            },
+            {
+              "type": "Prelims",
+              "q": "The SAMADHAN strategy of the Government of India is related to:\n(a) cyber-crime prevention (b) countering Left-Wing Extremism (c) inter-state water disputes (d) coastal security",
+              "hints": [
+                "Answer: (b) — SAMADHAN is the Home Ministry's 2017 strategy to counter Left-Wing Extremism."
+              ]
+            }
+          ],
+          "keywords": [
+            "Left-Wing Extremism",
+            "SAMADHAN",
+            "Surrender policy",
+            "PESA",
+            "Forest Rights Act",
+            "Clear-hold-build"
+          ]
+        },
+        "gs4": {
+          "label": "GS IV",
+          "area": "Ethics · Probity, impartiality and conflict of interest",
+          "topic": "Justice must be seen to be done: conflict of interest and the appearance of impartiality",
+          "why": "The appointment of a recently retired Supreme Court judge to head the Delimitation Commission has drawn questions from the Opposition about impartiality. Whatever view one takes of this case, it raises a standard GS IV theme: how public officials should handle real and perceived conflicts of interest.",
+          "news": [
+            {
+              "title": "Delimitation chief's CEC stand under spotlight",
+              "source": "The Hans India",
+              "date": "2026-12-31",
+              "url": "https://www.thehansindia.com/news/cities/new-delhi/delimitation-chiefs-cec-stand-under-spotlight-1158151"
+            }
+          ],
+          "points": [
+            "Nemo judex in causa sua: no one should be a judge in their own cause; a principle of natural justice that also applies to administrative decisions.",
+            "Perceived bias matters as much as actual bias: 'justice should not only be done, but should manifestly and undoubtedly be seen to be done' (Lord Hewart, R v Sussex Justices, 1924).",
+            "The Bangalore Principles of Judicial Conduct (2002) list independence, impartiality, integrity, propriety, equality, and competence and diligence.",
+            "Tools for managing conflicts: disclosure, recusal, cooling-off periods before post-retirement or private-sector roles, and transparent selection committees.",
+            "Post-retirement appointments raise a wider debate: expertise is valuable, but the prospect of future office may be seen to influence present decisions.",
+            "Public trust in institutions rests on both the integrity of individuals and the design of procedures that make integrity visible."
+          ],
+          "facts": [
+            "The Bangalore Principles of Judicial Conduct were adopted in 2002 and set out six core values for judges.",
+            "The phrase 'justice must be seen to be done' comes from Lord Hewart's judgment in R v Sussex Justices (1924)."
+          ],
+          "questions": [
+            {
+              "type": "Case study · 250 words",
+              "q": "You are a senior officer chairing a selection panel for a state regulatory commission. A day before interviews you learn that a strong candidate once worked under you and co-authored a report with you, and that another panel member's son is counsel for the candidate's department in a pending case. The government wants the post filled within the week. What are the ethical issues, and what would you do?",
+              "hints": [
+                "Stakeholders: candidates, panel, government, public, the regulator's credibility",
+                "Options: proceed silently, withdraw the candidate, disclose and recuse, postpone",
+                "Best course: disclose both links in writing, recuse from that candidate's assessment, ask the member to do the same, record reasons",
+                "Values: impartiality, transparency, fairness, accountability"
+              ]
+            },
+            {
+              "type": "Mains · 150 words",
+              "q": "‘Perceived conflict of interest can damage public trust as much as actual wrongdoing.’ Discuss with suitable examples.",
+              "hints": [
+                "Actual vs apparent vs potential conflict",
+                "Natural justice; Sussex Justices principle",
+                "Disclosure, recusal, cooling-off periods",
+                "Institutional trust and legitimacy"
+              ]
+            }
+          ],
+          "keywords": [
+            "Conflict of interest",
+            "Recusal",
+            "Natural justice",
+            "Impartiality",
+            "Cooling-off period",
+            "Bangalore Principles"
+          ]
+        },
+        "essay": {
+          "label": "Essay",
+          "area": "Essay · Themes from the week",
+          "topic": "Representation, trust, restraint and habit: essay themes for the new year",
+          "why": "The year's first news cycle brings a new Delimitation Commission, rules that bind messaging apps to SIM cards to fight fraud, a fragile holiday truce in Ukraine and the annual season of resolutions. Each points to a lasting philosophical theme that can anchor a UPSC essay.",
+          "news": [
+            {
+              "title": "Centre appoints former SC judge to head Delimitation Commission",
+              "source": "The Hans India",
+              "date": "2026-12-30",
+              "url": "https://www.thehansindia.com/news/national/centre-appoints-former-supreme-court-judge-satish-chandra-sharma-to-head-delimitation-commission-1157889"
+            },
+            {
+              "title": "Russia-Ukraine New Year truce appears to hold",
+              "source": "RTÉ",
+              "date": "2027-01-01",
+              "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
+            }
+          ],
+          "points": [
+            "Theme 1 — 'Representation is the body of democracy; fairness is its conscience': equal votes versus federal balance, the delimitation debate, minorities and women's representation.",
+            "Theme 2 — 'Trust is the true currency of a digital society': digital fraud, SIM-binding and compensation rules, privacy versus security, and the social cost of lost trust.",
+            "Theme 3 — 'Power is best measured by the restraint it shows': the use of force, ceasefires, Ashoka after Kalinga, and restraint in administration and personal life.",
+            "Theme 4 — 'Character is built in small, repeated choices': habits, resolutions, Aristotle's virtue as practice, and integrity in public service.",
+            "Structure for any of these: a concrete opening, definition of key terms, multi-dimensional body (individual, society, state, world), counter-view, and a hopeful but realistic close."
+          ],
+          "facts": [
+            "Tip: connect at least one Indian example (history, Constitution or current event) and one global example to each main paragraph.",
+            "Tip: state the counter-argument fairly before answering it; it shows balance and raises the essay above a one-sided speech."
+          ],
+          "questions": [
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Trust is the true currency of a digital society.",
+              "hints": [
+                "Open with a fraud victim's story or a cash-less village market",
+                "Dimensions: economy, governance, technology, privacy, social cohesion",
+                "Counter-view: verification and surveillance can themselves erode trust",
+                "Close: trust is built by design, accountability and literacy"
+              ]
+            },
+            {
+              "type": "Essay · 1000–1200 words",
+              "q": "Power is best measured by the restraint it shows.",
+              "hints": [
+                "Ashoka after Kalinga; Gandhi; modern ceasefires",
+                "Restraint in state power, policing, speech and personal conduct",
+                "Counter-view: restraint can look like weakness and invite aggression",
+                "Close: restraint as strength guided by principle"
+              ]
+            }
+          ],
+          "keywords": [
+            "Representation",
+            "Trust",
+            "Restraint",
+            "Character",
+            "Digital society",
+            "Federalism"
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-31",
       "papers": {
@@ -337,340 +659,6 @@
             "Heritage",
             "Compassion",
             "Antyodaya"
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "papers": {
-        "gs1": {
-          "label": "GS I",
-          "area": "Indian Society · Role of women",
-          "topic": "From women's development to women-led development",
-          "why": "A year-end government review lists the women's reservation laws, the national HPV vaccination drive, more than 3.7 crore 'Lakhpati Didis' and rising female enrolment. UPSC regularly asks how women's empowerment changes society and where gaps remain.",
-          "news": [
-            {
-              "title": "Women-led development in India: year-end review",
-              "source": "PIB via Drishti IAS",
-              "date": "2026-12-29",
-              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/29-12-2026"
-            }
-          ],
-          "points": [
-            "Shift in approach: from treating women as beneficiaries of welfare to seeing them as leaders of growth (the G20 New Delhi Leaders' Declaration, 2023, used the phrase 'women-led development').",
-            "Political voice: one-third reservation for women in the Lok Sabha and State Assemblies takes effect after the next delimitation; panchayats already show the effect of 33–50% quotas.",
-            "Economic agency: self-help groups under DAY-NRLM, the 'Lakhpati Didi' target, MUDRA and Stand-Up India loans, and women's names on PMAY-G houses build assets and bargaining power.",
-            "Financial inclusion: women hold a majority of Jan Dhan accounts, a base for direct benefit transfers.",
-            "Health: single-dose HPV vaccination, maternity benefits under PMMVY and nutrition under POSHAN 2.0 target the life cycle.",
-            "Gaps: low female labour force participation in quality jobs, unpaid care work, safety in public spaces, and persistent child marriage in some districts."
-          ],
-          "facts": [
-            "The Constitution (106th Amendment) Act, 2023 (Nari Shakti Vandan Adhiniyam) inserted Article 330A and Article 332A for women's reservation in the Lok Sabha and State Assemblies.",
-            "The 73rd and 74th Amendments (1992) reserved at least one-third of seats in panchayats and municipalities for women; many States now provide 50%."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "Distinguish between 'women's development' and 'women-led development'. How far have recent policies in India made this shift?",
-              "hints": [
-                "Define both: welfare recipient vs agent of change",
-                "Political, economic, financial and health measures with examples",
-                "Gaps: FLFPR, care burden, safety, social norms",
-                "Way forward: care economy, skilling, safe mobility"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Self-help groups have become the backbone of rural women's empowerment in India. Discuss their achievements and limitations.",
-              "hints": [
-                "DAY-NRLM scale, bank linkage, Lakhpati Didi",
-                "Social capital, voice in Gram Sabha",
-                "Limits: small loans, market access, elite capture",
-                "Way forward: federations, digital marketing, producer companies"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Which Articles were inserted by the Constitution (106th Amendment) Act, 2023 to provide reservation for women in the Lok Sabha and State Legislative Assemblies?",
-              "hints": [
-                "Answer: Article 330A (Lok Sabha) and Article 332A (State Assemblies); Article 239AA was amended for Delhi."
-              ]
-            }
-          ],
-          "keywords": [
-            "women-led development",
-            "Nari Shakti Vandan",
-            "SHGs",
-            "Lakhpati Didi",
-            "care economy",
-            "FLFPR"
-          ]
-        },
-        "gs2": {
-          "label": "GS II",
-          "area": "Polity · Reservation & equality",
-          "topic": "Religious conversion and reservation: SC status, OBC lists and Article 341",
-          "why": "An appeal before the Supreme Court challenges a Madras High Court ruling that struck certain Christian communities and converts off Tamil Nadu's BC/MBC lists for State jobs for want of data. It revives the long-pending question of whether caste-based disadvantage survives conversion.",
-          "news": [
-            {
-              "title": "Conversions and reservation: explained",
-              "source": "The Hindu",
-              "date": "2026-12-28",
-              "url": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece"
-            },
-            {
-              "title": "Religious conversion and reservation in India",
-              "source": "Drishti IAS",
-              "date": "2026-12-28",
-              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/28-12-2026"
-            }
-          ],
-          "points": [
-            "Scheduled Castes: under Article 341, the President notifies SCs; Paragraph 3 of the Constitution (Scheduled Castes) Order, 1950 limits SC status to Hindus, later extended to Sikhs (1956) and Buddhists (1990).",
-            "Scheduled Tribes (Article 342) are religion-neutral: a tribal person who converts can keep ST status if tribal customs and community acceptance continue.",
-            "Backward classes (Articles 15(4), 16(4)) depend on social and educational backwardness, not religion; Muslim and Christian groups figure in many OBC lists, but inclusion needs data.",
-            "Key cases: Soosai v. Union of India (1985) upheld Paragraph 3; Indra Sawhney (1992) set the 50% ceiling and creamy layer; Janhit Abhiyan (2022) upheld EWS quota.",
-            "Commissions: Ranganath Misra Commission (2007) favoured delinking SC status from religion; the Justice K.G. Balakrishnan Commission (2022) was set up to examine SC status for converts.",
-            "Way forward: decisions based on quantifiable data, periodic review of lists by backward classes commissions, and caste data from Census 2027."
-          ],
-          "facts": [
-            "Article 342A, inserted by the 102nd Amendment (2018), gave constitutional status to the National Commission for Backward Classes under Article 338B; the 105th Amendment (2021) restored States' power to prepare their own OBC lists.",
-            "Paragraph 3 of the Constitution (Scheduled Castes) Order, 1950 was amended in 1956 to include Sikhs and in 1990 to include Buddhists."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "Should Scheduled Caste status depend on religion? Examine the constitutional, judicial and social dimensions of the debate.",
-              "hints": [
-                "Article 341 and Paragraph 3 of the 1950 Order",
-                "Soosai (1985), Ranganath Misra Commission, Balakrishnan Commission",
-                "Argument for: caste persists after conversion; argument against: fear of dilution, inducement",
-                "Data-driven solution, Census 2027"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "\"Reservation must rest on quantifiable data, not assumptions.\" Discuss in the light of recent court rulings on backward class lists.",
-              "hints": [
-                "Indra Sawhney, M. Nagaraj, Jarnail Singh on data",
-                "Madras HC ruling on lack of data",
-                "Role of State Backward Classes Commissions",
-                "Periodic review and exclusion of advanced groups"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "Consider: 1. Scheduled Tribe status is lost on conversion to any religion. 2. Scheduled Caste status under the 1950 Order is limited to Hindus, Sikhs and Buddhists. Which is/are correct?",
-              "hints": [
-                "Answer: 2 only. ST status is not tied to religion; SC status is limited by Paragraph 3 of the 1950 Order."
-              ]
-            }
-          ],
-          "keywords": [
-            "Article 341",
-            "Paragraph 3",
-            "Soosai case",
-            "Article 342A",
-            "Balakrishnan Commission",
-            "quantifiable data"
-          ]
-        },
-        "gs3": {
-          "label": "GS III",
-          "area": "Economy · Banking & monetary policy",
-          "topic": "Tight banking liquidity and the RBI's liquidity toolkit",
-          "why": "Banking system liquidity slipped into a large deficit in December as advance tax and GST payments, a swelling government cash balance and fast loan growth drained funds, pushing short-term rates above the policy rate. Liquidity management is a favourite Prelims and Mains theme.",
-          "news": [
-            {
-              "title": "Banking liquidity crunch: causes and tools",
-              "source": "Drishti IAS",
-              "date": "2026-12-26",
-              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/26-12-2026"
-            }
-          ],
-          "points": [
-            "Liquidity = surplus or deficit of funds in the banking system, measured by the RBI's net injection or absorption under the Liquidity Adjustment Facility (LAF).",
-            "Drains: quarterly advance tax (mid-December), GST outflows, government cash parked with the RBI, rising currency demand, RBI selling dollars to support the rupee, and loans growing faster than deposits.",
-            "Corridor: Standing Deposit Facility (floor, repo minus 25 bps), policy repo rate, Marginal Standing Facility (ceiling, repo plus 25 bps); the weighted average call rate (WACR) is the operating target.",
-            "Tools to inject: variable rate repo auctions, open market purchases of government bonds, FX buy/sell swaps, CRR cuts and longer-term repos.",
-            "Why it matters: a deficit raises short-term rates and borrowing costs, weakens transmission and can slow credit to MSMEs.",
-            "Structural fix: better government cash management, deposit mobilisation by banks and predictable RBI operations."
-          ],
-          "facts": [
-            "The Standing Deposit Facility, introduced in April 2022, lets the RBI absorb liquidity without giving collateral and forms the floor of the LAF corridor.",
-            "The Marginal Standing Facility rate is set 25 basis points above the policy repo rate."
-          ],
-          "questions": [
-            {
-              "type": "Mains · 250 words",
-              "q": "What causes liquidity deficits in the Indian banking system? Discuss the instruments available to the RBI and their impact on monetary transmission.",
-              "hints": [
-                "Drains: tax outflows, govt balances, currency, FX intervention, credit-deposit gap",
-                "LAF corridor: SDF, repo, MSF; WACR target",
-                "Tools: VRR, OMO, swaps, CRR",
-                "Transmission via EBLR and MCLR"
-              ]
-            },
-            {
-              "type": "Prelims",
-              "q": "If the RBI sells US dollars in the foreign exchange market to support the rupee, what is the immediate effect on rupee liquidity in the banking system?",
-              "hints": [
-                "Answer: it falls. Banks pay rupees to buy the dollars, so rupees are withdrawn from the system."
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "A widening gap between credit growth and deposit growth poses risks to banks. Examine.",
-              "hints": [
-                "Rising credit-deposit ratio",
-                "Reliance on costly bulk deposits and CDs",
-                "Asset-liability mismatch, liquidity coverage ratio",
-                "Measures: deposit products, digital outreach"
-              ]
-            }
-          ],
-          "keywords": [
-            "LAF",
-            "SDF",
-            "MSF",
-            "WACR",
-            "OMO",
-            "credit-deposit ratio"
-          ]
-        },
-        "gs4": {
-          "label": "GS IV",
-          "area": "Ethics · Public health & persuasion",
-          "topic": "Vaccine hesitancy, consent and the duty to inform",
-          "why": "India's single-dose HPV vaccination drive for adolescent girls depends on parental consent, and rumours can derail it. It raises the ethics of persuasion versus pressure, and of an officer's duty to protect public health while respecting autonomy.",
-          "news": [
-            {
-              "title": "Women-led development review: HPV vaccination drive",
-              "source": "PIB via Drishti IAS",
-              "date": "2026-12-29",
-              "url": "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/29-12-2026"
-            },
-            {
-              "title": "Five minutes with an AI chatbot changed a third of people's minds",
-              "source": "ScienceDaily",
-              "date": "2026-12-24",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
-            }
-          ],
-          "points": [
-            "Autonomy and informed consent are central to medical ethics; for minors, parental consent plus the child's assent is the norm.",
-            "Beneficence and justice: vaccination protects the individual and, through high coverage, reduces disease burden among the poor who lack screening access.",
-            "Persuasion is ethical when it is truthful, respectful and transparent; coercion, inducement or shaming violate dignity and erode trust.",
-            "Trust is built locally: ASHAs, teachers, doctors and community and religious leaders are more persuasive than official notices.",
-            "Misinformation must be countered quickly with facts, open meetings and a clear process for adverse-event reporting (AEFI).",
-            "Values: empathy, compassion, integrity, objectivity and accountability."
-          ],
-          "facts": [
-            "Adverse events following immunisation (AEFI) in India are monitored through a surveillance system with district AEFI committees.",
-            "Nudge theory (Thaler and Sunstein, 2008) suggests changing defaults and presentation rather than using compulsion."
-          ],
-          "questions": [
-            {
-              "type": "Case study · 250 words",
-              "q": "You are the District Magistrate. Two weeks into the school-based HPV vaccination drive, a viral video falsely claims the vaccine causes infertility. Consent forms drop sharply; a few parents complain that teachers pressured children; the State has asked for 90% coverage by month-end. A local leader offers to 'make parents sign'. What are your options and what will you do?",
-              "hints": [
-                "Stakeholders: girls, parents, teachers, health staff, State, local leader",
-                "Options: push targets, pause and rebuild trust, use the leader's pressure",
-                "Chosen course: stop coercion, fact-check, AEFI transparency, ASHA and doctor outreach, revise timeline honestly",
-                "Values: autonomy, beneficence, honesty, accountability"
-              ]
-            },
-            {
-              "type": "Mains · 150 words",
-              "q": "Distinguish between persuasion and manipulation. When is it ethical for the State to 'nudge' citizens?",
-              "hints": [
-                "Respect for rational agency",
-                "Transparency test: would it work if disclosed?",
-                "Examples: organ donation defaults, sanitation campaigns",
-                "Limits: no deception, freedom to opt out"
-              ]
-            }
-          ],
-          "keywords": [
-            "informed consent",
-            "autonomy",
-            "beneficence",
-            "nudge",
-            "trust",
-            "vaccine hesitancy"
-          ]
-        },
-        "essay": {
-          "label": "Essay",
-          "area": "Essay · Themes from the week",
-          "topic": "Dignity, difference, risk and restraint: essay themes from this week",
-          "why": "This week's news — sanitation workers' safety, debates on conversion and quotas, calls for gender-neutral laws, strikes on Cuba and a fragile New Year truce in Ukraine — points to deep questions about equality, dignity and the limits of power.",
-          "news": [
-            {
-              "title": "US strikes in Havana; UN Security Council meets",
-              "source": "Reuters / Euronews",
-              "date": "2026-12-28",
-              "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
-            },
-            {
-              "title": "What is a non-foolish risk?",
-              "source": "Aeon",
-              "date": "2026-12-24",
-              "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
-            }
-          ],
-          "points": [
-            "Theme 1: \"Equality is not sameness; justice lies in seeing difference.\" (reservations, gender-neutral laws)",
-            "Theme 2: \"The dignity of a society is measured at its sewers, not its skyline.\" (sanitation workers)",
-            "Theme 3: \"Power that cannot restrain itself invites its own limits.\" (use of force, international law)",
-            "Theme 4: \"Not all risks are reckless; not all caution is wise.\" (risk and practical wisdom)",
-            "Outline for any theme: anecdote, meaning of the statement, historical and philosophical view, Indian examples, global examples, counter-view, synthesis and hopeful close.",
-            "Use dimensions: social, economic, political, ethical, technological, international."
-          ],
-          "facts": [
-            "Tip: start with a concrete scene (a worker entering a manhole, a ceasefire countdown) and return to it in the conclusion.",
-            "Tip: give a fair counter-argument before your synthesis; balance earns more than one-sided rhetoric."
-          ],
-          "questions": [
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Equality is not sameness; justice lies in seeing difference.",
-              "hints": [
-                "Formal vs substantive equality (Article 14, Ambedkar)",
-                "Reservations, disability rights, gender-neutral laws",
-                "Counter: difference can become a label",
-                "Synthesis: equal dignity, different needs"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "The dignity of a society is measured at its sewers, not its skyline.",
-              "hints": [
-                "Gandhi and Ambedkar on scavenging",
-                "Laws and court rulings vs ground reality",
-                "Technology and mechanisation",
-                "Close: progress as dignity of the last person"
-              ]
-            },
-            {
-              "type": "Essay · 1000–1200 words",
-              "q": "Power that cannot restrain itself invites its own limits.",
-              "hints": [
-                "Kautilya, Ashoka after Kalinga",
-                "UN Charter and the use of force",
-                "Domestic: checks and balances",
-                "Close: restraint as strength"
-              ]
-            }
-          ],
-          "keywords": [
-            "equality",
-            "dignity",
-            "restraint",
-            "risk",
-            "difference",
-            "justice"
           ]
         }
       }

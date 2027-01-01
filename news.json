@@ -1,7 +1,31 @@
 {
   "philosophy": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "title": "Over 100 law scholars call the US strike on Cuba a manifest breach of the UN Charter",
+        "summary": "An open letter argues that no imminent armed attack justified the 28 December strikes, reviving debate on self-defence and the ethics of pre-emptive force.",
+        "source": "Just Security",
+        "date": "2026-12-30",
+        "url": "https://justsecurity.org/180712/100-internatonal-law-experts-cuba/",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Jason Stanley reflects on his path into philosophy and the discipline today",
+        "summary": "In a long interview with Clifford Sosis, the philosopher discusses his life, education and work, and how he sees the state of the profession.",
+        "source": "Daily Nous",
+        "date": "2026-12-21",
+        "url": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "American Philosophical Association names its Fall 2026 prize winners",
+        "summary": "The association announced the recipients of its latest round of prizes and awards, closing out its calendar of honours for 2026.",
+        "source": "Daily Nous",
+        "date": "2026-12-17",
+        "url": "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/",
+        "added": "2027-01-01"
+      },
       {
         "title": "Philosophy Now column: autonomous weapons talks and the ethics of Bentham's head",
         "summary": "The magazine's latest news roundup covers states debating rules for lethal autonomous weapons and a UCL imaging study of Bentham's preserved head that raised questions about studying human remains.",
@@ -25,36 +49,44 @@
         "date": "2026-12-14",
         "url": "https://www.spa.gov.sa/en/N2754651",
         "added": "2026-12-31"
-      },
-      {
-        "title": "Alvin Plantinga, leading philosopher of religion, dies at 94",
-        "summary": "The Notre Dame professor emeritus, known for 'reformed epistemology' and his free-will reply to the problem of evil, has died.",
-        "source": "Daily Nous",
-        "date": "2026-12-22",
-        "added": "2026-12-30",
-        "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/"
-      },
-      {
-        "title": "What makes a risk wise rather than foolish?",
-        "summary": "Duncan Pritchard argues that a good life needs a sound theory of risk, separating sensible bets from reckless ones.",
-        "source": "Aeon",
-        "date": "2026-12-24",
-        "added": "2026-12-30",
-        "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
-      },
-      {
-        "title": "Philosophy teachers weigh AI-written essays against AI detectors",
-        "summary": "Professors share how they try to spot AI-generated student work, reopening questions of trust, fairness and authorship.",
-        "source": "Daily Nous",
-        "date": "2026-12-21",
-        "added": "2026-12-30",
-        "url": "https://dailynous.com/2026/12/21/ai-generation-vs-ai-detection-in-philosophical-writing-an-update/"
       }
     ]
   },
   "chemistry": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "title": "One palladium catalyst drives seven reactions toward a single mirror-image form",
+        "summary": "Scripps chemists used C–H activation to build chiral 3D molecules for drug discovery, and unexpectedly obtained useful chiral epoxides along the way.",
+        "source": "Scripps Research",
+        "date": "2026-12-17",
+        "url": "https://www.scripps.edu/news-events/news/chiral-3d-molecules-for-drug-discovery/",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Metal and chiral organic catalysts team up for precise asymmetric synthesis",
+        "summary": "Pairing a ruthenium catalyst with a purpose-designed chiral organic catalyst gave an amino-acid derivative in 95% yield; a blue-light version also worked.",
+        "source": "Phys.org",
+        "date": "2026-12-21",
+        "url": "https://phys.org/news/2026-12-catalysts-precise-rethinking-asymmetric-chemical.html",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Ball-mill grinding speeds up amide synthesis while cutting solvent use",
+        "summary": "Hokkaido University chemists showed that mechanochemistry can make amides, the bonds found in proteins and many drugs, faster and with far less solvent.",
+        "source": "Phys.org",
+        "date": "2026-12-22",
+        "url": "https://phys.org/news/2026-12-chemists-ball-mill-amide-synthesis.html",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Chemists propose a simpler account of how electrons behave in molecules",
+        "summary": "Newcastle University researchers challenge a century-old textbook idea with a more consistent explanation of electron behaviour that could change how chemistry is taught.",
+        "source": "ScienceDaily",
+        "date": "2026-12-14",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+        "added": "2027-01-01"
+      },
       {
         "title": "AI-designed proteins steer the growth of bone mineral and metal oxides",
         "summary": "Two Science papers from the Institute for Protein Design show custom proteins that template hydroxyapatite, zinc oxide and hematite, even confining growth inside protein nanocages.",
@@ -70,44 +102,42 @@
         "date": "2026-12",
         "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
         "added": "2026-12-31"
-      },
-      {
-        "title": "Captured reactions reveal how 'forever chemicals' break apart under heat",
-        "summary": "NJIT and University of Missouri researchers observed short-lived steps in the thermal breakdown of PFAS, pointing to a weak spot that could improve destruction methods.",
-        "source": "ScienceDaily",
-        "date": "2026-12-18",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-        "added": "2026-12-31"
-      },
-      {
-        "title": "All-nickel Prussian blue analogue, once thought impossible, is made",
-        "summary": "A Kyushu University team built a Prussian blue analogue with nickel at every metal site; it conducted protons better than known analogues.",
-        "source": "Phys.org",
-        "date": "2026-12-28",
-        "added": "2026-12-30",
-        "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
-      },
-      {
-        "title": "Waste sheep blood tested to waterproof traditional lime mortar",
-        "summary": "Researchers revisit an old masons' trick, adding animal blood to lime mortar, as a low-carbon way to improve water resistance.",
-        "source": "Phys.org",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html"
-      },
-      {
-        "title": "How a nickel catalyst's electrons drive urea oxidation",
-        "summary": "A study maps the hidden shift of electron density in nickel catalysts that oxidise urea, a route to treat wastewater while making hydrogen.",
-        "source": "Phys.org",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html"
       }
     ]
   },
   "pharma": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "title": "Medicare's negotiated prices for 15 more drugs take effect on 1 January",
+        "summary": "The second round of US price negotiation, including semaglutide, sets prices CMS says are 38–85% below 2024 list prices; the Part D out-of-pocket cap rises to $2,400.",
+        "source": "The Boston Report",
+        "date": "2027-01-01",
+        "url": "https://thebostonreport.com/2027/01/01/medicare-2027-drug-prices",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "FDA approves anito-cel (Zenddmya) CAR-T therapy for heavily pre-treated myeloma",
+        "summary": "The 21 December approval covers adults with multiple myeloma who have already received at least three earlier lines of treatment.",
+        "source": "Targeted Oncology",
+        "date": "2026-12-21",
+        "url": "https://www.targetedonc.com/view/fda-oncology-roundup-december-2026",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "January FDA calendar includes a decision on essential-tremor drug ulixacaltamide",
+        "summary": "Trackers list a 29 January target date for Praxis's ulixacaltamide and 30 January for lower-dose Joenja (leniolisib); such dates can shift.",
+        "source": "Life Science Daily",
+        "url": "https://lifesciencedaily.news/fda-drug-approval-decisions/",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "CDSCO proposes a national action plan against substandard and falsified medicines",
+        "summary": "Presented to the Drugs Consultative Committee on 8 December, the plan drew advice to shorten it, as many parts fall outside the Drugs and Cosmetics Act, 1940.",
+        "source": "News Minimalist",
+        "url": "https://www.newsminimalist.com/articles/indias-drug-regulator-proposes-plan-to-curb-substandard-medicines-and-devices-173b2e14",
+        "added": "2027-01-01"
+      },
       {
         "title": "FDA ends 2026 with a record 61 novel drug approvals",
         "summary": "The US regulator cleared more completely new medicines in 2026 than in any previous year, according to an end-of-year tally.",
@@ -123,44 +153,43 @@
         "date": "2026-12-30",
         "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
         "added": "2026-12-31"
-      },
-      {
-        "title": "EMA committee backs ten new medicines, refuses one over orphan exclusivity",
-        "summary": "The CHMP recommended ten medicines, including a first EU therapy for FOP and an mRNA flu vaccine, but refused pimicotinib because a rival holds orphan market exclusivity.",
-        "source": "Indian Pharma Post",
-        "date": "2026-12-11",
-        "url": "https://www.indianpharmapost.com/regulatory/lite/ema-recommends-10-new-drugs-for-approval-22639",
-        "added": "2026-12-31"
-      },
-      {
-        "title": "FDA accepts filings for Merck–Moderna cancer vaccine and psilocybin therapy",
-        "summary": "The US regulator will review a personalised mRNA cancer vaccine and Compass Pathways' psilocybin treatment, both potential first-of-kind approvals.",
-        "source": "BioSpace",
-        "date": "2026-12-23",
-        "added": "2026-12-30",
-        "url": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment"
-      },
-      {
-        "title": "FDA's December novel approvals include obesity combo and new BP drug",
-        "summary": "December approvals include Glemway (semaglutide plus cagrilintide) for obesity and Lohypto (lorundrostat) for hard-to-control hypertension.",
-        "source": "US FDA",
-        "date": "2026-12-18",
-        "added": "2026-12-30",
-        "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
-      },
-      {
-        "title": "Italy's competition regulator finds eye-drug market-sharing by four firms",
-        "summary": "Italy's antitrust authority found Novartis, Genentech, Samsung and Biogen made illegal pacts to divide markets for eye medicines.",
-        "source": "STAT",
-        "date": "2026-12-23",
-        "added": "2026-12-30",
-        "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/"
       }
     ]
   },
   "civil": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "title": "Centre notifies Delimitation Commission headed by ex-SC judge Satish Chandra Sharma",
+        "summary": "With the CEC as ex-officio member and a two-year term, it will redraw Lok Sabha and Assembly seats; the Opposition has objected to the choice of chair.",
+        "source": "The Hans India",
+        "date": "2026-12-30",
+        "url": "https://www.thehansindia.com/news/national/centre-appoints-former-supreme-court-judge-satish-chandra-sharma-to-head-delimitation-commission-1157889",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Five High Courts get new Chief Justices on Collegium advice",
+        "summary": "The Centre notified new Chief Justices for Gujarat, Delhi, Telangana, Uttarakhand and Tripura, and moved two sitting Chief Justices to Karnataka and Jharkhand.",
+        "source": "LiveLaw",
+        "date": "2026-12-31",
+        "url": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "From 1 January: SIM-binding for messaging apps and digital-fraud compensation",
+        "summary": "New accounts on WhatsApp, Telegram and six other apps need an active SIM, while RBI rules offer small-value fraud victims up to ₹25,000.",
+        "source": "The Statesman",
+        "url": "https://www.thestatesman.com/india/new-rules-from-january-1-2027-whatsapp-banking-air-travel-to-income-tax-whats-changing-1503681037.html",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "MHA data: no district now classed as LWE-affected; 885 Maoists surrendered in 2026",
+        "summary": "Year-end figures also record 229 arrests and 59 Maoists killed, while five security personnel and six civilians lost their lives in 2026.",
+        "source": "ANI",
+        "date": "2026-12-30",
+        "url": "https://www.aninews.in/news/national/general-news/no-district-now-affected-by-left-wing-extremism-885-naxals-surrendered-59-killed-in-2026-govt-data20261230183333/",
+        "added": "2027-01-01"
+      },
       {
         "title": "Centre sanctions ₹3,957.83 crore drought relief for Karnataka",
         "summary": "A high-level committee chaired by the Union Home Minister cleared the aid for Kharif 2026 drought; the state had sought about ₹22,400 crore under the NDRF.",
@@ -176,44 +205,43 @@
         "date": "2026-12-30",
         "url": "https://deccanherald.com/india/winter-session-saw-more-than-100-productivity-4273052",
         "added": "2026-12-31"
-      },
-      {
-        "title": "PM E-DRIVE: ₹1,177 crore sanctioned for 11,864 public EV chargers",
-        "summary": "The Heavy Industries Ministry approved charger proposals across 14 states, three UTs and three oil marketing companies after earlier sanctions saw little spending.",
-        "source": "Autocar Professional",
-        "date": "2026-12-29",
-        "url": "https://autocarpro.in/news/ministry-of-heavy-industries-sanctions-rs-1177-crore-for-11864-ev-chargers-under-pm-e-drive-136875",
-        "added": "2026-12-31"
-      },
-      {
-        "title": "RBI Financial Stability Report: bank bad loans at multi-decade low of 1.6%",
-        "summary": "Banks' gross NPA ratio fell to 1.6% in September 2026, but the RBI flagged rising stress in NBFC gold loans, AI-related risks and cyber threats.",
-        "source": "ETV Bharat",
-        "date": "2026-12-30",
-        "url": "https://www.etvbharat.com/en/business/rbi-financial-stability-report-rising-global-debt-ai-financing-and-cyber-threats-pose-risks-even-as-domestic-financial-system-stays-resilient-enn26123005268",
-        "added": "2026-12-31"
-      },
-      {
-        "title": "Supreme Court appeal revives debate on conversion and reservation",
-        "summary": "An appeal against a Madras HC ruling striking certain Christian groups off Tamil Nadu's BC/MBC job lists puts religion-linked quota rules in focus.",
-        "source": "The Hindu",
-        "date": "2026-12-28",
-        "added": "2026-12-30",
-        "url": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece"
-      },
-      {
-        "title": "Gulf of Mannar ranks among India's best-managed marine protected areas",
-        "summary": "India's first national effectiveness assessment of coastal and marine protected areas put Gulf of Mannar and Thane Creek at the top.",
-        "source": "The Hindu",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.thehindu.com/news/national/tamil-nadu/gulf-of-mannar-marine-national-park-among-indias-best-managed-marine-protected-areas/article71858850.ece"
       }
     ]
   },
   "politics": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "title": "US-brokered New Year truce largely holds as Russia and Ukraine swap 700 POWs",
+        "summary": "Both sides alleged violations at the front but long-range strikes paused; a further truce is planned for Orthodox Christmas, 6–8 January.",
+        "source": "Al Arabiya",
+        "date": "2027-01-01",
+        "url": "https://english.alarabiya.net/News/world/2027/01/01/russia-ukraine-begin-twoday-new-year-ceasefire-exchange-700-prisoners",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "India and Pakistan swap nuclear-facility lists for the 36th straight year",
+        "summary": "The 1 January exchange under the 1988 agreement barring attacks on nuclear sites came alongside the swap of lists of prisoners held by each side.",
+        "source": "The Express Tribune",
+        "date": "2027-01-01",
+        "url": "https://tribune.com.pk/story/2648420/pakistan-india-exchange-lists-of-nuclear-installations-facilities-mofa",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Cuba cuts remaining diplomatic ties after US strikes on Havana harbour",
+        "summary": "Havana called the 28 December strikes an unjustified act of aggression and ordered US diplomats out; the UN Secretary-General urged all sides to step back.",
+        "source": "PBS NewsHour",
+        "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Pavan Kapoor takes charge as India's Foreign Secretary",
+        "summary": "The 1990-batch IFS officer and former Deputy NSA, who has served as ambassador to Israel, the UAE and Russia, succeeds Vikram Misri.",
+        "source": "Free Press Journal",
+        "date": "2026-12-30",
+        "url": "https://www.freepressjournal.in/india/pavan-kapoor-assumes-charge-as-indias-new-foreign-secretary-as-his-predecessor-vikram-misris-term-ends",
+        "added": "2027-01-01"
+      },
       {
         "title": "UN Security Council hears condemnation of US strike on Cuba but takes no action",
         "summary": "At an emergency meeting, several members criticised the strike on a Havana naval shipyard while the US defended it; the Council ended without a vote.",
@@ -229,44 +257,35 @@
         "date": "2026-12-30",
         "url": "https://www.usnews.com/news/world/articles/2026-12-30/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says",
         "added": "2026-12-31"
-      },
-      {
-        "title": "Rajya Sabha debates tribal rights, forest claims and PESA",
-        "summary": "Opposition members raised rejected forest rights claims and displacement; the Leader of the House rejected their account of the government's record.",
-        "source": "The Kashmir Images",
-        "date": "2026-12-29",
-        "url": "https://thekashmirimages.com/2026/12/29/opposition-mps-flag-chhattisgarh-assembly-incident-allege-denial-of-tribal-rights-in-rajya-sabha-debate/",
-        "added": "2026-12-31"
-      },
-      {
-        "title": "US strikes military sites in Havana; UN Security Council meets",
-        "summary": "US warplanes hit Cuban military facilities; Russia, Mexico and France condemned the strikes and the UNSC held an emergency meeting.",
-        "source": "Reuters / Euronews",
-        "date": "2026-12-28",
-        "added": "2026-12-30",
-        "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
-      },
-      {
-        "title": "Kim Jong Un vows to expand North Korea's nuclear forces",
-        "summary": "Addressing the Supreme People's Assembly, Kim pledged to entrench the North's nuclear status while hinting at ties with Trump.",
-        "source": "AP / Reuters",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
-      },
-      {
-        "title": "Missile strikes on Kyiv ahead of planned New Year truce",
-        "summary": "Blasts were heard over Kyiv hours before a New Year truce was due, as Zelensky warned of a massive Russian strike.",
-        "source": "AFP / Euronews",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-28th-110015535.html"
       }
     ]
   },
   "mind": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "items": [
+      {
+        "title": "MIT maps 174 proteins at key synapses, many tied to autism genes",
+        "summary": "McGovern Institute researchers catalogued the synaptic proteins of an important class of neurons; 45 of them are linked to autism-associated genes.",
+        "source": "MIT News",
+        "date": "2026-12-24",
+        "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "A brain pathway that helps update expectations of future rewards",
+        "summary": "An NYU study in rats, published in Science, identifies a neural pathway that revises how much reward the animal expects, shedding light on belief updating.",
+        "source": "New York University",
+        "url": "https://www.nyu.edu/about/news-publications/news/2026/december/new-study-adds-to-our-understanding-of-how-the-brain-updates-bel.html",
+        "added": "2027-01-01"
+      },
+      {
+        "title": "Mild brain stimulation plus brain training eases post-COVID anxiety in small trial",
+        "summary": "In 30 women, adding gentle frontal stimulation to three weeks of cognitive training reduced anxiety and daytime sleepiness; larger trials are needed.",
+        "source": "PsyPost",
+        "date": "2026-12-27",
+        "url": "https://www.psypost.org/mild-electrical-brain-stimulation-paired-with-brain-training-eases-anxiety-and-sleepiness-after-covid-19-small-trial-suggests/",
+        "added": "2027-01-01"
+      },
       {
         "title": "MIT finds a one-shot learning mechanism in the adult neocortex",
         "summary": "Long electrical 'plateau potentials' in layer-5 neurons let mouse brains rewire after a single experience; blocking them stopped learning.",
@@ -290,30 +309,6 @@
         "date": "2026-12-02",
         "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
         "added": "2026-12-31"
-      },
-      {
-        "title": "Twenty minutes of meditation sharpens the brain's error alarm",
-        "summary": "A short meditation session strengthened brain activity linked to noticing mistakes, hinting mindfulness may cut everyday errors.",
-        "source": "ScienceDaily",
-        "date": "2026-12-28",
-        "added": "2026-12-30",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm"
-      },
-      {
-        "title": "MDMA-assisted therapy linked to more self-compassion in small trial",
-        "summary": "In an open-label Norwegian study of 12 depressed adults, self-compassion rose over six months; without a placebo arm, cause is unproven.",
-        "source": "PsyPost",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.psypost.org/mdma-assisted-therapy-linked-to-gains-in-self-compassion-and-well-being-in-small-depression-trial/"
-      },
-      {
-        "title": "Smoking runs in families partly through 'genetic nurture'",
-        "summary": "Dutch data on nearly 16,000 people suggest parents' genes shape children's smoking through the home environment, not only inheritance.",
-        "source": "PsyPost",
-        "date": "2026-12-29",
-        "added": "2026-12-30",
-        "url": "https://www.psypost.org/part-of-the-reason-cigarette-smoking-runs-in-families-is-genetic-nurture/"
       }
     ]
   }
